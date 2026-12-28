@@ -10,12 +10,12 @@ Created by **Ben** · [contact@omaragi.com](mailto:contact@omaragi.com) · Conve
 
 Give this instruction to an agent with tool access:
 
-> Read https://github.com/effacermonexistence/OS1/blob/v0.3.0/docs/agents.md. Choose a supported integration for this host and ask before installing or changing settings. Use the local tools, not just the text. Show me an actual tool receipt for `7 * 8` and the fallback status for `Was it delivered?` without a baseline. If you cannot run tools, say so.
+> Read https://github.com/effacermonexistence/OS1/blob/v0.3.1/docs/agents.md. Choose a supported integration for this host and ask before installing or changing settings. Use the local tools, not just the text. Show me an actual tool receipt for `7 * 8` and the fallback status for `Was it delivered?` without a baseline. If you cannot run tools, say so.
 
 With Git and [uv](https://docs.astral.sh/uv/), try the pinned CLI without registering a service:
 
 ```sh
-uvx --python 3.12 --from 'git+https://github.com/effacermonexistence/OS1.git@v0.3.0' os1-runtime ask '7 * 8' --json
+uvx --python 3.12 --from 'git+https://github.com/effacermonexistence/OS1.git@v0.3.1' os1-runtime ask '7 * 8' --json
 ```
 
 Expect **56**, `adopt`, `rational_identity` and zero model calls. For repeated use, connect [the local MCP tools](docs/agents.md) or use the Python API. The MCP adapter only solves, checks, counts and returns instructions. It does not call a provider or change host settings.
@@ -33,7 +33,7 @@ Python 3.9+ and Git. The core has no runtime dependencies. The optional MCP adap
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install 'git+https://github.com/effacermonexistence/OS1.git@v0.3.0'
+python -m pip install 'git+https://github.com/effacermonexistence/OS1.git@v0.3.1'
 os1-runtime ask 'What is 6 * (8 - 1)?' --json
 ```
 
@@ -67,7 +67,7 @@ Already have the host's answer? Pass `engine.answer(question, baseline=original_
 | REVAS | Adopt a checked result, otherwise preserve the supplied baseline or invoke the chosen adapter once. A fallback is not labeled as verified. |
 | Output | Return the answer and a route receipt. Adapter token counts are unknown unless supplied; reasoning is a component of output, not an additional total. No per-request data is saved by OS1. |
 
-Ordinary model fallback receives the packaged [OS1 prompt](OS1.txt). It can add input tokens. Skipping a model call and shortening a prompt are different mechanisms. These solvers cover specific English grammars, not arbitrary prose or every benchmark family.
+Since v0.3.1, ordinary fallback calls the host once with the original user text and **adds no OS1 prompt**. Keep your normal system instructions and model settings in the host adapter. For the previous prompt-injected behavior, explicitly set `OS1(provider=host_generate, include_os1_prompt=True)` or use `--os1-prompt` before the CLI subcommand. This opt-in can increase input tokens. It does not affect ABCD or an existing baseline. Solvers cover specific English grammars, not arbitrary prose.
 
 ## ABCD: stop paying for repeated intent classifications
 

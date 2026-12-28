@@ -54,6 +54,11 @@ def main():
     parser = argparse.ArgumentParser(prog="os1-runtime")
     parser.add_argument("--ollama", metavar="LOCAL_MODEL", help="opt in to a local model fallback")
     parser.add_argument("--intent-model", help="optional separate local model for retail intents")
+    parser.add_argument(
+        "--os1-prompt",
+        action="store_true",
+        help="opt in to the full OS1 prompt on ordinary model fallback (adds input tokens)",
+    )
     sub = parser.add_subparsers(dest="mode", required=True)
     ask = sub.add_parser("ask", help="one question; use - to read stdin")
     ask.add_argument("question")
@@ -73,6 +78,7 @@ def main():
         engine = OS1(
             ollama(args.ollama) if args.ollama else None,
             intent_provider=ollama(args.intent_model) if args.intent_model else None,
+            include_os1_prompt=args.os1_prompt,
         )
         if args.mode == "stream":
             stream(engine)

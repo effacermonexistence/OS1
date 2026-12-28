@@ -8,7 +8,7 @@ Use Python 3.12 and Git. Run these commands **on the host where the agent works*
 
 ```sh
 python3.12 -m venv .os1
-.os1/bin/python -m pip install 'os1-runtime[mcp] @ git+https://github.com/effacermonexistence/OS1.git@v0.3.0'
+.os1/bin/python -m pip install 'os1-runtime[mcp] @ git+https://github.com/effacermonexistence/OS1.git@v0.3.1'
 .os1/bin/os1-runtime ask 'What is (10 - 4) * 9?' --json
 ```
 
@@ -40,7 +40,7 @@ If your client launches tools with [uvx](https://docs.astral.sh/uv/guides/tools/
 ```json
 {
   "command": "uvx",
-  "args": ["--python", "3.12", "--from", "os1-runtime[mcp] @ git+https://github.com/effacermonexistence/OS1.git@v0.3.0", "os1-mcp"]
+  "args": ["--python", "3.12", "--from", "os1-runtime[mcp] @ git+https://github.com/effacermonexistence/OS1.git@v0.3.1", "os1-mcp"]
 }
 ```
 
@@ -87,7 +87,9 @@ def answer_with_os1(question, host_generate):
     return result.answer, result.receipt
 ```
 
-For the unchanged-control design used by the [BBEH review](../evidence/README.md), pass `OS1().answer(question, baseline=existing_text)` instead. That is a different experiment from a live callback, which receives the OS1 prompt on fallback.
+By default the live callback gets just the original user message, without an OS1 system prompt. Keep your own system instructions, model and settings inside `host_generate`, exactly as on your usual path. To opt in to the previous behavior, set `include_os1_prompt=True` on the Python runtime or put `--os1-prompt` before the CLI subcommand. The flag affects only a new ordinary fallback call, not ABCD, an accepted local solve or a supplied baseline.
+
+For the unchanged-control replay in the [BBEH review](../evidence/README.md), pass `OS1().answer(question, baseline=existing_text)`. That preserves the provided answer verbatim and makes no callback.
 
 ## C. Test your own work
 

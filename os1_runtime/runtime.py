@@ -127,8 +127,15 @@ class REVAS:
 
 class OS1:
     def __init__(
-        self, provider: Provider | None = None, *, intent_provider: Provider | None = None
+        self,
+        provider: Provider | None = None,
+        *,
+        intent_provider: Provider | None = None,
+        include_os1_prompt: bool = False,
     ):
+        if type(include_os1_prompt) is not bool:
+            raise TypeError("include_os1_prompt must be a boolean")
+        self._include_os1_prompt = include_os1_prompt
         self.provider = provider
         self.intent_provider = provider if intent_provider is None else intent_provider
 
@@ -169,10 +176,11 @@ class OS1:
                 pass
 
         def fallback():
-            messages = [
-                {"role": "system", "content": PROMPT},
-                {"role": "user", "content": question},
-            ]
+            # The host owns its existing system instructions and generation
+            # settings. An abstention must not add a policy prompt by default.
+            messages = [{"role": "user", "content": question}]
+            if self._include_os1_prompt and baseline is None and self.provider is not None:
+                messages.insert(0, {"role": "system", "content": PROMPT})
             return _fallback(messages, self.provider, baseline)
 
         return REVAS.adopt(accepted, value, fallback, route)

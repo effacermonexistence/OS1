@@ -78,16 +78,47 @@ class TestRuntime(unittest.TestCase):
     def test_model_path(self):
         model = Mock(return_value=Reply(" answer\n", "small", 10, 8, 4))
         result = OS1(model).answer("Explain a receipt")
-        model.assert_called_once_with(
-            [
-                {"role": "system", "content": PROMPT},
-                {"role": "user", "content": "Explain a receipt"},
-            ]
-        )
+        model.assert_called_once_with([{"role": "user", "content": "Explain a receipt"}])
+        self.assertEqual(result.receipt["adapter_calls"], 1)
+        self.assertEqual(result.receipt["decision"], "fallback")
         self.assertEqual(result.answer, " answer\n")
         self.assertEqual(result.receipt["reasoning_tokens"], 4)
         self.assertNotIn("Explain", json.dumps(result.receipt))
         self.assertEqual(PROMPT, (Path(__file__).resolve().parents[1] / "OS1.txt").read_text())
+
+    def test_fallback_preserves_the_host_request(self):
+        question = "  Explain this receipt.\n"
+        original = [
+            {"role": "system", "content": "Reply with one sentence."},
+            {"role": "user", "content": question},
+        ]
+        downstream = Mock(return_value="  Accepted.\n")
+
+        def host(messages):
+            return downstream(original[:1] + messages)
+
+        result = OS1(host).answer(question)
+        downstream.assert_called_once_with(original)
+        self.assertEqual(result.answer, "  Accepted.\n")
+
+    def test_prompt_is_opt_in_and_never_used_on_baseline_or_local_solve(self):
+        model = Mock(return_value="model answer")
+        engine = OS1(model, include_os1_prompt=True)
+        self.assertEqual(
+            engine.answer("What happened?", baseline="exact existing text").answer,
+            "exact existing text",
+        )
+        self.assertEqual(engine.answer("What is 7 * 8?").answer, "56")
+        model.assert_not_called()
+        engine.answer("What happened?")
+        model.assert_called_once_with(
+            [
+                {"role": "system", "content": PROMPT},
+                {"role": "user", "content": "What happened?"},
+            ]
+        )
+        with self.assertRaises(TypeError):
+            OS1(model, include_os1_prompt="false")
 
     def test_intent_gate_and_reset(self):
         model = Mock(return_value="other")
@@ -128,7 +159,7 @@ class TestRuntime(unittest.TestCase):
 
     def test_bundled_estimator(self):
         adapter = Mock(return_value="recover_password")
-        session = OS1(adapter).intent_session()
+        session = OS1(adapter, include_os1_prompt=True).intent_session()
         self.assertEqual(len(session.labels), 47)
         for _ in range(5):
             last = session.step(
