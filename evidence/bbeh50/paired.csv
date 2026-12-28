@@ -1,0 +1,51 @@
+id,family,control,prompt,runtime,decision
+bbeh50-00,temporal sequence,0,0,0,fallback
+bbeh50-01,zebra puzzles,0,0,0,fallback
+bbeh50-02,movie recommendation,0,0,0,fallback
+bbeh50-03,sarc triples,0,0,0,fallback
+bbeh50-04,geometric shapes,1,0,1,fallback
+bbeh50-05,object properties,0,0,0,fallback
+bbeh50-06,nycc,0,0,0,fallback
+bbeh50-07,causal understanding,1,1,1,fallback
+bbeh50-08,sarc triples,0,0,0,fallback
+bbeh50-09,causal understanding,0,0,0,fallback
+bbeh50-10,multistep arithmetic,0,0,1,adopt
+bbeh50-11,nycc,0,0,0,fallback
+bbeh50-12,hyperbaton,0,0,0,fallback
+bbeh50-13,word sorting,0,0,0,fallback
+bbeh50-14,time arithmetic,0,0,0,fallback
+bbeh50-15,time arithmetic,1,1,1,fallback
+bbeh50-16,boolean expressions,1,0,1,adopt
+bbeh50-17,dyck languages,0,0,1,adopt
+bbeh50-18,linguini,0,0,0,fallback
+bbeh50-19,disambiguation qa,1,0,1,fallback
+bbeh50-20,boolean expressions,0,0,1,adopt
+bbeh50-21,movie recommendation,0,1,0,fallback
+bbeh50-22,object properties,0,0,0,fallback
+bbeh50-23,web of lies,0,0,0,fallback
+bbeh50-24,movie recommendation,0,1,0,fallback
+bbeh50-25,shuffled objects,0,0,1,adopt
+bbeh50-26,multistep arithmetic,0,0,1,adopt
+bbeh50-27,shuffled objects,0,0,1,adopt
+bbeh50-28,geometric shapes,0,0,0,fallback
+bbeh50-29,object counting,0,0,0,fallback
+bbeh50-30,spatial reasoning,0,0,0,fallback
+bbeh50-31,temporal sequence,0,0,0,fallback
+bbeh50-32,spatial reasoning,0,0,0,fallback
+bbeh50-33,word sorting,0,0,0,fallback
+bbeh50-34,sportqa,0,0,0,fallback
+bbeh50-35,boolean expressions,0,0,1,adopt
+bbeh50-36,sportqa,0,0,0,fallback
+bbeh50-37,object counting,0,0,0,fallback
+bbeh50-38,sarc triples,0,0,0,fallback
+bbeh50-39,boardgame qa,0,0,0,fallback
+bbeh50-40,buggy tables,0,0,1,adopt
+bbeh50-41,zebra puzzles,0,0,0,fallback
+bbeh50-42,boardgame qa,1,1,1,fallback
+bbeh50-43,hyperbaton,0,0,0,fallback
+bbeh50-44,buggy tables,0,0,1,adopt
+bbeh50-45,disambiguation qa,0,1,0,fallback
+bbeh50-46,web of lies,0,0,0,fallback
+bbeh50-47,hyperbaton,0,0,0,fallback
+bbeh50-48,dyck languages,0,0,1,adopt
+bbeh50-49,linguini,0,0,0,fallback

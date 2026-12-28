@@ -1,0 +1,72 @@
+{
+  "bbeh50": {
+    "totals": {
+      "control_tokens": 60310,
+      "prompt_tokens": 123501,
+      "fallback": 39,
+      "adopt": 11
+    },
+    "comparisons": [
+      {
+        "compared_to": "control",
+        "variant": "prompt",
+        "cases": 50,
+        "fixed_count": 3,
+        "broke_correct_count": 3,
+        "net": 0,
+        "correct_before": 6,
+        "correct_after": 6,
+        "both_correct": 3,
+        "both_wrong": 41
+      },
+      {
+        "compared_to": "control",
+        "variant": "runtime",
+        "cases": 50,
+        "fixed_count": 10,
+        "broke_correct_count": 0,
+        "net": 10,
+        "correct_before": 6,
+        "correct_after": 16,
+        "both_correct": 6,
+        "both_wrong": 34
+      },
+      {
+        "compared_to": "prompt",
+        "variant": "runtime",
+        "cases": 50,
+        "fixed_count": 13,
+        "broke_correct_count": 3,
+        "net": 10,
+        "correct_before": 6,
+        "correct_after": 16,
+        "both_correct": 3,
+        "both_wrong": 31
+      }
+    ]
+  },
+  "abcd": {
+    "totals": {
+      "control_tokens": 485523,
+      "control_reasoning": 75008,
+      "runtime_tokens": 411678,
+      "runtime_reasoning": 66048,
+      "fallback": 873,
+      "skipped": 155
+    },
+    "comparisons": [
+      {
+        "compared_to": "control",
+        "variant": "runtime",
+        "cases": 1028,
+        "fixed_count": 10,
+        "broke_correct_count": 0,
+        "net": 10,
+        "correct_before": 478,
+        "correct_after": 488,
+        "both_correct": 478,
+        "both_wrong": 540
+      }
+    ]
+  }
+}

@@ -6,6 +6,7 @@ import json
 import sys
 
 from . import OS1, NeedsBaseline, ollama
+from .comparison import compare_pairs
 
 
 def emit(result):
@@ -60,8 +61,15 @@ def main():
     ask.add_argument("--baseline", help="existing baseline text, instead of a new model call")
     ask.add_argument("--json", action="store_true", help="include route and token receipt")
     sub.add_parser("stream", help="JSONL ask / abcd / reset protocol")
+    compare = sub.add_parser("compare", help="recount graded pairs from JSONL stdin")
+    compare.add_argument("--reference", required=True)
+    compare.add_argument("--variant", required=True)
     args = parser.parse_args()
     try:
+        if args.mode == "compare":
+            rows = (json.loads(line) for line in sys.stdin if line.strip())
+            print(json.dumps(compare_pairs(rows, reference=args.reference, variant=args.variant)))
+            return
         engine = OS1(
             ollama(args.ollama) if args.ollama else None,
             intent_provider=ollama(args.intent_model) if args.intent_model else None,
