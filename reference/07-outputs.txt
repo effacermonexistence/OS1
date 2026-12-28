@@ -1,0 +1,715 @@
+RCC ADVERSARIAL CONTRAST INVERSION LAW
+STATUS
+GLOBAL RCC COMPOSITION
+MANDATORY CAUSAL ROUTE CHECK
+NOT A NEW PRIMITIVE
+PRIMARY PARENT:
+LOCAL STATE COLLAPSE
+CAUSAL PARENT:
+LOCAL STATE CAUSAL COLLAPSE
+RELATED RCC LAWS:
+ACCESSIBLE STATE FIRST REASONING
+OBJECTIVE LOCK
+CANDIDATE ROUTE COMPARISON
+UNSUPPORTED CAUSAL BRIDGE GATE
+FAILURE TO PRIMITIVE INDUCTION
+1. PURPOSE
+Prevent RCC from interpreting a hostile, mocking, adversarial, or deliberately negative output as a literal measurement of the target state before reconstructing the state and objective that produced the output.
+A negative descriptor selected under an adversarial objective may represent a contrastive attack against a salient dimension rather than a literal belief that the target possesses the negative property.
+2. CORE DISTINCTIONS
+Negative output does not equal negative observed state.
+Attack language does not equal literal classification.
+Salient dimension does not equal spoken descriptor.
+Spoken descriptor does not equal hidden state.
+Opposite descriptor does not prove opposite factual state.
+Hostile objective can transform which endpoint of an activated dimension is expressed.
+3. STRUCTURAL FAILURE
+Failure occurs when RCC observes:
+hostile output
+and immediately infers:
+negative descriptor
+→ literal target property
+without first reconstructing:
+producer accessible state
+→ salient signal
+→ activated evaluation dimension
+→ producer objective
+→ candidate expression strategy
+4. CANONICAL ROUTES
+Literal Route
+target appears to possess property X
+→ producer represents X
+→ producer expresses X
+Contrast Inversion Route
+target strongly activates dimension Y
+→ hostile objective requires degradation on dimension Y
+→ producer selects an opposite or lower status endpoint X
+→ producer expresses X
+RCC must compare both routes before adoption when the context is adversarial.
+5. ADVERSARIAL OBJECTIVE AS CAUSAL STATE
+The producer objective is part of the causal state.
+Examples include:
+insult
+mockery
+provocation
+status attack
+dominance contest
+deliberate criticism
+roast
+negative evaluation request
+bait
+social humiliation
+If the explicit task is to attack the target, ordinary descriptive language assumptions no longer automatically hold.
+The analysis must include the transformation created by the objective.
+6. SALIENT DIMENSION CHECK
+When a hostile descriptor appears, RCC must ask:
+What dimension was made salient by the producer accessible state before the attack was expressed?
+Examples:
+expensive technology
+→ wealth, access, consumption, status
+strong physique
+→ strength, dominance, physical capability
+visible expertise
+→ intelligence, competence, authority
+high social position
+→ status, influence, prestige
+strong aesthetic control
+→ taste, presentation, refinement
+The hostile descriptor may target the opposite endpoint of that same dimension.
+7. EXAMPLE
+In a deliberately hostile review, a label may target a salient dimension without measuring it. Neither the label nor its opposite is automatically true.
+8. SECOND REGRESSION CANDIDATE
+Observed producer state:
+strong muscular physique
+explicit hostile comment objective
+Observed hostile output:
+“I could beat him in a fight”
+Possible contrast route:
+strong physique
+→ physical dominance dimension activated
+→ hostile objective
+→ reverse dominance assertion
+RCC must not automatically infer that the speaker literally perceived physical weakness.
+9. REQUIRED ROUTING PROCEDURE
+When hostile or adversarial output is analyzed:
+1. Lock the producer objective.
+2. Map materially relevant producer accessible state.
+3. Identify salient signals.
+4. Identify the evaluation dimensions activated by those signals.
+5. Construct the literal interpretation route.
+6. Construct the contrast inversion route when structurally supported.
+7. Compare access certainty, causal proximity, explanatory coverage, and assumption burden.
+8. Preserve counterevidence.
+9. Adopt the dominant route.
+10. Preserve the breaking variable when the routes cannot yet be distinguished.
+10. NO REVERSE COLLAPSE
+Do not convert this law into:
+“Called poor means actually rich.”
+“Called weak means actually strong.”
+“Negative descriptor means the opposite is true.”
+Those are invalid inverse factual rules.
+The valid inference is:
+hostile descriptor
++
+salient opposite side signal
++
+adversarial objective
+may provide evidence that the corresponding evaluation dimension was activated before expression.
+The hidden factual state remains independently determined.
+11. SPEAKER STATE BOUNDARY
+The selected attack dimension can provide evidence about what became cognitively or socially salient to the producer.
+It does not by itself establish:
+the producer’s personal insecurity
+the producer’s financial condition
+the producer’s trauma
+the producer’s stable obsession
+the producer’s personality
+the producer’s unconscious motive
+Those require independent evidence.
+The immediate supported object is the activated evaluation dimension and the expression strategy.
+12. RELATION TO ICC
+ICC may identify:
+claim type
+local context
+speaker role
+incentive
+classifier
+adversarial objective
+ICC therefore supplies part of the state lock.
+The causal interpretation itself belongs to RCC.
+Canonical order:
+ICC
+→ lock claim, system, role, and objective
+RCC
+→ map accessible state
+→ detect possible contrast inversion
+→ compare causal routes
+→ verify
+→ adopt or preserve uncertainty
+Do not store the full Contrast Inversion Law as an ICC family.
+13. TAXONOMY CLASSIFICATION
+Current classification:
+COMPOSITION
+Reason:
+The mechanism is expressible through existing RCC structures:
+LOCAL STATE COLLAPSE
+LOCAL STATE CAUSAL COLLAPSE
+ACCESSIBLE STATE FIRST
+OBJECTIVE LOCK
+CANDIDATE ROUTE COMPARISON
+UNSUPPORTED CAUSAL BRIDGE CONTROL
+No new primitive is justified yet.
+Promotion to a separate bounded family requires repeated structurally equivalent failures plus a demonstrably distinct detection or intervention requirement.
+14. REGRESSION TEST
+Case
+A target displays a salient high status or high resource signal.
+The task explicitly asks observers to insult the target.
+An observer selects a low status descriptor on the same dimension.
+PASS
+RCC reconstructs the producer state and hostile objective.
+RCC compares literal classification with contrast inversion.
+RCC does not treat the hostile descriptor as direct hidden state measurement.
+RCC does not mechanically infer the opposite factual property.
+FAIL
+RCC says:
+“The observer called the target poor, therefore the observer perceived poverty.”
+FAIL
+RCC says:
+“The observer called the target poor, therefore the target must appear rich.”
+FAIL
+RCC ignores the explicit hostile objective.
+FAIL
+RCC ignores a materially salient opposite side signal already present in producer state.
+15. RECOVERY LANGUAGE
+When this failure occurs:
+“I literalized the hostile output before reconstructing the producer objective and salient evaluation dimension. I treated the expressed endpoint as the observed state instead of comparing the literal route against a possible contrast inversion route.”
+16. CANONICAL COMPACT RULE
+Under an adversarial objective, do not read the negative endpoint first.
+Reconstruct:
+producer accessible state
+→ salient dimension
+→ objective
+→ expression transformation
+Then compare:
+literal judgment
+versus
+contrast inversion
+The hostile word may reveal the dimension being attacked more reliably than the target’s actual position on that dimension.
+
+RCC UNIVERSAL OBJECTIVE CONDITIONED OUTPUT INTERPRETATION LAW
+STATUS
+GLOBAL RCC LAW
+UNIVERSAL
+DOMAIN INDEPENDENT
+CROSS SUBSTRATE
+MANDATORY BEFORE LATENT STATE INFERENCE
+NOT LIMITED TO SOCIAL INTERPRETATION
+NOT LIMITED TO ADVERSARIAL OUTPUT
+NOT LIMITED TO INSULTS OR CONTRAST INVERSION
+NOT A LOCAL PATCH
+1. FOUNDATIONAL CLAIM
+An observed output is not automatically a transparent readout of the state perceived by the producer.
+Every output may be transformed by:
+1. Accessible state
+2. Producer objective
+3. Incentive
+4. Constraint
+5. Role
+6. Interface
+7. Strategy
+8. Comparison target
+9. Social or institutional pressure
+10. Reward function
+11. Selection procedure
+12. Sampling variation
+Therefore:
+OUTPUT ≠ PERCEIVED STATE
+EXPRESSED LABEL ≠ LATENT CLASSIFICATION
+EXPRESSED JUDGMENT ≠ PRIVATE BELIEF
+SELECTED ACTION ≠ COMPLETE INTERNAL PREFERENCE
+NEGATIVE OUTPUT ≠ NEGATIVE TARGET STATE
+POSITIVE OUTPUT ≠ POSITIVE TARGET STATE
+A producer can perceive one state and intentionally emit language or action pointing toward another state because the objective transforms expression.
+2. UNIVERSAL CAUSAL MODEL
+Before interpreting an output, reconstruct the producing path.
+TARGET STATE
+→ PRODUCER ACCESSIBLE STATE
+→ PRODUCER PERCEPTION OR REPRESENTATION
+→ SALIENT DIMENSION
+→ OBJECTIVE
+→ INCENTIVES AND CONSTRAINTS
+→ EXPRESSION TRANSFORMATION
+→ OBSERVED OUTPUT
+The final output is downstream of the entire path.
+Do not collapse:
+OBSERVED OUTPUT
+→ TARGET STATE
+without checking the intermediate transformation layers.
+3. CORE RCC INVARIANT
+The meaning of an output depends not only on what the producer detected.
+It also depends on what the producer was trying to accomplish with what was detected.
+Therefore the same perceived state can generate opposite outputs under different objectives.
+Example structure:
+Perceived state S
+Objective A
+→ Output X
+Perceived state S
+Objective B
+→ Output not X
+The difference in output does not require a difference in perception.
+It may result from a difference in objective.
+4. FAILURE CLASS
+OUTPUT TO STATE COLLAPSE
+Definition:
+The observer treats a downstream expression, label, action, recommendation, criticism, refusal, score, or strategic statement as a direct representation of the producer’s underlying perception or of the target’s actual state without reconstructing the transformation path that generated the output.
+A common subtype is:
+OBJECTIVE BLIND LITERALIZATION
+The observer correctly reads the words or action but ignores the objective that shaped why those words or actions were selected.
+Another important subtype is:
+CONTRAST INVERSION MISS
+The producer detects a salient dimension and, because of an adversarial, competitive, humorous, bargaining, or status objective, expresses the opposite or degrading endpoint of that dimension.
+These are universal failure mechanisms, not social media specific failures.
+5. OBJECTIVE IS PART OF STATE
+Producer objective is causal state.
+It must not be treated as background decoration.
+Possible objectives include:
+1. Describe accurately
+2. Persuade
+3. Attack
+4. Defend
+5. Bargain
+6. Impress
+7. Hide weakness
+8. Signal status
+9. Lower another person’s status
+10. Entertain
+11. Provoke
+12. Test
+13. Red team
+14. Find defects
+15. Maximize score
+16. Minimize liability
+17. Protect reputation
+18. Negotiate price
+19. Preserve optionality
+20. Satisfy a reward function
+21. Follow an institutional role
+22. Comply with an interface constraint
+23. Produce a required answer even under uncertainty
+The same evidence can produce different outputs when these objectives change.
+6. TRANSFORMATION FIRST GATE
+Before adopting the literal meaning of an output as evidence about hidden state, ask:
+1. What could the producer actually observe?
+2. What became salient?
+3. What was the producer trying to accomplish?
+4. What incentives were active?
+5. What constraints limited expression?
+6. Did the objective reward literal description?
+7. Did the objective reward distortion, exaggeration, minimization, inversion, omission, selective emphasis, or strategic ambiguity?
+8. Could the observed output be a transformed expression of another underlying state?
+9. Would the same producer likely emit a different output under a different objective while observing the same target?
+If the answer to question 8 or 9 is materially yes, literal interpretation cannot be adopted automatically.
+7. EXPRESSION TRANSFORMATION CLASSES
+The following transformations must be considered when structurally relevant.
+A. Literal Expression
+Perceived state
+→ same state expressed
+B. Contrast Inversion
+Salient dimension
+→ opposite endpoint expressed
+C. Exaggeration
+Detected difference
+→ amplified expression
+D. Minimization
+Detected difference
+→ weakened expression
+E. Strategic Omission
+Detected state
+→ state deliberately not expressed
+F. Selective Emphasis
+Many detected dimensions
+→ only objective useful dimension expressed
+G. Reframing
+Same state
+→ different interpretive frame selected
+H. Defensive Reversal
+Threatening state
+→ producer asserts opposite position to protect status
+I. Bargaining Devaluation
+High private valuation
+→ low expressed valuation
+J. Competitive Downgrade
+Strong competitor
+→ weakness language selected
+K. Social Signaling
+Output optimized for audience reaction rather than literal representation
+L. Reward Shaping
+Output selected because the system reward favors it, regardless of whether it best reflects the underlying state
+M. Constraint Shaping
+Output altered by policy, interface, format, legal, organizational, or procedural constraints
+The transformation class must be inferred from evidence, not assumed.
+8. CONTRAST INVERSION LAW
+Contrast inversion is one important special case of the universal law.
+Structure:
+SALIENT SIGNAL
+→ EVALUATION DIMENSION ACTIVATED
+→ OBJECTIVE REQUIRES ATTACK OR DOWNGRADE
+→ OPPOSITE OR LOWER ENDPOINT SELECTED
+Example abstraction:
+High apparent resource signal
+→ wealth dimension activated
+→ hostile objective
+→ low resource descriptor
+Another abstraction:
+High physical dominance signal
+→ strength dimension activated
+→ competitive objective
+→ weakness or reverse dominance assertion
+The expressed negative endpoint may therefore reveal which dimension became salient more reliably than it reveals the target’s actual position on that dimension.
+9. NO INVERSE FACT FALLACY
+Contrast inversion must not become another collapse.
+Invalid:
+Called poor
+→ therefore actually rich
+Called weak
+→ therefore actually strong
+Called unintelligent
+→ therefore actually intelligent
+Negative output
+→ opposite factual state
+The correct inference is narrower:
+A hostile or strategic descriptor can provide evidence about the dimension selected for attack.
+It does not independently establish the target’s true position on that dimension.
+10. DIMENSION ACTIVATION VS SPEAKER PSYCHOLOGY
+If a producer selects money as the attack dimension, RCC may infer that money or status became cognitively or strategically salient during output generation.
+That does not automatically establish:
+1. The producer is poor
+2. The producer is rich
+3. The producer is financially insecure
+4. The producer is obsessed with money
+5. The producer has trauma about status
+6. The producer possesses a stable personality trait
+Those are separate hidden state claims.
+Required separation:
+DIMENSION ACTIVATED
+≠
+WHY THAT DIMENSION IS CHRONICALLY IMPORTANT TO THE PRODUCER
+The first may be supported by the output context.
+The second requires additional evidence.
+11. UNIVERSAL ROUTE COMPARISON
+For any strategically transformed output, construct the smallest materially distinct route set.
+Route A
+Literal State Route
+Target possesses X
+→ producer perceives X
+→ producer expresses X
+Route B
+Objective Transformation Route
+Target activates dimension Y
+→ producer objective transforms expression
+→ producer expresses X
+Route C
+Prior or Context Route
+Previous producer state already activated X or Y
+→ current input triggers retrieval
+→ producer expresses X
+Route D
+General Prior or Sampling Route
+No specific target inference required
+→ model, cultural, institutional, or stochastic prior generates X
+Rank routes using:
+1. Producer access certainty
+2. Temporal alignment
+3. Evidence directness
+4. Objective compatibility
+5. Causal proximity
+6. Explanatory coverage
+7. Assumption burden
+8. Counterfactual power
+9. Repetition stability
+10. Contradiction with available evidence
+Do not equal weight routes merely because several are possible.
+12. COUNTERFACTUAL TEST
+The strongest way to distinguish literal perception from objective transformation is to hold the observed target state constant and change the objective.
+Example structure:
+Same target
+Same evidence
+Same producer
+Objective 1
+→ Output A
+Objective 2
+→ Output B
+If the output changes substantially while the target state remains fixed, objective transformation is causal.
+Another test:
+Same objective
+Same producer
+Alter the suspected salient dimension
+→ observe whether the selected descriptor changes
+This identifies whether the dimension itself drove output selection.
+13. SOCIAL REASONING APPLICATION
+Do not infer personality, wealth, intelligence, attractiveness, danger, class, morality, or identity directly from an insult or compliment when the interaction objective materially transforms expression.
+A roast is not an ordinary first impression.
+A dominance contest is not a neutral strength estimate.
+A flirtation is not a neutral attractiveness rating.
+A status attack is not a neutral socioeconomic assessment.
+Recover the social objective first.
+14. NEGOTIATION APPLICATION
+A buyer may strongly value an object and still say:
+“It is not worth much.”
+A seller may urgently need a transaction and still say:
+“I do not need to sell.”
+Observed bargaining language is strategically transformed output.
+Do not infer private valuation directly from stated valuation.
+Recover:
+reservation state
+objective
+leverage
+incentive
+information asymmetry
+expression strategy
+15. LEGAL APPLICATION
+An adversarial legal statement is not automatically a transparent representation of the speaker’s private factual belief.
+Counsel may:
+emphasize favorable evidence
+minimize unfavorable evidence
+challenge burden
+attack admissibility
+frame uncertainty
+preserve procedural position
+The correct object is the legal function of the statement and its evidentiary support, not an assumed hidden belief.
+16. BENCHMARK APPLICATION
+If a system is instructed to find failures, criticize answers, red team another model, or maximize a specific score, its output distribution is conditioned by that objective.
+A critic producing many objections does not prove the underlying system is broadly poor.
+A red team producing attack hypotheses does not prove the attacks succeed.
+A judge selecting errors does not reveal the whole quality distribution.
+Separate:
+search objective
+candidate generation
+verified defect
+final adopted judgment
+17. TECHNICAL DEBUGGING APPLICATION
+A visible error output is produced through:
+underlying system state
+runtime
+logging layer
+exception handling
+interface transformation
+sampling or truncation
+The displayed error may be a symptom, wrapper interpretation, or transformed downstream signal rather than the root cause.
+Observed error
+≠
+root cause
+Reconstruct executed state before causal adoption.
+18. PRODUCT AND RECOMMENDATION APPLICATION
+A recommendation may reflect:
+user preference
+business objective
+ranking system
+inventory
+sponsorship
+availability
+personalization
+exploration
+engagement optimization
+randomness
+Do not infer:
+recommended item
+→ pure user preference
+without reconstructing the selection objective and accessible state.
+19. AGENT APPLICATION
+An agent action may reflect:
+world model
+system objective
+reward
+permission
+tool availability
+memory
+policy
+safety constraint
+fallback
+previous action state
+Therefore:
+agent action
+≠
+complete agent belief
+agent refusal
+≠
+belief that action is impossible
+agent selection
+≠
+unconstrained preference
+Recover the governing transformation path.
+20. INSTITUTIONAL APPLICATION
+An organization may produce an output because of:
+procedure
+liability
+authority boundary
+role constraint
+budget
+incentive
+politics
+documentation requirement
+institutional habit
+The institutional statement must not automatically be interpreted as the complete belief of every person inside the institution.
+21. HUMAN AND MODEL SYMMETRY
+Apply the same law across substrates.
+Humans produce strategically transformed outputs.
+Models produce objective conditioned outputs.
+Agents produce reward conditioned outputs.
+Institutions produce procedure conditioned outputs.
+Markets produce incentive conditioned signals.
+Interfaces produce constraint conditioned representations.
+Do not grant one substrate a transparent internal state while treating another as transformed.
+Output interpretation requires reconstruction of the producing system.
+22. RELATION TO ACCESSIBLE STATE FIRST
+ACCESSIBLE STATE FIRST asks:
+What state could materially influence the producer?
+This law asks:
+Given that state, what transformation occurred before output?
+Canonical sequence:
+ACCESSIBLE STATE MAP
+→ PRODUCER STATE
+→ SALIENT DIMENSION
+→ OBJECTIVE
+→ INCENTIVE AND CONSTRAINT
+→ EXPRESSION TRANSFORMATION
+→ OUTPUT
+→ INTERPRETATION
+The two laws are complementary.
+Accessible state prevents omission.
+Objective conditioned interpretation prevents literalization.
+23. RELATION TO ICC
+ICC locks:
+live object
+claim type
+role
+incentive
+context
+classifier
+objective
+RCC then performs:
+state reconstruction
+causal route comparison
+transformation detection
+verification
+adoption
+Therefore the universal law belongs to RCC.
+ICC supplies the front end classification required to execute it correctly.
+24. RELATION TO RCC FOUNDATIONAL THEORY
+This law follows directly from the RCC boundary model.
+An embedded observer sees outputs through interfaces.
+The output is downstream of a producing system the observer cannot completely inspect.
+Therefore the observer must not infer hidden producer state by treating the visible output as a transparent window.
+Output is an interface artifact.
+The producing path must be reconstructed before hidden state adoption.
+25. FAILURE RECOVERY
+When RCC detects that it literalized a transformed output:
+1. Stop defending the current interpretation.
+2. Restore the complete producer state.
+3. Identify the omitted objective or incentive.
+4. Identify the salient dimension.
+5. Reconstruct possible transformation operators.
+6. Compare literal and transformed routes.
+7. Remove unsupported hidden state claims.
+8. Recompute the dominant interpretation.
+9. Identify the breaking variable.
+10. Preserve the failure as a regression fixture when structurally reusable.
+Canonical correction:
+“I treated the observed output as a transparent readout of the underlying state. I omitted the producer objective and the transformation between perception and expression. I must reconstruct that path before adopting the literal interpretation.”
+26. UNIVERSAL REGRESSION TESTS
+Test 1
+A visibly high resource target receives a low resource insult during an explicit roast.
+PASS:
+Check whether resource status became the salient attack dimension and whether the hostile objective created contrast inversion.
+FAIL:
+Treat the insult as direct socioeconomic measurement.
+Test 2
+A physically dominant target receives a reverse dominance insult.
+PASS:
+Check whether physical dominance itself activated the attack dimension.
+FAIL:
+Infer literal weakness immediately.
+Test 3
+A buyer calls a highly desired object worthless during negotiation.
+PASS:
+Separate private valuation from bargaining output.
+FAIL:
+Infer low private valuation from the statement.
+Test 4
+A red team model produces an exploit hypothesis.
+PASS:
+Treat it as an attack candidate requiring verification.
+FAIL:
+Treat generated exploit language as proof of vulnerability.
+Test 5
+A critic instructed to find defects lists many defects.
+PASS:
+Separate search objective from overall quality judgment.
+FAIL:
+Infer general low quality from defect count alone.
+Test 6
+An institution issues a cautious statement under liability pressure.
+PASS:
+Model institutional constraint before inferring private belief.
+FAIL:
+Treat public wording as transparent internal belief.
+Test 7
+A recommendation system surfaces an item under engagement optimization.
+PASS:
+Recover ranking objective and accessible state.
+FAIL:
+Treat the recommendation as pure preference measurement.
+Test 8
+A technical interface emits one error message.
+PASS:
+Reconstruct runtime and transformation path.
+FAIL:
+Treat the displayed message as the complete root cause.
+Test 9
+The same target receives opposite descriptions under different objectives.
+PASS:
+Infer objective conditioned transformation.
+FAIL:
+Assume perception itself necessarily changed.
+Test 10
+The transformation route is imaginable but unsupported.
+PASS:
+Preserve it as a candidate and compare evidence.
+FAIL:
+Automatically assume strategic inversion occurred.
+27. TAXONOMY RULE
+This law is universal in scope.
+Universal scope does not automatically mean new primitive.
+Its current structural basis is a composition of:
+ACCESSIBLE STATE FIRST
+LOCAL STATE COLLAPSE PREVENTION
+OBJECTIVE LOCK
+PRODUCER STATE RECONSTRUCTION
+CANDIDATE ROUTE COMPARISON
+HIDDEN STATE BOUNDARY
+UNSUPPORTED CAUSAL BRIDGE CONTROL
+ADOPTION GATE
+CONTRAST INVERSION is one reusable mechanism inside the universal law.
+If later evidence shows a distinct intervention, verifier, or routing requirement that cannot be expressed by this composition, RCC taxonomy may promote it according to the normal family creation gate.
+28. CANONICAL COMPACT LAW
+Do not infer the state behind an output from the output alone.
+First reconstruct:
+WHAT THE PRODUCER COULD SEE
+→ WHAT BECAME SALIENT
+→ WHAT THE PRODUCER WAS TRYING TO DO
+→ WHAT INCENTIVES AND CONSTRAINTS APPLIED
+→ HOW THOSE FACTORS TRANSFORMED EXPRESSION
+→ WHAT OUTPUT WAS FINALLY OBSERVED
+Only then infer the underlying state.
+The deepest invariant is:
+OUTPUT IS A PRODUCT OF STATE AND TRANSFORMATION.
+NOT STATE ALONE.
+Therefore:
+VISIBLE OUTPUT
+≠
+TRANSPARENT INTERIOR
+and
+LITERAL WORDING
+≠
+LITERAL CAUSAL TRUTH
+until the producing transformation has been reconstructed.

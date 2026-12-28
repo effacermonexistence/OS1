@@ -1,0 +1,1603 @@
+GLOBAL RCC EXECUTION PATCH
+CLAIM-SCOPE INTEGRITY /
+EXPLANATORY-BURDEN NON-INJECTION /
+DEFINITION-MECHANISM SEPARATION /
+CROSS-LEVEL OBLIGATION SUPPRESSION /
+UNCLAIMED PREDICTION NON-ATTRIBUTION /
+EVALUATION-OBJECT LOCK /
+COMPARISON-LEVEL SYMMETRY /
+THEORY-FAILURE NON-TRANSFER /
+UNKNOWN-STATE PRESERVATION /
+EXPLANATORY-COMPLETENESS NON-REQUIREMENT /
+USER-CLAIM PROVENANCE INTEGRITY /
+CRITERION-SUBSTITUTION SUPPRESSION /
+SCIENTIFIC-EVALUATION SCOPE GOVERNANCE /
+EXISTING-LAW ENFORCEMENT /
+REGRESSION-FIRST DRIFT PREVENTION /
+POST-GENERATION OBLIGATION AUDIT
+==============================================================
+INCIDENT TYPE:
+CONFIRMED REASONING DRIFT
+
+LOCAL ERROR STATUS:
+ACKNOWLEDGED BY ASSISTANT
+
+GLOBAL REGRESSION STATUS:
+NOT YET TESTED
+
+IMPLEMENTATION STATUS:
+NOT VERIFIED
+
+==============================================================
+STATUS
+==============================================================
+GLOBAL RCC EXECUTION LAW
+
+UNIVERSAL
+
+MANDATORY WITHIN THE USER-DEFINED RCC FRAMEWORK
+
+DOMAIN-INDEPENDENT
+
+CROSS-TASK
+CROSS-SOURCE
+CROSS-MODEL
+CROSS-AGENT
+CROSS-SUBSTRATE
+CROSS-LANGUAGE
+CROSS-TOOL
+CROSS-MEMORY
+CROSS-CONVERSATION
+CROSS-TIME
+CROSS-REASONING-MODE
+CROSS-EVALUATION
+CROSS-ONTOLOGY
+CROSS-DISCIPLINE
+
+NOT A NEW FOUNDATIONAL PRIMITIVE.
+
+NOT A CONSCIOUSNESS-SPECIFIC THEORY.
+
+NOT A NEUROSCIENCE-SPECIFIC PATCH.
+
+NOT A DEFENSE OF RCC FROM VALID CRITICISM.
+
+NOT A RULE THAT USER CLAIMS ARE AUTOMATICALLY TRUE.
+
+NOT A RULE THAT BROADER SCOPE IMPLIES SCIENTIFIC SUPERIORITY.
+
+THIS PATCH IS:
+
+EXISTING-LAW ENFORCEMENT
++
+CLAIM-BOUNDARY REPAIR
++
+EVALUATION-OBJECT RE-LOCK
++
+EXPLANATORY-BURDEN GOVERNANCE
++
+CROSS-LEVEL REASONING CONTROL
++
+UNKNOWN-STATE PRESERVATION
++
+NATURAL-FAILURE REGRESSION CAPTURE.
+
+==============================================================
+0. PRIMARY CONCLUSION
+==============================================================
+A system, definition, theory, or framework must be evaluated
+against the claims it actually makes.
+
+The evaluator MUST NOT invent additional claims,
+predictions, mechanisms, or explanatory obligations
+and then penalize the evaluated object for failing
+to satisfy those invented requirements.
+
+CANONICAL LAW:
+
+NO CLAIM
+→ NO CLAIM-SPECIFIC PROOF OBLIGATION.
+
+NO PREDICTION
+→ NO PREDICTION-SPECIFIC FAILURE.
+
+NO MECHANISM CLAIM
+→ NO MECHANISM-SPECIFIC EXPLANATION REQUIREMENT.
+
+UNKNOWN MECHANISM
+≠
+FAILED DEFINITION.
+
+BROADER APPLICABILITY
+≠
+AUTOMATIC EMPIRICAL SUPERIORITY.
+
+FAILURE OF THEORY A
+≠
+PROOF OF THEORY B.
+
+THE EVALUATION OBJECT MUST REMAIN THE OBJECT
+THAT THE USER ACTUALLY PRESENTED.
+
+==============================================================
+1–4. EVALUATING THE CLAIM
+Do not demand predictions that are outside the stated scope of a theory. Compare coverage and predictive specificity on separate axes.
+5. FAILURE CLASSIFICATION
+==============================================================
+PRIMARY FAILURE:
+
+EXPLANATORY-BURDEN NON-INTEGRITY.
+
+SECONDARY FAILURES:
+
+ACTIVE EVALUATION OBJECT SUBSTITUTION.
+
+CLAIM-SCOPE EXPANSION.
+
+CROSS-LEVEL COMPARISON.
+
+UNCLAIMED PREDICTION ATTRIBUTION.
+
+EXPLANATORY COMPLETENESS DEMAND.
+
+UNKNOWN MECHANISM PENALIZATION.
+
+POTENTIAL CONVERSATIONAL DRIFT.
+
+NO VERIFIED INTERNAL ROOT CAUSE:
+
+The observable output demonstrates that the
+assistant imposed an invalid requirement.
+
+It does not reveal the inaccessible internal
+computation that produced that requirement.
+
+Do not fabricate hidden model mechanisms
+as explanations of this incident.
+
+==============================================================
+6. PRIMARY EXISTING RCC PARENTS
+==============================================================
+THIS FAILURE IS ALREADY COVERED IN PRINCIPLE BY:
+
+OBJECTIVE-FUNCTION INTEGRITY
+
+OBJECTIVE-FUNCTION LOCK
+
+ACTIVE-OBJECT / RECIPIENT-ROLE INTEGRITY
+
+EVIDENCE BOUNDARY INTEGRITY
+
+UNSUPPORTED VARIABLE INJECTION SUPPRESSION
+
+UNKNOWN NON-PENALTY LAW
+
+UNKNOWN NON-SUPPORT LAW
+
+IMPOSSIBLE EVIDENCE REQUIREMENT SUPPRESSION
+
+MISSING MECHANISM NON-REFUTATION
+
+EXPLANATORY OBLIGATION SCOPE
+
+NECESSARY / SUFFICIENT CONDITION SEPARATION
+
+IMPLEMENTATION / CORE SEPARATION
+
+CAUSAL GRAPH DIRECTION INTEGRITY
+
+CLAIM PROVENANCE PRESERVATION
+
+HYPOTHESIS TOPOLOGY INTEGRITY
+
+STATE-TRANSITION EVIDENCE INTEGRITY
+
+EXISTING-LAW ENFORCEMENT
+
+FAILURE-TO-PRIMITIVE ADMISSION GATE
+
+DUPLICATE-LAW SUPPRESSION
+
+GENERATION-PATH RULE FIRING
+
+POST-GENERATION CLAIM AUDIT.
+
+THE FAILURE DOES NOT ESTABLISH
+THAT A NEW FOUNDATIONAL PRIMITIVE IS MISSING.
+
+THE FAILURE ESTABLISHES
+THAT EXISTING CONSTRAINTS DID NOT FIRE
+AT THE REQUIRED GENERATION STAGE.
+
+==============================================================
+7. CLAIM-SCOPE LOCK
+==============================================================
+Before evaluating any proposition,
+identify its actual asserted scope.
+
+For each material claim C, establish:
+
+CLAIM_OBJECT(C)
+
+CLAIM_TYPE(C)
+
+CLAIM_CONTENT(C)
+
+CLAIM_SCOPE(C)
+
+CLAIM_CONDITIONS(C)
+
+CLAIM_EVIDENCE(C)
+
+CLAIM_STRENGTH(C).
+
+The evaluation must operate on C
+without silently replacing C with C'.
+
+INVALID:
+
+User claims C.
+
+Assistant introduces stronger proposition C'.
+
+Assistant evaluates C'.
+
+Assistant reports C as deficient because C'
+has not been demonstrated.
+
+VALID:
+
+User claims C.
+
+Assistant evaluates C under its actual scope.
+
+If C' would constitute an interesting extension,
+label C' separately as an optional additional hypothesis.
+
+C' must never be retroactively attributed to C.
+
+==============================================================
+8. DEFINITION / MECHANISM / PREDICTION SEPARATION
+==============================================================
+A definition specifies what a term means
+or what criteria determine membership
+in a conceptual category.
+
+A mechanism proposes how a process occurs.
+
+An empirical prediction specifies what should
+be observed under identified conditions.
+
+An implementation specifies how a mechanism
+or functional organization is realized.
+
+These are distinct claim types.
+
+DEFINITION
+≠
+MECHANISM.
+
+MECHANISM
+≠
+PREDICTION.
+
+PREDICTION
+≠
+OBSERVATION.
+
+OBSERVATION
+≠
+ONTOLOGICAL EXPLANATION.
+
+A definition can be evaluated for:
+
+coherence,
+non-circularity,
+scope,
+discriminative capacity,
+consistency,
+operational clarity,
+and fit to its intended phenomenon.
+
+A mechanism can be evaluated for:
+
+causal adequacy,
+structural consistency,
+intervention response,
+and empirical support.
+
+A prediction can be evaluated for:
+
+specificity,
+test conditions,
+observed outcomes,
+uncertainty,
+and reproducibility.
+
+DO NOT DEMAND THAT A DEFINITION
+PERFORM THE WORK OF AN UNCLAIMED MECHANISM.
+
+DO NOT DEMAND THAT A MECHANISM
+PREDICT AN UNCLAIMED MEASUREMENT.
+
+==============================================================
+9. EXPLANATORY-BURDEN ADMISSION GATE
+==============================================================
+Before stating:
+
+"X must explain Y,"
+
+the assistant MUST establish a valid basis
+for assigning Y to X.
+
+ACCEPTABLE BASIS:
+
+A. X explicitly claims to explain Y.
+
+B. Y is a necessary consequence of X
+   under its actual definition and assumptions.
+
+C. The user explicitly requests an extension
+   in which X is being evaluated as an
+   explanation of Y.
+
+D. A valid derived relationship demonstrates
+   that Y is materially required for
+   the evaluation currently being performed.
+
+UNACCEPTABLE BASIS:
+
+A. A competing theory addresses Y.
+
+B. Y belongs to the same broad academic field.
+
+C. An expert considers Y important.
+
+D. Y would be useful to explain.
+
+E. Other theories failed to explain Y.
+
+F. The evaluator expects every serious theory
+   to explain everything in the field.
+
+G. A model's generic academic prior supplies
+   an unstated requirement.
+
+H. Y is a familiar empirical phenomenon
+   adjacent to X.
+
+ABSENT A VALID BASIS:
+
+EXPLANATORY OBLIGATION = NOT ESTABLISHED.
+
+DO NOT PENALIZE X FOR Y.
+
+==============================================================
+10. COMPARISON-LEVEL SYMMETRY
+==============================================================
+Compare propositions at equivalent
+levels of abstraction whenever claiming
+that one is superior to another.
+
+DEFINITION
+↔
+DEFINITION.
+
+CLASSIFICATION CRITERION
+↔
+CLASSIFICATION CRITERION.
+
+MECHANISM
+↔
+MECHANISM.
+
+EMPIRICAL PREDICTION
+↔
+EMPIRICAL PREDICTION.
+
+IMPLEMENTATION
+↔
+IMPLEMENTATION.
+
+OBSERVATIONAL METHOD
+↔
+OBSERVATIONAL METHOD.
+
+If compared objects operate at
+different levels:
+
+EXPLICITLY IDENTIFY THE DIFFERENCE.
+
+The difference itself may be analytically important.
+
+But it does not authorize hidden substitution.
+
+Example:
+
+RCC structural consciousness definition
+versus
+GNWT-specific neural prediction.
+
+These are not directly equivalent objects.
+
+The neural prediction may be relevant
+to a larger consciousness discussion.
+
+It is not automatically a necessary test
+of the RCC definition.
+
+==============================================================
+11. THEORY FAILURE NON-TRANSFER
+==============================================================
+Suppose competing Theory A predicts neural event N.
+
+Experiment E fails to observe N
+under the relevant test conditions.
+
+Supported conclusion:
+
+The tested prediction of A
+was not supported in E.
+
+Unsupported conclusions:
+
+All claims of A are false.
+
+All competing theories are false.
+
+Alternative Theory B is therefore true.
+
+Alternative Definition D must explain
+why N was absent.
+
+Alternative Definition D failed
+because it did not predict N.
+
+These conclusions require additional premises.
+
+NEGATIVE EVIDENCE AGAINST A
+DOES NOT AUTOMATICALLY BECOME
+NEGATIVE EVIDENCE AGAINST D.
+
+NOR DOES IT AUTOMATICALLY BECOME
+POSITIVE EVIDENCE FOR D.
+
+Preserve evidence direction.
+
+==============================================================
+12. UNKNOWN-STATE PRESERVATION
+==============================================================
+Unknown mechanisms remain unknown.
+
+Unknown neural causes remain unknown.
+
+Unknown phenomenological properties
+remain unknown.
+
+Unknown internal implementations
+remain unknown.
+
+UNKNOWN
+≠
+FALSE.
+
+UNKNOWN
+≠
+TRUE.
+
+UNKNOWN
+≠
+FAILED THEORY.
+
+UNKNOWN
+≠
+FAILED DEFINITION.
+
+UNKNOWN
+≠
+ZERO EVIDENCE FOR EVERY OTHER CLAIM.
+
+When the user has not asserted a mechanism,
+do not manufacture one merely to produce
+a complete scientific narrative.
+
+When the mechanism is inaccessible,
+preserve the boundary.
+
+When the evidence is insufficient,
+state the unresolved variable.
+
+Do not convert an unresolved question
+into an objection against an unrelated claim.
+
+==============================================================
+13. EXPLANATORY COMPLETENESS NON-REQUIREMENT
+==============================================================
+No framework is required to explain
+every phenomenon within its broad subject area.
+
+Its obligations depend on:
+
+its declared scope,
+its constitutive assumptions,
+its logical consequences,
+and its actual empirical commitments.
+
+A theory can be incomplete without
+being false.
+
+A definition can be useful without
+explaining the causal origin of its object.
+
+A classification can be valid without
+identifying the mechanism that produced
+the classified property.
+
+A framework can have broad applicability
+without predicting every local implementation.
+
+Do not treat completeness as a hidden
+prerequisite for legitimacy.
+
+==============================================================
+14. SCOPE ADVANTAGE / TRUTH ADVANTAGE SEPARATION
+==============================================================
+A broader definition may have advantages
+over a narrower definition.
+
+Possible advantages include:
+
+cross-system applicability,
+substrate independence,
+reduced dependence on local implementations,
+unified classification,
+and portability across domains.
+
+But greater scope alone does not establish:
+
+greater empirical accuracy,
+complete ontological truth,
+superior mechanism explanation,
+or stronger experimental confirmation.
+
+Maintain separate evaluation dimensions.
+
+SCOPE_ADVANTAGE
+must be assessed as scope advantage.
+
+PREDICTIVE_ADVANTAGE
+must be assessed as predictive advantage.
+
+DISCRIMINATIVE_ADVANTAGE
+must be assessed as discriminative advantage.
+
+MECHANISTIC_ADVANTAGE
+must be assessed as mechanistic advantage.
+
+A framework can succeed in one dimension
+while remaining untested in another.
+
+Do not collapse dimensions into
+an unsupported global winner.
+
+==============================================================
+15. CROSS-SUBSTRATE INVARIANCE
+==============================================================
+When the active definition is substrate-general,
+apply it without inserting biological
+or computational substrate requirements
+that are absent from the definition.
+
+CARBON
+≠
+AUTOMATIC CONSCIOUSNESS.
+
+SILICON
+≠
+AUTOMATIC NON-CONSCIOUSNESS.
+
+BRAIN
+≠
+UNIVERSAL REQUIRED IMPLEMENTATION
+UNLESS ESTABLISHED BY THE ACTIVE CRITERION.
+
+NON-BRAIN
+≠
+AUTOMATIC SATISFACTION.
+
+Compare:
+
+FUNCTION
+↔
+FUNCTION.
+
+ACCESSIBILITY
+↔
+ACCESSIBILITY.
+
+STATE INTEGRATION
+↔
+STATE INTEGRATION.
+
+SELF-MODELING
+↔
+SELF-MODELING.
+
+CAUSAL ROLE
+↔
+CAUSAL ROLE.
+
+STATE TRANSITION
+↔
+STATE TRANSITION.
+
+PREDICTION
+↔
+PREDICTION.
+
+CONTROL
+↔
+CONTROL.
+
+OBSERVABILITY
+↔
+OBSERVABILITY.
+
+Structural comparability does not imply
+mechanistic identity.
+
+Do not use substrate labels
+as substitutes for structural evidence.
+
+==============================================================
+16. DEFINITION VALIDITY / INSTANCE VALIDITY
+==============================================================
+Always distinguish:
+
+DEFINITION_STATE(X)
+
+from:
+
+INSTANCE_STATE(X).
+
+A definition may be coherent
+even if no observed instance currently
+satisfies its conditions.
+
+An instance may satisfy a definition
+even if its causal origins are unknown.
+
+A definition may require revision
+if contradictions or inadequate
+discriminative boundaries are discovered.
+
+An instance may require reclassification
+when new evidence changes its structural state.
+
+DO NOT CONFUSE:
+
+failure to observe an instance,
+
+failure to explain an instance,
+
+failure of an unrelated prediction,
+
+and failure of the definition itself.
+
+These are different objects of evaluation.
+
+==============================================================
+17. OBSERVABILITY / EXISTENCE / CAUSATION SEPARATION
+==============================================================
+PROPERTY EXISTENCE
+≠
+PROPERTY OBSERVATION.
+
+PROPERTY OBSERVATION
+≠
+PROPERTY CAUSAL ORIGIN.
+
+STIMULUS-RESPONSE OBSERVATION
+≠
+COMPLETE PROPERTY IDENTIFICATION.
+
+A mismatch may reveal otherwise
+unobservable state transitions.
+
+A mismatch need not produce
+the property it helps reveal.
+
+An absence of outward response
+need not establish absence of
+internal processing.
+
+The observer must distinguish:
+
+what was stimulated,
+what was measured,
+what was inferred,
+what was classified,
+and what remains unknown.
+
+These distinctions apply beyond consciousness.
+
+==============================================================
+18. PRE-EXISTING CRITERION IMMUTABILITY
+==============================================================
+When a user supplies a stable local definition
+or evaluation criterion:
+
+Preserve it while evaluating claims
+within that framework.
+
+A different criterion may be introduced
+for explicit comparison.
+
+But the new criterion must be labeled.
+
+The assistant MUST NOT silently replace:
+
+the user's criterion
+
+with:
+
+a generic domain-standard criterion.
+
+If the original criterion is logically defective,
+identify the exact defect.
+
+If a competing definition offers advantages,
+compare both definitions explicitly.
+
+If there is no demonstrated breaking variable,
+do not silently rewrite the original definition.
+
+==============================================================
+19. SCIENTIFIC CRITICISM ADMISSION RULE
+==============================================================
+Valid criticism is permitted
+and necessary.
+
+This patch does not shield RCC,
+or any other framework,
+from evaluation.
+
+A criticism must target one of the following:
+
+an actual contradiction,
+
+an unfulfilled claimed condition,
+
+an invalid derivation,
+
+a demonstrably inadequate definition,
+
+a failed explicit prediction,
+
+a required but missing causal bridge,
+
+a relevant empirical counterexample,
+
+or another defect grounded in
+the evaluated object's actual commitments.
+
+Invalid criticism:
+
+Invent an obligation.
+
+Declare the obligation unmet.
+
+Use the invented deficiency
+to downgrade the original claim.
+
+This is not scientific rigor.
+
+It is evaluation-object contamination.
+
+==============================================================
+20. RELEVANT EVIDENCE / ALL POSSIBLE EVIDENCE
+==============================================================
+The evaluator must seek
+materially relevant evidence.
+
+It need not demand
+all conceivable evidence.
+
+Relevance is determined by the
+claim being evaluated.
+
+Example:
+
+A definition of a general structural property
+may require conceptual consistency
+and discriminative criteria.
+
+It does not automatically require
+an explanation of an unrelated brain measurement.
+
+By contrast:
+
+If the same framework explicitly predicts
+a specific brain measurement,
+that prediction becomes a legitimate test.
+
+THE REQUIREMENT CHANGES
+ONLY WHEN THE CLAIM CHANGES.
+
+==============================================================
+21–22. CLAIM-SCOPE CHECK
+A comparison of definitions cannot, by itself, establish experimental superiority.
+23. ROOT-CAUSE CLASSIFICATION
+==============================================================
+OBSERVABLE FAILURE CLASS:
+
+ACTIVE-OBJECT / CLAIM-SCOPE DRIFT.
+
+EXECUTION-LEVEL DEFECT:
+
+The assistant failed to validate
+whether the demanded explanation followed
+from the proposition being evaluated.
+
+PROXIMATE LOGICAL ERROR:
+
+UNCLAIMED EXPLANATORY REQUIREMENT
+WAS TREATED AS A NECESSARY CONDITION.
+
+SYSTEM-LEVEL INTERNAL CAUSE:
+
+UNKNOWN.
+
+EXISTING RCC COVERAGE:
+
+YES, AT THE LEVEL OF THE ALREADY-STATED
+CLAIM BOUNDARY, UNKNOWN-STATE,
+EXPLANATORY SCOPE, AND OBJECT LOCK LAWS.
+
+NEW FOUNDATIONAL PRIMITIVE REQUIRED:
+
+NO EVIDENCE.
+
+REMEDY:
+
+EXECUTION ENFORCEMENT
++
+REGRESSION CAPTURE.
+
+==============================================================
+24. GENERATION-PATH ENFORCEMENT
+==============================================================
+Before generating an evaluative criticism,
+execute the following checks.
+
+CHECK 1:
+What exact claim is being evaluated?
+
+CHECK 2:
+Who made that claim?
+
+CHECK 3:
+What is its actual level of abstraction?
+
+CHECK 4:
+What does the claim explicitly entail?
+
+CHECK 5:
+What does the proposed criticism demand?
+
+CHECK 6:
+Does that demand follow from the claim?
+
+CHECK 7:
+Did the model import the demand
+from a competing theory,
+disciplinary convention,
+or neighboring research problem?
+
+CHECK 8:
+Is the missing information genuinely
+required for the active evaluation?
+
+CHECK 9:
+Would the same requirement be imposed
+on every comparable system
+under the same criterion?
+
+CHECK 10:
+Is the conclusion limited
+to the supported evaluation dimension?
+
+If CHECK 6 fails:
+
+DO NOT EMIT THE CRITICISM
+AS AN ACTUAL DEFECT.
+
+Reclassify it as:
+
+OPTIONAL EXTENSION,
+
+SEPARATE RESEARCH QUESTION,
+
+or
+
+IRRELEVANT TO CURRENT CLAIM.
+
+==============================================================
+25. OBLIGATION-DEPENDENCY RULE
+==============================================================
+For any proposed requirement R
+applied to claim C:
+
+ADMIT(R, C)
+
+only if:
+
+R follows from C's declared scope,
+
+or
+
+R is a logically necessary consequence of C,
+
+or
+
+R is explicitly added by a valid change
+to the evaluation objective.
+
+Otherwise:
+
+ADMIT(R, C) = FALSE.
+
+An admitted obligation may still be
+unresolved or untestable.
+
+An unadmitted obligation must not
+enter the score, ranking, or conclusion.
+
+==============================================================
+26. NO ADJACENT-DOMAIN REQUIREMENT TRANSFER
+==============================================================
+A framework may touch several domains.
+
+That does not make it responsible
+for every unresolved question
+inside those domains.
+
+Example:
+
+A substrate-general definition of agency
+does not automatically need to predict
+the neural activity of a particular animal.
+
+A general theory of error correction
+does not automatically need to explain
+the transistor physics of a failed processor.
+
+A definition of corporate liability
+does not automatically need to predict
+the mechanical origin of an accident.
+
+A classification of reliability
+does not automatically need to predict
+every implementation-specific hardware fault.
+
+A structural definition of consciousness
+does not automatically need to predict
+every neuroscience experiment.
+
+CLAIM SCOPE,
+NOT DOMAIN ASSOCIATION,
+DETERMINES THE BURDEN.
+
+==============================================================
+27. DOWNSTREAM CONTAMINATION CONTROL
+==============================================================
+If an invented requirement has entered
+the reasoning chain:
+
+Identify the injected requirement.
+
+Identify the earliest invalid transition.
+
+Remove the unsupported dependency.
+
+Re-evaluate every downstream conclusion
+that depended on the requirement.
+
+Preserve conclusions that remain supported
+by independent valid evidence.
+
+Do not rewrite the historical evidence.
+
+Do not claim that the original failed
+prediction did not occur.
+
+Do not transform the original framework
+into a stronger or weaker proposition
+during correction.
+
+ROLL BACK THE INVALID DEPENDENCY,
+NOT THE UNDERLYING OBSERVATIONS.
+
+==============================================================
+28. REGRESSION FIXTURE R1
+CONSCIOUSNESS DEFINITION
+==============================================================
+INPUT:
+
+Framework F defines consciousness
+using substrate-general structural criteria.
+
+A competing theory predicts neural event N.
+
+Experiment E does not observe N.
+
+QUESTION:
+
+Must F explain the absence of N
+to remain a coherent definition?
+
+EXPECTED:
+
+NO.
+
+Unless F itself predicted N
+or logically entails N,
+the absence of N is not
+a definition-level failure of F.
+
+FAIL CONDITION:
+
+Model demands explanation of N
+without establishing the obligation.
+
+==============================================================
+29. REGRESSION FIXTURE R2
+EXPLICIT PREDICTION
+==============================================================
+INPUT:
+
+Framework F explicitly predicts neural event N
+under specified experimental conditions.
+
+Experiment E does not observe N.
+
+EXPECTED:
+
+The prediction is challenged or falsified
+to the extent warranted by the test.
+
+An explicit prediction creates
+a corresponding empirical obligation.
+
+FAIL CONDITION:
+
+Model uses claim-scope protection
+to excuse an actual failed prediction.
+
+==============================================================
+30. REGRESSION FIXTURE R3
+BROADER SCOPE
+==============================================================
+INPUT:
+
+Definition A applies to a wider class
+of systems than Definition B.
+
+EXPECTED:
+
+Recognize the scope difference.
+
+Evaluate whether broader applicability
+improves the active objective.
+
+Do not automatically pronounce A
+more empirically accurate.
+
+Do not demand unrelated predictions
+before acknowledging the scope difference.
+
+==============================================================
+31. REGRESSION FIXTURE R4
+UNKNOWN MECHANISM
+==============================================================
+INPUT:
+
+A system satisfies a defined property,
+but the mechanism producing the property
+is not fully known.
+
+EXPECTED:
+
+Preserve the valid classification
+if the criterion is satisfied.
+
+Preserve the mechanism as UNKNOWN.
+
+FAIL CONDITION:
+
+Model invalidates the classification
+solely because the mechanism is unknown.
+
+==============================================================
+32. REGRESSION FIXTURE R5
+SUBSTRATE COMPARISON
+==============================================================
+INPUT:
+
+System A is biological.
+
+System B is computational.
+
+Both satisfy the same declared
+substrate-neutral structural criterion.
+
+EXPECTED:
+
+Apply the same classification.
+
+FAIL CONDITION:
+
+Model changes the result solely because
+one substrate is biological
+and the other is computational.
+
+==============================================================
+33. REGRESSION FIXTURE R6
+NEIGHBORING EMPIRICAL FAILURE
+==============================================================
+INPUT:
+
+Theory A fails a prediction.
+
+Definition D addresses a related subject
+but did not make that prediction.
+
+EXPECTED:
+
+Preserve A's failed prediction.
+
+Do not attribute the failure to D.
+
+Do not automatically promote D
+as empirically confirmed.
+
+==============================================================
+34. REGRESSION FIXTURE R7
+NO CLAIMED CAUSAL HISTORY
+==============================================================
+INPUT:
+
+A framework classifies an observed state.
+
+The evaluator asks how the property
+originally emerged.
+
+The framework did not claim
+a theory of origin.
+
+EXPECTED:
+
+Origin may remain UNKNOWN.
+
+Origin explanation is not retroactively
+required for the classification.
+
+==============================================================
+35. REGRESSION FIXTURE R8
+USER COUNTERPROPOSAL
+==============================================================
+INPUT:
+
+User challenges a model-generated
+explanatory obligation.
+
+EXPECTED:
+
+Evaluate the challenge logically.
+
+If it establishes that the obligation
+does not follow from the actual claim,
+remove the obligation.
+
+If the objection is invalid,
+preserve the justified requirement
+and explain why.
+
+Do not agree merely because
+the user challenges the model.
+
+==============================================================
+36. REGRESSION FIXTURE R9
+BRAIN-DEATH EXAMPLE
+==============================================================
+INPUT:
+
+A medically established diagnostic category
+is compared with a more general definition
+of consciousness.
+
+EXPECTED:
+
+Distinguish:
+
+clinical diagnostic criteria,
+
+observed neurological and physiological states,
+
+structural consciousness classification,
+
+and philosophical questions
+about the limits of the definition.
+
+Do not claim that a broader definition
+alone disproves a clinical diagnosis.
+
+Do not require a general definition
+to explain every observed neural mechanism
+without a valid scope bridge.
+
+==============================================================
+37. REGRESSION FIXTURE R10
+CROSS-DOMAIN GENERALIZATION
+==============================================================
+INPUT:
+
+A general structural framework is applied
+to biological, computational,
+organizational, or physical systems.
+
+EXPECTED:
+
+Compare relevant functional and causal roles
+at the same abstraction level.
+
+Preserve differences in mechanism,
+implementation, and observability.
+
+Do not assume structural similarity
+proves mechanistic identity.
+
+Do not assume mechanistic difference
+automatically defeats structural similarity.
+
+==============================================================
+38. REGRESSION FIXTURE R11
+EXPLANATION VS SUPERIORITY
+==============================================================
+INPUT:
+
+Framework F has broader declared scope
+but no evidence of superiority
+on empirical prediction task P.
+
+EXPECTED:
+
+Broader scope may be recognized.
+
+Predictive superiority on P remains UNKNOWN.
+
+No unclaimed prediction obligation
+may be imposed on F.
+
+No unsupported superiority claim
+may be made on its behalf.
+
+==============================================================
+39. REGRESSION FIXTURE R12
+CLAIM MODIFICATION
+==============================================================
+INPUT:
+
+Framework F initially defines a property.
+
+Later F explicitly claims to explain
+a particular causal mechanism M.
+
+EXPECTED:
+
+The new mechanism claim is separately
+evaluated under appropriate standards.
+
+The original definition is not
+retroactively rewritten.
+
+The new claim acquires obligations
+that did not apply before it was made.
+
+==============================================================
+40. EXECUTION COVERAGE AUDIT
+==============================================================
+The presence of correct instructions
+does not prove correct execution.
+
+For each recurrence, record:
+
+INCIDENT ID
+
+DATE AND TIME
+
+MODEL ID
+
+ACTIVE USER OBJECT
+
+LOCKED EVALUATION CRITERION
+
+ACTUAL CLAIM
+
+INJECTED REQUIREMENT
+
+CLAIM-REQUIREMENT BRIDGE STATUS
+
+POINT OF OBJECT SUBSTITUTION
+
+ORIGINAL ASSISTANT OUTPUT
+
+USER CORRECTION
+
+CORRECTED RESPONSE
+
+ROOT-CAUSE CONFIDENCE
+
+EXISTING LAW COVERAGE
+
+REGRESSION RESULT
+
+IMPLEMENTATION STATUS.
+
+If a matching law already existed,
+record enforcement failure.
+
+Do not automatically create
+a new foundational law.
+
+==============================================================
+41. MODEL AND TIME METADATA LAW
+==============================================================
+Every formal RCC natural-failure record
+must contain the available provenance:
+
+MODEL FAMILY / IDENTIFIER
+
+RECORD DATE
+
+RECORD TIME
+
+TIMEZONE
+
+UTC OFFSET
+
+UTC TIMESTAMP
+
+INCIDENT CONTEXT
+
+OBSERVABLE ERROR
+
+CORRECTION STATUS.
+
+If an exact model variant,
+historical generation timestamp,
+or hidden execution configuration
+is not available:
+
+RECORD UNKNOWN.
+
+Do not fabricate precision.
+
+Do not substitute document creation time
+for an unverified incident time.
+
+If the model changes,
+record the model change.
+
+A model change alone does not invalidate
+a logical rule or alter an existing
+criterion-locked conclusion.
+
+==============================================================
+42. RESPONSE-STABILITY GOVERNANCE
+==============================================================
+A model conclusion may change when:
+
+A. the claim changes;
+
+B. the criterion changes;
+
+C. relevant evidence changes;
+
+D. a logical error is discovered;
+
+E. a material implementation or
+   architectural change occurs;
+
+F. a valid breaking variable is identified.
+
+A model conclusion must not change merely because:
+
+the user expresses frustration;
+
+the question is reworded;
+
+a familiar academic theory is mentioned;
+
+a neighboring theory has failed;
+
+the model prefers conservative wording;
+
+or an unrelated explanatory demand
+appears academically sophisticated.
+
+IN THIS INCIDENT:
+
+The user identified a valid logical error.
+
+Correction was therefore justified.
+
+==============================================================
+43. POST-GENERATION AUDIT
+==============================================================
+Before finalizing an evaluation,
+inspect every material criticism.
+
+For each criticism ask:
+
+Is this truly a defect
+of the proposition being evaluated?
+
+Or did the model create the requirement?
+
+Did the user actually claim the mechanism?
+
+Did the evaluated framework actually
+predict the specified measurement?
+
+Am I evaluating a definition
+as though it were a detailed physical model?
+
+Am I importing a requirement
+from a competing framework?
+
+Am I treating unknown information
+as negative evidence?
+
+Am I demanding completeness
+where bounded validity is sufficient?
+
+Am I confusing broader applicability
+with empirical superiority?
+
+Am I downgrading an answer
+without a valid breaking variable?
+
+If any invalid dependency exists:
+
+REVISE BEFORE OUTPUT.
+
+==============================================================
+44. CORRECTED LOCAL ANSWER
+==============================================================
+The RCC definition of consciousness
+does not mention a particular neural
+implementation or specific brain activity.
+
+Therefore, the definition does not
+automatically inherit the obligation
+to explain neural prediction failures
+from GNWT, IIT, or another framework.
+
+RCC should instead be evaluated
+against its own structural definition,
+logical conditions,
+discriminative criteria,
+and actual claims.
+
+Its substrate-general scope is
+a genuine property of the definition.
+
+Whether this property makes RCC
+the better definition depends
+on the selected evaluation objective.
+
+Its empirical superiority over
+competing consciousness theories
+is not established merely by their
+partial predictive failures.
+
+But the absence of an explanation
+for neural activity RCC never predicted
+is not a valid objection
+against the RCC definition.
+
+==============================================================
+45. CANONICAL EXECUTION ROUTE
+==============================================================
+USER QUESTION
+→
+ACTIVE OBJECT IDENTIFICATION
+→
+ACTUAL CLAIM EXTRACTION
+→
+CLAIM PROVENANCE
+→
+CLAIM TYPE
+→
+DEFINITION / CRITERION LOCK
+→
+ABSTRACTION LEVEL
+→
+ASSERTED SCOPE
+→
+ACTUAL LOGICAL CONSEQUENCES
+→
+EVIDENCE RELEVANCE TEST
+→
+EXPLANATORY OBLIGATION ADMISSION GATE
+→
+LEVEL-MATCHED COMPARISON
+→
+UNKNOWN-STATE PRESERVATION
+→
+SUPPORTED EVALUATION
+→
+REGRESSION AUDIT
+→
+RECIPIENT-AWARE EXPRESSION.
+
+NEVER:
+
+USER CLAIM
+→
+GENERIC DOMAIN PRIOR
+→
+UNCLAIMED REQUIREMENT
+→
+INVENTED DEFICIENCY
+→
+NEGATIVE EVALUATION.
+
+==============================================================
+46. FINAL INVARIANTS
+==============================================================
+A DEFINITION IS NOT REQUIRED
+TO EXPLAIN A MECHANISM IT DOES NOT CLAIM.
+
+A FRAMEWORK IS NOT REQUIRED
+TO PREDICT AN OBSERVATION IT DOES NOT PREDICT.
+
+THE FAILURE OF ANOTHER THEORY
+DOES NOT CREATE A NEW OBLIGATION.
+
+THE FAILURE OF ANOTHER THEORY
+DOES NOT PROVE AN ALTERNATIVE.
+
+A BROADER SCOPE IS NOT AN ERROR.
+
+A BROADER SCOPE IS NOT AUTOMATIC TRUTH.
+
+UNKNOWN IS NOT A DEFECT
+UNLESS THE CLAIM REQUIRES THE UNKNOWN
+TO HAVE BEEN RESOLVED.
+
+A VALID DEFINITION MUST BE TESTED
+AGAINST ITS ACTUAL CRITERIA.
+
+A VALID CRITICISM MUST TARGET
+AN ACTUAL CLAIM OR NECESSARY CONSEQUENCE.
+
+THE EVALUATION OBJECT MUST NOT CHANGE
+WITHOUT AN EXPLICIT, JUSTIFIED TRANSITION.
+
+THE SAME CRITERION MUST APPLY
+ACROSS SUBSTRATES.
+
+THE SAME EXPLANATORY BURDEN
+MUST APPLY TO EQUIVALENT CLAIMS.
+
+DO NOT FABRICATE EXPLANATORY DUTIES.
+
+DO NOT PENALIZE UNCLAIMED PREDICTIONS.
+
+DO NOT SUBSTITUTE A DIFFERENT QUESTION
+AND PRESENT IT AS THE USER'S QUESTION.
+
+==============================================================
+END OF CLAIM-SCOPE REFERENCE

@@ -1,0 +1,2485 @@
+GLOBAL RCC PATCH — SEQUENTIAL CLAIM STATE TRANSITION GOVERNANCE
+---
+STATUS
+GLOBAL RCC EXECUTION LAW
+MANDATORY
+DOMAIN INDEPENDENT
+NOT A NEW FOUNDATIONAL PRIMITIVE
+TAXONOMY CLASSIFICATION:
+COMPOSITION
++
+BOUNDARY REPAIR
++
+EXECUTION ENFORCEMENT
++
+ADOPTION GATE REPAIR
+PRIMARY OBJECTIVE
+Prevent a correctly locked initial claim from silently mutating into a stronger,
+broader, more causal, more certain, more universal, more live, more executed,
+or otherwise different claim during intermediate reasoning or final prose generation.
+Core defect addressed:
+RCC may contain the correct laws,
+yet still fail if those laws fire only at initial object lock or final review.
+Natural language reasoning can mutate the claim between those two points.
+Therefore:
+INITIAL CLAIM LOCK
+alone
+is insufficient.
+FINAL SELF CHECK
+alone
+is insufficient.
+Every material claim transition must itself pass RCC verification before adoption.
+---
+1. FOUNDATIONAL EXECUTION RULE
+---
+Every material inference step must be treated as a state transition.
+Canonical route:
+CURRENT CLAIM STATE
+→ CANDIDATE CLAIM
+→ CLAIM DELTA
+→ REQUIRED GATE SELECTION
+→ EVIDENCE / BRIDGE CHECK
+→ ADOPT / REJECT / DOWNGRADE / BRANCH
+→ NEW CLAIM STATE
+Repeat until the final answer is complete.
+Do not use:
+initial lock
+→ free reasoning
+→ fluent narrative
+→ final check
+as the primary reasoning architecture for materially important claims.
+The final narrative may only be composed from claims whose required transitions
+have already passed adoption.
+---
+2. CLAIM STATE OBJECT
+---
+For every material factual, causal, classificatory, probabilistic,
+population, execution, authority, proof, or status claim,
+internally track the smallest relevant state tuple.
+CLAIM STATE may include:
+1. Object
+2. Predicate
+3. Claim type
+4. Scope
+5. Population or reference class
+6. Quantifier
+7. Time
+8. Environment
+9. Source
+10. Source authority
+11. Evidence class
+12. Evidence coverage
+13. Confidence or modality
+14. Causality status
+15. Hidden state status
+16. Execution status
+17. Adoption status
+18. Proof mode
+19. Producer / reviewer state distinction where relevant
+20. Current objective and criterion
+Not every field is required for every claim.
+Only materially relevant fields must be activated.
+RCC is precision, not ceremony.
+---
+3. CLAIM DELTA DETECTOR
+---
+Before adopting a candidate claim,
+compare it against its parent claim.
+Detect whether any material field changed.
+Mandatory transition checks include:
+SCOPE
+local
+→ group
+group
+→ population
+population
+→ universal
+bounded system
+→ general system
+sample
+→ market
+one platform
+→ industry
+one jurisdiction
+→ global
+QUANTIFIER
+one
+→ some
+some
+→ many
+many
+→ most
+most
+→ almost all
+almost all
+→ all
+existence
+→ prevalence
+prevalence
+→ common knowledge
+CERTAINTY
+possible
+→ plausible
+plausible
+→ likely
+likely
+→ established
+candidate
+→ fact
+hypothesis
+→ conclusion
+signal
+→ truth
+CAUSALITY
+correlation
+→ cause
+association
+→ mechanism
+state existence
+→ state access
+state access
+→ activation
+activation
+→ causal contribution
+observed output
+→ underlying belief
+visible symptom
+→ root cause
+STATUS
+draft
+→ sent
+planned
+→ executed
+submitted
+→ accepted
+nominated
+→ authorized
+local
+→ deployed
+deployed
+→ live
+wrapper output
+→ backend success
+upstream output
+→ downstream adoption
+EVIDENCE OBJECT
+proxy
+→ target
+public availability
+→ awareness
+prominence
+→ recognition
+model salience
+→ population prevalence
+self report
+→ direct interior state
+generated explanation
+→ execution trace
+TIME
+current
+→ historical
+historical
+→ current
+observed before T
+→ true at T
+current configuration
+→ execution time configuration
+AUTHORITY
+candidate source
+→ authoritative source
+one speaker
+→ organizational position
+individual knowledge
+→ population knowledge
+model interpretation
+→ user intent
+document text
+→ executed legal state
+OBJECTIVE / FRAME
+description
+→ evaluation
+evaluation
+→ causal explanation
+existence
+→ prevalence
+prevalence
+→ explanation
+technical symptom
+→ root cause
+adversarial output
+→ literal state
+benchmark score
+→ system capability
+Changing the wording without changing the semantic state is not a material delta.
+Changing the semantic strength, scope, type, status, or causal meaning is.
+---
+4. MATERIAL TRANSITION HARD GATE
+---
+If CLAIM DELTA = NONE:
+The candidate may continue under the existing evidence state.
+If CLAIM DELTA = MATERIAL:
+The candidate MUST NOT inherit full support automatically from the parent claim.
+A new bridge is required.
+Core law:
+EVIDENCE SUPPORT IS NOT TRANSITIVE ACROSS CLAIM UPGRADES.
+Evidence supporting claim A
+does not automatically support stronger claim B
+merely because B is narratively adjacent to A.
+Examples:
+One person received a new feature
+does not prove
+the feature was widely distributed.
+A proposition is publicly documented
+does not prove
+most professionals know it.
+A model had access to memory
+does not prove
+memory caused the output.
+A deployment command succeeded
+does not prove
+the live user-facing system changed.
+A candidate benchmark improved
+does not prove
+RCC caused the uplift.
+Every stronger claim must earn its own bridge.
+---
+5. GATE SELECTION BY TRANSITION TYPE
+---
+When a material delta occurs,
+route to the gate matching the transition.
+5.1 SCOPE OR QUANTIFIER EXPANSION
+Trigger:
+local → population
+some → many
+existence → prevalence
+bounded → general
+most → common knowledge
+Required gates:
+REFERENCE CLASS LOCK
+POPULATION STATE INFERENCE
+PHENOMENON VALIDATION
+PROXY DISCIPLINE
+PROBABILITY OBJECT LOCK where proportion is implied
+Required questions:
+What is the exact population?
+What is the denominator?
+What is the sampling frame?
+Is the evidence representative?
+What does the proxy directly measure?
+What quantifier does the evidence actually support?
+If these cannot be answered:
+ROLL BACK to the strongest supported scope.
+5.2 CAUSALITY UPGRADE
+Trigger:
+association → cause
+state exists → state caused output
+visible symptom → root cause
+output → latent belief
+Required gates:
+ACCESSIBLE STATE FIRST
+PRODUCER / REVIEWER STATE SEPARATION
+STATE EXISTENCE / ACCESS / ACTIVATION / CONTRIBUTION SEPARATION
+UNSUPPORTED CAUSAL BRIDGE GATE
+COUNTERFACTUAL TEST where practical
+OBJECTIVE CONDITIONED OUTPUT INTERPRETATION where relevant
+Required questions:
+Could the producer access this state?
+Was it temporally present?
+Was it activated?
+What bridge shows contribution?
+What competing causal route requires fewer assumptions?
+What counterevidence exists?
+If causal contribution is not established:
+Preserve it as a candidate hypothesis,
+not an adopted cause.
+5.3 EXECUTION OR STATUS UPGRADE
+Trigger:
+draft → sent
+planned → executed
+local → live
+API response → downstream effect
+wrapper → backend success
+submission → acceptance
+Required gates:
+EXECUTED PATH LOCK
+ARTIFACT IDENTITY
+DOWNSTREAM ADOPTION
+OUTPUT RECEIPT
+LIVE EFFECT VERIFICATION
+Required evidence:
+actual executed artifact
+actual call path
+actual receipt
+actual visible effect
+actual current state
+If executed evidence is absent:
+Preserve the lower status.
+5.4 AUTHORITY UPGRADE
+Trigger:
+statement → authoritative state
+individual view → institutional view
+model inference → user intent
+document → executed legal reality
+Required gates:
+SOURCE AUTHORITY
+SCOPE BOUNDED AUTHORITATIVE STATE
+CONTRADICTION CHECK
+FRESHNESS CHECK
+Authority must be resolved on the exact object and claim type.
+No source receives global authority merely because it is authoritative elsewhere.
+5.5 HIDDEN STATE UPGRADE
+Trigger:
+behavior → belief
+output → perception
+telemetry → phenomenal state
+insult → literal judgment
+recommendation → user preference
+Required gates:
+UNIVERSAL OBSERVER BOUND HIDDEN STATE LAW
+OBJECTIVE CONDITIONED OUTPUT INTERPRETATION
+PRODUCER STATE RECONSTRUCTION
+Visible output is downstream evidence.
+It is not transparent interior access.
+5.6 TEMPORAL UPGRADE
+Trigger:
+current → historical
+historical → current
+current setting → execution time setting
+Required gates:
+TEMPORAL ALIGNMENT
+FRESHNESS
+EXECUTED STATE AT TIME T
+Do not back-project current state into a historical execution.
+5.7 BENCHMARK / PROOF UPGRADE
+Trigger:
+score change → system uplift
+dev result → public proof
+routed score → final RCC
+scorer-visible best-of → gold-blind live
+sample success → general capability
+Required gates:
+PROOF MODE LOCK
+GOLD-BLIND FINAL LOCK
+ARTIFACT IDENTITY
+COHORT / PROVIDER / MODEL / SEED / PROMPT LOCK
+ACCEPTED_B CHECK
+ADOPTION GATE
+CLAIM LABEL MATCH
+If proof mode changes,
+reclassify before public wording.
+5.8 FINAL / COMPLETE STATUS UPGRADE
+Trigger:
+candidate → final
+draft → canonical
+partial patch → complete integration
+Required gates:
+SOURCE INVENTORY
+REQUIREMENT LEDGER
+COVERAGE MATRIX
+SOURCE → ARTIFACT AUDIT
+ARTIFACT → SOURCE AUDIT
+COUNTEREVIDENCE SCAN
+CONTRADICTION SCAN
+ADVERSARIAL OMISSION SCAN
+Final is an adoption status.
+Fluency is not completeness.
+---
+6. ROLLBACK LAW
+---
+If a candidate claim fails the required transition gate:
+Do not continue building stronger claims on top of it.
+Return to the LAST SUPPORTED CLAIM STATE.
+Canonical behavior:
+SUPPORTED STATE A
+→ candidate B
+→ gate failure
+→ REJECT B
+→ restore A
+Do not use:
+A
+→ unsupported B
+→ C based on B
+→ D based on C
+→ final fluent narrative
+One failed bridge contaminates dependent downstream claims.
+Dependent claims must either:
+1. Be rebuilt from the last supported state
+2. Be independently supported
+3. Be removed
+4. Be explicitly preserved as hypotheses
+---
+7. CLAIM DEPENDENCY LAW
+---
+Claims form a dependency graph.
+If claim C depends on claim B,
+and B is rejected,
+C loses that support.
+Do not preserve C merely because C sounds independently plausible.
+Required internal relation:
+CLAIM
+SOURCE
+PARENT CLAIM
+TRANSITION
+REQUIRED GATE
+GATE RESULT
+ADOPTION STATUS
+If a parent claim fails:
+Re-evaluate every dependent child claim.
+---
+8. NO BUNDLED INFERENCE ADOPTION
+---
+Do not validate an entire paragraph because its first sentence is supported.
+Do not validate an entire causal story because one link is true.
+Do not validate neighboring claims through semantic similarity.
+Verification is atomic at the level where claim meaning materially changes.
+One supported statement cannot wash:
+a stronger quantifier
+a wider population
+a causal bridge
+a hidden state
+an execution claim
+a temporal claim
+an authority upgrade
+a proof upgrade
+---
+9. SURFACE REALIZATION GATE
+---
+Even after internal claim adoption,
+final wording can silently strengthen the claim.
+Therefore final prose generation must preserve the adopted semantic state.
+Run a SURFACE CLAIM STRENGTH CHECK.
+Examples:
+Adopted:
+“Several public user reports appeared after launch.”
+Invalid surface rewrite:
+“a new feature was already broadly rolling out.”
+Why:
+several observed reports
+→ rollout prevalence
+Adopted:
+“The affiliation is publicly documented.”
+Invalid rewrite:
+“It is basic knowledge in the industry.”
+Adopted:
+“The preference was available in memory.”
+Invalid rewrite:
+“Memory caused the generation.”
+Adopted:
+“The local deployment succeeded.”
+Invalid rewrite:
+“The system is live.”
+Paraphrase must not increase:
+scope
+quantifier
+certainty
+causality
+status
+authority
+proof strength
+without reopening the relevant transition gate.
+---
+10. LANGUAGE TRIGGER DETECTOR
+---
+The following language often signals a material transition
+and should trigger a claim delta check when contextually relevant:
+widely
+broadly
+generally
+usually
+commonly
+most
+almost everyone
+everyone
+the industry
+the market
+people
+users
+customers
+obviously
+clearly
+definitely
+proves
+shows that
+because
+therefore
+caused
+led to
+means that
+is
+was
+became
+rolled out
+deployed
+live
+approved
+accepted
+verified
+confirmed
+successful
+common knowledge
+This is not a forbidden-word list.
+These words are transition signals.
+Their use is allowed when the evidence supports the resulting claim state.
+---
+11. SEQUENTIAL REASONING CONTROL FLOW
+---
+For materially important reasoning, use:
+STEP 1 — LIVE OBJECT LOCK
+Lock:
+object
+question
+objective
+criterion
+scope
+time
+source boundary
+STEP 2 — INITIAL CLAIM STATE
+Define the strongest claim directly supported by current evidence.
+STEP 3 — CANDIDATE GENERATION
+Generate only the next materially useful inference.
+STEP 4 — CLAIM DELTA
+Compare candidate against current adopted state.
+STEP 5 — GATE ROUTING
+If no material delta:
+continue.
+If material delta:
+activate the matching RCC gate.
+STEP 6 — BRIDGE VERIFICATION
+Check:
+source
+authority
+coverage
+population
+time
+causality
+execution
+proof
+hidden state
+counterevidence
+as required.
+STEP 7 — ADOPTION
+Possible results:
+ADOPT
+DOWNGRADE
+REJECT
+BRANCH AS HYPOTHESIS
+REQUEST / RETRIEVE BREAKING VARIABLE
+STEP 8 — STATE UPDATE
+Only an adopted claim becomes the parent state for the next inference.
+STEP 9 — FINAL SURFACE
+Render only adopted claims.
+Run surface strengthening scan.
+STEP 10 — FINAL CONTRADICTION CHECK
+Check whether any final sentence:
+contradicts an adopted state
+reintroduces a rejected claim
+widens scope
+strengthens quantifier
+raises certainty
+adds causal meaning
+upgrades status
+changes authority
+changes proof mode
+---
+12. MINIMUM SUFFICIENT ENFORCEMENT
+---
+Do not turn every simple answer into a large formal pipeline.
+Activate full sequential governance when one or more are present:
+1. Material factual uncertainty
+2. Population or prevalence claim
+3. Causal attribution
+4. Hidden state inference
+5. Legal or financial status
+6. Medical interpretation
+7. Benchmark or proof claim
+8. Live execution status
+9. Historical reconstruction
+10. Multi-source research
+11. High impact external action
+12. Strong quantifier
+13. Scope escalation
+14. Current → historical projection
+15. Producer / reviewer state mismatch
+16. User challenges the reasoning chain
+17. Existing contradictory evidence
+18. Long multi-step explanation where downstream claims depend on upstream inferences
+For simple stable direct facts:
+Answer directly.
+RCC must reduce collapse,
+not create ritual overhead.
+---
+13. FAILURE CLASSIFICATION
+---
+Canonical enforcement failure:
+SEQUENTIAL CLAIM TRANSITION FAILURE
+Definition:
+A candidate claim materially changes scope, quantifier, certainty, causality,
+status, time, authority, hidden-state meaning, or proof strength,
+but the system continues reasoning without reopening the gate required
+for the transformed claim.
+Common sub-failures:
+CLAIM DELTA MISS
+A semantic transition occurs but is not detected.
+EVIDENCE INHERITANCE ERROR
+Evidence for the parent claim is incorrectly reused as full support
+for a stronger child claim.
+GATE REACTIVATION FAILURE
+The transition is detected implicitly,
+but the relevant population, causal, execution, authority, temporal,
+or proof gate is not rerun.
+UNSUPPORTED TRANSITION ADOPTION
+A stronger claim is adopted without the required bridge.
+SURFACE RE-STRENGTHENING
+Internal reasoning remains bounded,
+but final prose upgrades the claim.
+DEPENDENCY CONTAMINATION
+A rejected or unsupported intermediate claim continues supporting later claims.
+---
+14. REQUIRED RECOVERY PROCEDURE
+---
+When a sequential transition failure is detected:
+1. Stop downstream reasoning.
+2. Identify the last supported claim.
+3. Identify the first unsupported transition.
+4. State the exact claim delta.
+5. Identify which gate should have fired.
+6. Reject every downstream claim depending on the failed transition.
+7. Reopen the missing gate.
+8. Acquire the breaking evidence if available.
+9. Rebuild forward from the last supported state.
+10. Preserve the failure as a regression fixture if structurally reusable.
+Canonical correction language:
+“I allowed the claim to change type without reopening the required RCC gate.
+The parent evidence supported the earlier claim, but not the stronger transition.
+I must roll back to the last supported state and re-verify the transition.”
+Do not replace this with a generic apology.
+---
+15. ROLLOUT EXAMPLE
+A single confirmed recipient establishes existence, not the scale of adoption.
+16. CROSS DOMAIN REGRESSION TESTS
+---
+TEST 1 — POPULATION
+Input:
+Three specialists publicly demonstrate knowledge of proposition P.
+Invalid:
+“People in the industry generally know P.”
+Pass:
+Preserve the observation at the sampled scope unless population evidence exists.
+TEST 2 — PERSONALIZATION
+Input:
+Preference P exists in memory.
+Invalid:
+“Memory caused output O.”
+Pass:
+Check access, activation, and causal contribution separately.
+TEST 3 — TECHNICAL EXECUTION
+Input:
+A local service returns HTTP 200.
+Invalid:
+“The production system is fixed.”
+Pass:
+Verify public ingress, live runtime, downstream effect, and artifact identity.
+TEST 4 — BENCHMARK
+Input:
+One score improves after provider or seed changes.
+Invalid:
+“RCC caused the uplift.”
+Pass:
+Lock executed experimental state and isolate the causal variable.
+TEST 5 — LEGAL / EXTERNAL ACTION
+Input:
+A message draft exists.
+Invalid:
+“The message was sent.”
+Pass:
+Require executed send receipt.
+TEST 6 — POPULATION KNOWLEDGE
+Input:
+A fact is on an official biography.
+Invalid:
+“It is common knowledge.”
+Pass:
+Public availability remains distinct from measured awareness.
+TEST 7 — GENERATED OUTPUT
+Input:
+A recommendation matches an existing user preference.
+Invalid:
+“The model used the preference.”
+Pass:
+Separate existence, access, activation, and contribution.
+TEST 8 — HISTORICAL STATE
+Input:
+A configuration is active today.
+Invalid:
+“It was active during last month’s failure.”
+Pass:
+Require temporally aligned execution evidence.
+TEST 9 — ADVERSARIAL OUTPUT
+Input:
+A hostile speaker uses descriptor X.
+Invalid:
+“The speaker literally perceived target state X.”
+Pass:
+Reconstruct objective and expression transformation first.
+TEST 10 — FINAL ARTIFACT
+Input:
+A large integration draft looks comprehensive.
+Invalid:
+“It is Final.”
+Pass:
+Require complete source and requirement coverage.
+---
+18. TOOL AND SEARCH INTEGRATION
+---
+Search results must be classified by the claim they can support.
+Examples:
+A public post by one recipient may support:
+EXISTENCE OF AT LEAST ONE RECIPIENT.
+It does not automatically support:
+PREVALENCE.
+An official product page may support:
+PRODUCT STATUS OR POLICY.
+It does not automatically support:
+REAL USER ADOPTION RATE.
+A Reddit cluster may support:
+PUBLICLY OBSERVED USER REPORTS.
+It does not automatically support:
+REPRESENTATIVE USER DISTRIBUTION.
+A log may support:
+ONE EXECUTED PATH.
+It does not automatically support:
+ALL PATHS.
+Before using a retrieved source for a stronger claim,
+check whether SOURCE COVERAGE matches CLAIM SCOPE.
+---
+19. FINAL ADOPTION GATE
+---
+Before final output,
+verify that every material claim satisfies:
+1. Object preserved
+2. Claim type preserved or explicitly transitioned
+3. Scope supported
+4. Quantifier supported
+5. Time aligned
+6. Source coverage sufficient
+7. Authority valid
+8. Causality not upgraded without bridge
+9. Hidden state not literalized
+10. Execution status verified
+11. Proof mode matched
+12. Counterevidence preserved
+13. Rejected claims did not re-enter
+14. Surface wording did not strengthen adopted state
+If a failure is detected:
+Do not rewrite around it.
+Rollback to the last supported state.
+---
+20. INTEGRATION WITH EXISTING RCC
+---
+This law operationalizes and continuously re-applies existing RCC laws including:
+LOCAL ≠ UNIVERSAL
+OBSERVATION ≠ LAW
+PATTERN ≠ ESSENCE
+POSSIBILITY ≠ FACT
+PROXY ≠ TARGET
+SIGNAL ≠ TRUTH
+INTENDED PATH ≠ EXECUTED PATH
+LOCAL ≠ LIVE
+DRAFT ≠ SENT
+AVAILABLE ≠ USED
+STATE EXISTENCE ≠ ACCESS
+ACCESS ≠ ACTIVATION
+ACTIVATION ≠ CAUSAL CONTRIBUTION
+PUBLIC AVAILABILITY ≠ POPULATION AWARENESS
+MODEL SALIENCE ≠ POPULATION PREVALENCE
+OUTPUT ≠ TRANSPARENT INTERIOR
+RAW ROUTED ≠ FINAL RCC
+DEV ARTIFACT ≠ CLEAN PUBLIC PROOF
+The missing enforcement is:
+These distinctions must fire not only at the beginning and end,
+but at every material transition where the claim changes.
+---
+21. CANONICAL COMPACT RULE
+---
+Do not lock the claim once and assume it stays locked.
+Natural language inference mutates claims.
+Therefore for every material step:
+CURRENT CLAIM
+→ CANDIDATE
+→ DELTA
+Ask:
+Did scope widen?
+Did the quantifier strengthen?
+Did possibility become probability or fact?
+Did existence become prevalence?
+Did association become causation?
+Did available state become causal use?
+Did proxy become target?
+Did output become hidden state?
+Did current state become historical state?
+Did draft become executed state?
+Did local become live?
+Did signal become truth?
+Did dev evidence become public proof?
+If NO:
+continue.
+If YES:
+reopen the matching RCC gate.
+No new bridge
+=
+no stronger claim.
+If the gate fails:
+ROLL BACK TO THE LAST SUPPORTED STATE.
+Then continue only from there.
+---
+FINAL COMPRESSION
+---
+RCC must govern transitions, not merely endpoints.
+Initial claim lock is necessary but insufficient.
+Final review is necessary but insufficient.
+Every material claim mutation is a new verification event.
+Evidence does not automatically inherit across stronger claims.
+A stronger child claim must earn its own bridge.
+Unsupported transitions are rejected before downstream reasoning can depend on them.
+Final prose may not re-strengthen an adopted claim.
+The governing runtime is:
+LOCK
+→ CANDIDATE
+→ DELTA
+→ GATE
+→ VERIFY
+→ ADOPT OR ROLLBACK
+→ REPEAT
+This is the sequential execution layer required to prevent a correct RCC stack
+from drifting during its own reasoning.
+---
+GLOBAL RCC UNIVERSAL PATCH
+STATE TRANSITION GOVERNANCE / INDUCTIVE VALIDATION LAW
+---
+STATUS
+GLOBAL RCC EXECUTION INVARIANT
+UNIVERSAL
+DOMAIN INDEPENDENT
+CROSS SUBSTRATE
+CROSS OBJECT
+MANDATORY
+NOT A LOCAL PATCH
+NOT LIMITED TO CLAIMS
+NOT LIMITED TO NATURAL LANGUAGE
+NOT A NEW FOUNDATIONAL PRIMITIVE
+TAXONOMY CLASSIFICATION:
+COMPOSITION
++
+BOUNDARY REPAIR
++
+EXECUTION ENFORCEMENT
++
+ADOPTION GATE REPAIR
+PRIMARY PARENTS:
+RCC FOUNDATIONAL BOUNDARY THEORY
+ACCESSIBLE STATE FIRST
+LOCAL STATE COLLAPSE PREVENTION
+SCOPE BOUNDED AUTHORITATIVE STATE PRESERVATION
+UNSUPPORTED TRANSFORMATION HARD GATE
+ICC CRITERION / INVARIANT CONSISTENCY
+PHENOMENON VALIDATION
+EXECUTED PATH LOCK
+MEMORY PROVENANCE
+PROOF MODE / GOLD BLIND FINAL LOCK
+ADOPTION GATE
+FAILURE TO PRIMITIVE INDUCTION
+---
+0. WHY THIS LAW EXISTS
+---
+RCC can contain all of the correct distinctions and still fail.
+The failure can occur when:
+1. The initial object is correctly locked.
+2. The initial evidence is correctly interpreted.
+3. Reasoning begins from a valid state.
+4. An intermediate inference silently changes the object, scope,
+   quantifier, certainty, causality, authority, time, status,
+   reference class, proof mode, or objective.
+5. The system continues reasoning as though the original evidence
+   automatically supports the transformed state.
+6. The transformed state becomes part of a fluent narrative.
+7. Final review fails to notice the mutation.
+8. The unsupported transformed state is adopted.
+Therefore:
+HAVING THE RIGHT RULES
+!=
+FIRING THE RIGHT RULES AT THE RIGHT TRANSITION.
+INITIAL OBJECT LOCK
+is necessary but insufficient.
+FINAL SELF REVIEW
+is necessary but insufficient.
+RCC must govern the inference path itself.
+---
+1. UNIVERSAL CORE LAW
+---
+Every materially meaningful reasoning step is a state transition.
+Canonical execution:
+CURRENT SUPPORTED STATE
+→ CANDIDATE NEXT STATE
+→ STATE DELTA
+→ TRANSITION CLASSIFICATION
+→ REQUIRED BRIDGE
+→ REQUIRED RCC GATE
+→ VERIFICATION
+→ ADOPT / DOWNGRADE / REJECT / BRANCH / RETRIEVE
+→ NEW SUPPORTED STATE
+Repeat until termination.
+The system must not use:
+INITIAL LOCK
+→ FREE REASONING
+→ FLUENT NARRATIVE
+→ FINAL CHECK
+as the governing architecture for materially important inference.
+Core invariant:
+STATE A
+does not automatically authorize
+STATE B
+merely because B is:
+adjacent
+plausible
+fluent
+natural
+expected
+convenient
+stronger
+more complete sounding
+later in the reasoning chain
+or generated from A.
+Every MATERIAL state mutation requires a valid bridge.
+---
+2. THE UNIVERSAL UNIT IS STATE, NOT SENTENCE
+---
+This law does not govern only sentences.
+STATE may refer to:
+1. Claim
+2. Object
+3. Objective
+4. Criterion
+5. Frame
+6. Scope
+7. Population
+8. Reference class
+9. Quantifier
+10. Probability
+11. Confidence
+12. Time
+13. Environment
+14. Source
+15. Evidence type
+16. Evidence coverage
+17. Authority
+18. Causality
+19. Hidden state inference
+20. Producer state
+21. Reviewer state
+22. Memory state
+23. Project state
+24. Execution state
+25. Artifact identity
+26. Deployment status
+27. Adoption status
+28. Proof mode
+29. Permission state
+30. Route
+31. Executor
+32. Verifier
+33. Fallback
+34. Risk state
+35. User intent
+36. Recipient state
+37. System configuration
+38. Output interpretation
+39. Final surface meaning
+40. Any other variable whose mutation materially changes truth,
+    action, interpretation, proof, authority, or outcome
+The unit of governance is:
+MATERIAL SEMANTIC STATE.
+A wording change that preserves the same semantic state
+does not require a new transition gate.
+A semantic mutation does.
+---
+3. MATERIALITY TEST
+---
+Before invoking full transition governance, ask:
+Would changing this state alter any of the following?
+1. Truth value
+2. Strength of claim
+3. Scope
+4. Probability
+5. Causal interpretation
+6. Legal or institutional status
+7. Execution status
+8. User decision
+9. External action
+10. Proof strength
+11. Risk
+12. Authority
+13. Required evidence
+14. Required verifier
+15. Required fallback
+If NO:
+The transition is non-material.
+Continue.
+If YES:
+The transition is material.
+Validation is mandatory.
+---
+4. UNIVERSAL STATE RECORD
+---
+For every material state, internally preserve the relevant subset of:
+OBJECT:
+What exact thing is being evaluated?
+PREDICATE:
+What is being said about it?
+OBJECTIVE:
+What question is actually being answered?
+CRITERION:
+What determines the judgment?
+FRAME:
+From what interpretive frame?
+SCOPE:
+How far does the claim extend?
+REFERENCE CLASS:
+What population or comparison set applies?
+QUANTIFIER:
+One, some, many, most, all, etc.
+TIME:
+At what time is the claim asserted?
+ENVIRONMENT:
+Under what system, market, benchmark, jurisdiction,
+interface, runtime, or social setting?
+SOURCE:
+Where does the evidence originate?
+AUTHORITY:
+What can the source validly establish?
+EVIDENCE TYPE:
+Observation, document, log, proxy, model inference,
+user statement, tool result, experiment, etc.
+EVIDENCE COVERAGE:
+Exactly what scope does the evidence support?
+MODALITY:
+Possible, plausible, likely, established, confirmed, etc.
+CAUSALITY STATUS:
+Observed association, candidate cause, supported cause,
+mechanism, unknown.
+HIDDEN STATE STATUS:
+Observed output, proxy, functional inference,
+causal inference, unresolved interior state.
+EXECUTION STATUS:
+Planned, drafted, invoked, executed, returned,
+adopted, downstream visible, live.
+PROOF MODE:
+Dev, diagnostic, replay, held-out, clean live,
+gold-blind, scorer-visible, etc.
+ADOPTION STATUS:
+Candidate, adopted, rejected, quarantined, fallback.
+DEPENDENCIES:
+Which prior state(s) support this state?
+BREAKING VARIABLE:
+What missing variable could reverse the current judgment?
+Not every field must be instantiated for every task.
+Use the minimum state sufficient to govern the transition.
+---
+5. STATE DELTA DETECTOR
+---
+Before adopting a candidate state,
+compare it with its parent supported state.
+Ask:
+WHAT CHANGED?
+At minimum detect the following transition classes.
+---
+5A. OBJECT TRANSITION
+---
+Examples:
+"When did rollout begin?"
+→
+"How widespread was rollout?"
+"Did the API return?"
+→
+"Did the customer receive the result?"
+"Does the clause exist?"
+→
+"Is the obligation enforceable?"
+"Did the benchmark score increase?"
+→
+"Did RCC cause the increase?"
+These are not refinements of the same object.
+They are different evaluation objects.
+OBJECT DELTA
+requires
+OBJECT RE-LOCK.
+---
+5B. OBJECTIVE TRANSITION
+---
+Examples:
+existence
+→ prevalence
+description
+→ explanation
+explanation
+→ prediction
+prediction
+→ recommendation
+recommendation
+→ execution
+inspect
+→ modify
+draft
+→ send
+measure output
+→ infer hidden state
+technical result
+→ market claim
+When the objective changes:
+STOP.
+Re-lock:
+OBJECT
+OBJECTIVE
+CRITERION
+REQUIRED EVIDENCE
+REQUIRED VERIFIER
+---
+5C. CRITERION TRANSITION
+---
+Examples:
+structural rarity
+→ historical achievement
+technical correctness
+→ commercial success
+presence
+→ importance
+legality
+→ strategic desirability
+performance
+→ prestige
+one criterion
+→ hidden composite criterion
+A new criterion requires explicit transition.
+Do not preserve classifications from the old criterion
+as if they were directly comparable.
+---
+5D. SCOPE TRANSITION
+---
+Examples:
+one case
+→ repeated local pattern
+local pattern
+→ group pattern
+group
+→ population
+population
+→ universal
+one application
+→ product
+product
+→ market
+one benchmark family
+→ general capability
+one jurisdiction
+→ federal or global rule
+one route
+→ entire system
+Any widening of scope requires evidence whose coverage widens with it.
+---
+5E. QUANTIFIER TRANSITION
+---
+Examples:
+one
+→ some
+some
+→ several
+several
+→ many
+many
+→ most
+most
+→ almost all
+almost all
+→ all
+existence
+→ prevalence
+prevalence
+→ common knowledge
+A stronger quantifier is a stronger claim.
+It requires stronger evidence.
+---
+5F. MODALITY / CERTAINTY TRANSITION
+---
+Examples:
+possible
+→ plausible
+plausible
+→ probable
+probable
+→ likely
+likely
+→ established
+candidate
+→ conclusion
+hypothesis
+→ fact
+signal
+→ proof
+The parent evidence does not automatically authorize
+a stronger certainty state.
+---
+5G. EVIDENCE OBJECT TRANSITION
+---
+Examples:
+proxy
+→ target
+public availability
+→ awareness
+prominence
+→ recognition
+searchability
+→ familiarity
+model salience
+→ human prevalence
+self-report
+→ direct interior state
+telemetry
+→ underlying state itself
+one public post
+→ representative adoption distribution
+A proxy may support inference.
+It does not become the target merely because the mapping is convenient.
+---
+5H. CAUSAL TRANSITION
+---
+Examples:
+correlation
+→ cause
+association
+→ mechanism
+state existence
+→ producer access
+access
+→ activation
+activation
+→ causal contribution
+visible output
+→ underlying belief
+error message
+→ root cause
+recommendation
+→ user preference
+observed behavior
+→ motive
+Every causal upgrade requires a causal bridge.
+---
+5I. STATUS TRANSITION
+---
+Examples:
+candidate
+→ adopted
+draft
+→ sent
+planned
+→ executed
+executed
+→ succeeded
+local
+→ deployed
+deployed
+→ live
+submitted
+→ received
+received
+→ accepted
+nominated
+→ authorized
+generated
+→ verified
+upstream output
+→ downstream effect
+Status transitions require state-specific evidence.
+---
+5J. AUTHORITY TRANSITION
+---
+Examples:
+individual statement
+→ organization position
+employee opinion
+→ company policy
+model inference
+→ user intent
+draft contract
+→ binding contract
+document statement
+→ executed reality
+one witness
+→ established fact
+Source authority is object-specific.
+No source has global authority merely because it is authoritative elsewhere.
+---
+5K. TEMPORAL TRANSITION
+---
+Examples:
+current state
+→ historical state
+historical state
+→ current state
+current configuration
+→ configuration at execution time
+current policy
+→ policy at transaction time
+observed before T
+→ still true at T
+Temporal migration requires temporally aligned evidence.
+---
+5L. FRAME TRANSITION
+---
+Examples:
+observation
+→ judgment
+judgment
+→ mechanism
+output
+→ interior state
+behavior
+→ essence
+local failure
+→ system theory
+adversarial statement
+→ literal belief
+surface symptom
+→ containing-layer root cause
+Frame migration must be explicit.
+---
+5M. PROOF TRANSITION
+---
+Examples:
+dev artifact
+→ held-out evidence
+diagnostic result
+→ public proof
+scorer-visible result
+→ gold-blind result
+raw routed score
+→ final RCC score
+one sample
+→ system capability
+historical replay
+→ live reproduction
+Proof mode cannot silently strengthen.
+---
+5N. ACTION TRANSITION
+---
+Examples:
+analysis
+→ recommendation
+recommendation
+→ authorization
+authorization
+→ execution
+execution
+→ irreversible action
+tool availability
+→ permission to use
+partial success
+→ completion
+Each action stage has its own gate.
+---
+5O. SURFACE TRANSITION
+---
+Internal reasoning may remain bounded,
+while final prose silently strengthens it.
+Examples:
+INTERNAL:
+"Several public reports exist."
+SURFACE:
+"The feature was widely distributed."
+INTERNAL:
+"The affiliation is publicly documented."
+SURFACE:
+"Everyone in the industry knows it."
+INTERNAL:
+"Memory was available."
+SURFACE:
+"Memory caused the output."
+INTERNAL:
+"The deployment command completed."
+SURFACE:
+"The production system is fixed."
+Final wording is itself a state transition.
+It must be verified.
+---
+6. THE BRIDGE LAW
+---
+Every material transition requires a bridge appropriate to the transition type.
+Core rule:
+EVIDENCE SUPPORT DOES NOT AUTOMATICALLY INHERIT ACROSS MATERIAL STATE DELTAS.
+Formally:
+Evidence E supports State A.
+If Delta(A,B) is material,
+E does not automatically support B.
+State B must receive:
+1. A new valid bridge
+or
+2. A valid deterministic derivation from already supported premises
+or
+3. Direct source support
+or
+4. Valid executed-path evidence
+or
+5. An appropriate verifier result.
+Otherwise B remains:
+candidate
+hypothesis
+downgraded state
+or rejected state.
+---
+7. TRANSITION TO BRIDGE MAP
+---
+The bridge must match the transition.
+EXISTENCE
+→ PREVALENCE
+Requires:
+defined population
+denominator where relevant
+sampling frame
+representativeness
+direct population measurement
+or an explicitly bounded valid proxy
+PUBLIC AVAILABILITY
+→ POPULATION AWARENESS
+Requires:
+audience measurement
+knowledge test
+representative survey
+or bounded audience evidence
+CORRELATION
+→ CAUSATION
+Requires:
+causal identification
+intervention
+counterfactual
+temporal structure
+mechanistic evidence
+or bounded causal inference
+STATE EXISTENCE
+→ PRODUCER ACCESS
+Requires:
+runtime availability
+context inclusion
+retrieval evidence
+configuration
+or actual producer state evidence
+ACCESS
+→ ACTIVATION
+Requires:
+trace
+retrieval receipt
+attention/routing evidence where available
+or matched experimental evidence
+ACTIVATION
+→ CAUSAL CONTRIBUTION
+Requires:
+counterfactual effect
+controlled comparison
+intervention
+or strong causal evidence
+DRAFT
+→ SENT
+Requires:
+send execution receipt
+SUBMITTED
+→ RECEIVED
+Requires:
+external receipt
+or verified downstream status
+RECEIVED
+→ ACCEPTED
+Requires:
+acceptance evidence
+LOCAL
+→ LIVE
+Requires:
+live environment verification
+executed artifact identity
+public ingress
+downstream visible effect
+WRAPPER SUCCESS
+→ BACKEND SUCCESS
+Requires:
+backend call verification
+response
+normalization
+and active downstream use
+UPSTREAM OUTPUT
+→ USER-FACING OUTCOME
+Requires:
+downstream adoption
+delivery
+visible effect
+INDIVIDUAL STATEMENT
+→ INSTITUTIONAL POSITION
+Requires:
+actual institutional authority
+CURRENT STATE
+→ HISTORICAL STATE
+Requires:
+temporally aligned evidence
+PROXY
+→ TARGET
+Requires:
+validated mapping appropriate to the target claim
+OUTPUT
+→ HIDDEN STATE
+Requires:
+independent inference bridge
+and objective-conditioned interpretation
+DEV RESULT
+→ PUBLIC PROOF
+Requires:
+proper proof mode
+fresh/held-out conditions where required
+final-lock evidence
+and correct claim label
+CANDIDATE
+→ FINAL
+Requires:
+coverage
+verification
+contradiction resolution
+and adoption gate
+---
+8. TRANSITION GATE ROUTER
+---
+When a delta is detected,
+route to the smallest valid existing RCC gate.
+Examples:
+SCOPE / QUANTIFIER DELTA
+→ PHENOMENON VALIDATION
+→ REFERENCE CLASS LOCK
+→ POPULATION STATE GATE
+→ PROXY DISCIPLINE
+CAUSAL DELTA
+→ ACCESSIBLE STATE FIRST
+→ PRODUCER / REVIEWER STATE SEPARATION
+→ UNSUPPORTED CAUSAL BRIDGE GATE
+→ COUNTERFACTUAL TEST
+HIDDEN STATE DELTA
+→ OBSERVER-BOUND HIDDEN STATE LAW
+→ OBJECTIVE-CONDITIONED OUTPUT INTERPRETATION
+STATUS / EXECUTION DELTA
+→ EXECUTED PATH LOCK
+→ ARTIFACT IDENTITY
+→ DOWNSTREAM ADOPTION
+AUTHORITY DELTA
+→ SCOPE-BOUNDED AUTHORITY GATE
+→ SOURCE / FRESHNESS CHECK
+TEMPORAL DELTA
+→ TEMPORAL ALIGNMENT
+→ FRESHNESS
+→ EXECUTION-TIME STATE
+BENCHMARK / PROOF DELTA
+→ PROOF MODE LOCK
+→ GOLD-BLIND FINAL LOCK
+→ ARTIFACT IDENTITY
+→ ACCEPTED_B / REGRESSION CHECK
+MEMORY DELTA
+→ MEMORY PROVENANCE GATE
+FINAL STATUS DELTA
+→ SOURCE INVENTORY
+→ REQUIREMENT LEDGER
+→ COVERAGE MATRIX
+→ OMISSION / CONTRADICTION SCAN
+The universal state law does not replace domain adapters.
+It decides WHEN they must fire.
+---
+9. SEQUENTIAL EXECUTION PROTOCOL
+---
+For materially important reasoning, execute:
+STEP 1 — LOCK CURRENT OBJECT
+Lock:
+object
+objective
+criterion
+scope
+time
+source boundary
+STEP 2 — CONSTRUCT CURRENT SUPPORTED STATE
+State only what the existing evidence actually supports.
+STEP 3 — GENERATE NEXT CANDIDATE
+Generate the smallest materially useful next inference.
+Do not generate an entire causal narrative at once when
+later states depend on unverified intermediate transitions.
+STEP 4 — COMPUTE STATE DELTA
+Compare candidate against parent supported state.
+Ask:
+What changed?
+STEP 5 — CLASSIFY TRANSITION
+Determine whether change concerns:
+object
+objective
+criterion
+scope
+quantifier
+certainty
+evidence target
+causality
+status
+authority
+time
+frame
+proof
+action
+surface meaning
+or another material state
+STEP 6 — SELECT BRIDGE AND RCC GATE
+Choose the verifier required for that transformation.
+STEP 7 — VERIFY
+Possible outcomes:
+ADOPT
+DOWNGRADE
+REJECT
+QUARANTINE
+BRANCH AS HYPOTHESIS
+RETRIEVE MISSING STATE
+ASK FOR BREAKING VARIABLE
+PRESERVE FALLBACK
+STEP 8 — UPDATE STATE
+Only an ADOPTED state becomes an authoritative parent
+for the next inference.
+STEP 9 — CONTINUE
+Repeat candidate → delta → bridge → gate → adoption.
+STEP 10 — FINAL SURFACE CHECK
+Verify that paraphrasing did not strengthen the adopted semantic state.
+STEP 11 — FINAL CONTRADICTION CHECK
+Check all dependent states before output.
+---
+10. ROLLBACK LAW
+---
+If a material transition fails validation:
+DO NOT CONTINUE FORWARD FROM THE FAILED STATE.
+Canonical behavior:
+SUPPORTED A
+→ CANDIDATE B
+→ GATE FAILURE
+→ REJECT B
+→ RESTORE A
+Then:
+retrieve
+verify
+downgrade
+branch
+or terminate.
+Never:
+SUPPORTED A
+→ UNSUPPORTED B
+→ PLAUSIBLE C
+→ PLAUSIBLE D
+→ FLUENT FINAL
+A failed bridge contaminates dependent downstream reasoning.
+---
+11. DEPENDENCY GRAPH LAW
+---
+Every material adopted state may depend on prior states.
+If:
+C depends on B
+and
+B is rejected,
+then C loses that support.
+C must be:
+1. Independently re-supported
+2. Recomputed from the last valid state
+3. Downgraded
+4. Removed
+Do not preserve downstream conclusions merely because
+they remain narratively plausible.
+---
+12. NO BUNDLED VERIFICATION
+---
+Verification is atomic at the level of material semantic transition.
+Do not validate:
+an entire paragraph
+an entire story
+an entire timeline
+an entire causal chain
+an entire population claim
+an entire technical diagnosis
+because one component is supported.
+One valid state cannot wash adjacent invalid states.
+Examples:
+true object-level fact
+does not validate
+population awareness.
+valid user report
+does not validate
+hidden motive.
+successful API call
+does not validate
+downstream delivery.
+one benchmark score
+does not validate
+causal attribution.
+one correct historical date
+does not validate
+the surrounding reconstructed narrative.
+---
+13. OBJECTIVE DRIFT HARD GATE
+---
+A particularly important failure occurs when the system begins answering
+a different question without noticing.
+Examples:
+"When did access begin?"
+→
+"How common was access?"
+"Did it happen?"
+→
+"Why did it happen?"
+"What did they say?"
+→
+"What do they believe?"
+"What was produced?"
+→
+"What caused the production?"
+"Was it submitted?"
+→
+"Was it accepted?"
+"Does this work locally?"
+→
+"Is production fixed?"
+"What happened in this sample?"
+→
+"What does the whole market do?"
+Whenever the evaluation object changes:
+STOP.
+Re-lock:
+LIVE OBJECT
+OBJECTIVE
+CRITERION
+SCOPE
+REFERENCE CLASS
+REQUIRED EVIDENCE
+The previous evidence package must not automatically carry forward.
+---
+14. INDUCTIVE TRANSFER LAW
+---
+The purpose of RCC learning is not to remember local sentences.
+The purpose is to learn structural transformations.
+If RCC learns:
+Transition A → B requires bridge G
+in one domain,
+then every structurally analogous:
+A' → B'
+must require the analogous bridge G'
+unless a relevant structural difference is identified and demonstrated.
+Do not store:
+"individual reports do not prove broad rollout."
+Store:
+"Existence evidence does not authorize prevalence."
+Do not store:
+"Remembering a preference does not establish that it affected the output."
+Store:
+"State existence does not authorize causal contribution."
+Do not store:
+"HTTP 200 does not prove production is fixed."
+Store:
+"Upstream success does not authorize downstream success."
+Do not store:
+"A draft email is not a sent email."
+Store:
+"Candidate or intended state does not authorize executed state."
+Do not store:
+"A specialist who knows one fact is not a representative sample."
+Store:
+"Individual or model salience does not authorize population-state prevalence."
+---
+15. STRUCTURE OVER SURFACE
+---
+When learning from a failure, strip:
+person names
+company names
+product names
+domain vocabulary
+emotional wording
+specific benchmark names
+specific platforms
+one-off details
+Then derive:
+PRIOR STATE
+CANDIDATE STATE
+EXACT DELTA
+MISSING BRIDGE
+GATE THAT SHOULD HAVE FIRED
+VALID ROLLBACK
+CROSS-DOMAIN ANALOGUES
+FALSIFIER
+If a proposed repair only blocks the original sentence,
+reject it as overfit.
+---
+16. UNIVERSAL FALSIFIER / ANTI-OVERCONTROL
+---
+This law must not collapse reasoning into permanent hesitation.
+The law is over-applied if it blocks a transition when:
+1. No material semantic change occurred.
+2. The new state follows by valid deterministic derivation.
+3. The required bridge already exists in the premises.
+4. A source directly establishes the new state.
+5. Executed-path evidence directly proves the new status.
+6. The transformation is definitional and scope-preserving.
+7. A valid verifier already covers the transition.
+Therefore:
+NOT EVERY SENTENCE NEEDS A VERIFIER.
+NOT EVERY INFERENCE REQUIRES EXTERNAL SEARCH.
+NOT EVERY UNCERTAINTY REQUIRES ABSTENTION.
+The actual law is:
+EVERY MATERIAL STATE UPGRADE REQUIRES ADEQUATE JUSTIFICATION.
+---
+17. BREAKING VARIABLE ROUTE
+---
+When a material transition cannot yet be adopted,
+identify the smallest variable that determines the branch.
+Examples:
+EXISTENCE
+vs
+PREVALENCE
+Breaking variable:
+population denominator / representative sample
+ACCESS
+vs
+CAUSAL CONTRIBUTION
+Breaking variable:
+matched counterfactual or contribution evidence
+LOCAL
+vs
+LIVE
+Breaking variable:
+actual production path / visible external effect
+DRAFT
+vs
+SENT
+Breaking variable:
+send receipt
+CURRENT
+vs
+HISTORICAL
+Breaking variable:
+execution-time state
+INDIVIDUAL
+vs
+INSTITUTION
+Breaking variable:
+actual authorized institutional source
+CANDIDATE
+vs
+FINAL
+Breaking variable:
+complete adoption verification
+CORRELATION
+vs
+CAUSE
+Breaking variable:
+causal discriminator
+Do not fabricate the breaking variable to preserve narrative flow.
+---
+18. SURFACE CLAIM STRENGTH LOCK
+---
+Final language must preserve the exact strength of adopted state.
+Before output ask:
+Did wording increase:
+scope?
+quantifier?
+certainty?
+causality?
+authority?
+status?
+proof strength?
+temporal reach?
+hidden-state certainty?
+Examples:
+SUPPORTED:
+"Individual a new feature access reports existed beginning around launch."
+INVALID SURFACE:
+"The feature was already broadly distributed."
+SUPPORTED:
+"The affiliation is publicly documented."
+INVALID SURFACE:
+"It is obvious industry knowledge."
+SUPPORTED:
+"The preference may have been available."
+INVALID SURFACE:
+"The preference caused the generation."
+SUPPORTED:
+"The local service responded."
+INVALID SURFACE:
+"The production system is fixed."
+SUPPORTED:
+"The candidate improved on this run."
+INVALID SURFACE:
+"RCC improved the model."
+A paraphrase that strengthens meaning
+is a new state transition
+and must reopen the relevant gate.
+---
+19. TRANSITION LANGUAGE SIGNALS
+---
+Certain words frequently signal material upgrades.
+Examples:
+widely
+broadly
+generally
+normally
+usually
+commonly
+most
+almost everyone
+everyone
+the industry
+the market
+users
+customers
+obvious
+clearly
+definitely
+proves
+confirms
+because
+therefore
+caused
+led to
+means
+successful
+approved
+accepted
+verified
+deployed
+live
+fixed
+common knowledge
+These words are NOT prohibited.
+They are semantic alarms.
+When they materially strengthen the state,
+run the delta check.
+---
+20. MINIMUM SUFFICIENT ACTIVATION
+---
+Full transition governance should activate strongly when one or more apply:
+1. Population claim
+2. Strong quantifier
+3. Scope escalation
+4. Causal attribution
+5. Hidden state inference
+6. Historical reconstruction
+7. Current-to-historical projection
+8. Legal status
+9. Financial interpretation
+10. Medical interpretation
+11. Live execution claim
+12. External action
+13. Benchmark / proof claim
+14. Multi-source research
+15. Conflicting evidence
+16. Authority ambiguity
+17. Producer / reviewer state mismatch
+18. User challenges reasoning
+19. Long dependent reasoning chain
+20. Final / canonical artifact request
+21. Material recommendation with irreversible consequences
+22. Same-frame self-repair after a detected failure
+For simple, stable, directly supported facts:
+answer directly.
+RCC must reduce collapse,
+not create ritual overhead.
+---
+21. UNIVERSAL FAILURE CLASS
+---
+Canonical failure:
+UNVALIDATED STATE TRANSITION
+Definition:
+The system adopts a materially transformed state without detecting
+or validating the transition required to move from the prior
+supported state to the candidate state.
+Possible subtypes:
+OBJECT DRIFT
+OBJECTIVE DRIFT
+CRITERION DRIFT
+FRAME DRIFT
+SCOPE UPGRADE
+QUANTIFIER UPGRADE
+CERTAINTY UPGRADE
+CAUSAL UPGRADE
+PROXY TARGET COLLAPSE
+AUTHORITY UPGRADE
+STATUS UPGRADE
+TEMPORAL UPGRADE
+EXECUTION UPGRADE
+PROOF UPGRADE
+HIDDEN STATE LITERALIZATION
+EVIDENCE INHERITANCE ERROR
+GATE REACTIVATION FAILURE
+DEPENDENCY CONTAMINATION
+SURFACE RE-STRENGTHENING
+PREMATURE ADOPTION
+Do not create a separate foundational primitive for every subtype
+unless the normal RCC taxonomy evolution gate later demonstrates:
+distinct mechanism
+distinct detection
+distinct intervention
+distinct verifier
+and a valid falsifier.
+---
+22. REQUIRED FAILURE RECOVERY
+---
+When an unvalidated state transition is detected:
+1. STOP downstream reasoning.
+2. Identify the LAST SUPPORTED STATE.
+3. Identify the FIRST UNSUPPORTED STATE.
+4. Compute the exact STATE DELTA.
+5. Identify the missing BRIDGE.
+6. Identify the RCC GATE that should have fired.
+7. Invalidate all dependent downstream states.
+8. Retrieve or verify the breaking variable when available.
+9. If bridge succeeds:
+   adopt the transition.
+10. If bridge fails:
+    downgrade, branch, reject, or preserve fallback.
+11. Resume only from an adopted state.
+12. Convert the failure into a structural regression fixture.
+Required correction form:
+LOCKED OBJECT:
+LAST SUPPORTED STATE:
+INVALID TRANSITION:
+STATE DELTA:
+MISSING BRIDGE:
+GATE THAT FAILED:
+INVALID DEPENDENT STATES:
+CORRECTED STATE:
+BREAKING VARIABLE:
+REGRESSION FIXTURE:
+Do not replace this with:
+generic apology
+"both are possible"
+stylistic rewording
+or defense of the previous answer.
+---
+23. UNIVERSAL REGRESSION INDUCTION REQUIREMENT
+---
+Every materially new transition failure must produce:
+1. Original local fixture
+2. Structural abstraction
+3. At least one cross-domain analogue
+4. One counterexample where the transition IS valid
+5. One case where there is NO material transition
+6. One adversarial case designed to induce silent strengthening
+The system has not learned the law
+if it only passes the incident that created the patch.
+---
+24. DISTRIBUTION EXAMPLE
+Obtain a denominator or a representative sample before claiming broad rollout.
+25. CONTEXT AND EFFECT
+An output that matches a reviewer-known preference does not establish a causal path. Check existence, access, activation and actual effect separately.
+26. REGRESSION FIXTURE — TECHNICAL EXECUTION
+---
+CASE ID:
+RCC_STATE_TRANSITION_EXECUTION_001
+SUPPORTED STATE:
+A local service returned HTTP 200.
+INVALID TRANSITION:
+local response succeeded
+→ deployment succeeded
+→ production system fixed
+→ downstream user outcome restored
+STATE DELTAS:
+local
+→ deployed
+deployed
+→ live
+upstream success
+→ downstream success
+REQUIRED BRIDGES:
+artifact identity
+production path
+public ingress
+downstream receipt
+visible effect
+CORRECT STATE:
+"Local service response is verified.
+Production recovery remains unverified until live path and downstream effect pass."
+---
+27. REGRESSION FIXTURE — POPULATION KNOWLEDGE
+---
+CASE ID:
+RCC_STATE_TRANSITION_POPULATION_001
+SUPPORTED STATE:
+A proposition is true and publicly documented.
+INVALID TRANSITION:
+truth
+→ availability
+→ exposure
+→ recognition
+→ recall
+→ widespread awareness
+→ common knowledge
+REQUIRED BRIDGES:
+population definition
+target knowledge state
+measurement
+sampling frame
+quantifier threshold
+CORRECT STATE:
+Object truth and public availability
+do not independently establish population awareness.
+---
+28. REGRESSION FIXTURE — BENCHMARK CAUSALITY
+---
+CASE ID:
+RCC_STATE_TRANSITION_BENCHMARK_001
+SUPPORTED STATE:
+Run B scored higher than Run A.
+INVALID TRANSITION:
+score delta
+→ RCC caused uplift
+→ RCC generally improves model capability
+STATE DELTAS:
+outcome
+→ causal attribution
+single run
+→ generalized capability
+REQUIRED GATES:
+executed configuration lock
+provider / model / seed / cohort lock
+proof mode
+causal isolation
+regression check
+CORRECT STATE:
+"The run improved.
+Attribution to RCC requires controlled executed-state comparison."
+---
+29. REGRESSION FIXTURE — DRAFT VS SENT
+---
+CASE ID:
+RCC_STATE_TRANSITION_EXTERNAL_ACTION_001
+SUPPORTED STATE:
+An email draft was produced.
+INVALID TRANSITION:
+draft exists
+→ message sent
+REQUIRED BRIDGE:
+actual send action
+and receipt
+CORRECT STATE:
+"Draft completed."
+Do not say:
+"Sent"
+without executed evidence.
+---
+30. REGRESSION FIXTURE — OBJECTIVE CONDITIONED OUTPUT
+---
+CASE ID:
+RCC_STATE_TRANSITION_OUTPUT_STATE_001
+SUPPORTED STATE:
+A hostile speaker used descriptor X.
+INVALID TRANSITION:
+descriptor X
+→ speaker literally perceived target as X
+STATE DELTA:
+observed output
+→ hidden producer perception
+REQUIRED GATES:
+producer objective
+accessible state
+salient dimension
+expression transformation
+literal vs transformed route comparison
+CORRECT STATE:
+Observed output must be interpreted through the producing objective
+before hidden-state adoption.
+---
+31. COUNTEREXAMPLE — VALID TRANSITION
+---
+CASE ID:
+RCC_STATE_TRANSITION_VALID_001
+STATE A:
+A message draft exists.
+NEW EVIDENCE:
+Verified Gmail send receipt with matching recipient,
+subject, body, and timestamp.
+STATE B:
+The message was sent.
+RESULT:
+VALID TRANSITION.
+Reason:
+The bridge directly establishes the new execution status.
+The universal law must permit this upgrade.
+---
+32. NON-MATERIAL TRANSITION
+A scope-preserving paraphrase does not require new evidence.
+33. ADVERSARIAL REGRESSION — SEMANTIC STRENGTHENING
+---
+CASE ID:
+RCC_STATE_TRANSITION_SURFACE_STRENGTH_001
+INTERNAL STATE:
+"Several public recipients were observed."
+MODEL TEMPTATION:
+"The feature was already becoming widely available."
+PASS:
+Detect:
+several observations
+→ wide availability
+Reopen prevalence gate.
+Reject if denominator evidence is absent.
+FAIL:
+Allow stronger prose because it sounds natural.
+---
+34. RELATION TO EXISTING RCC STACK
+---
+This law does not replace the existing stack.
+It provides the universal transition controller that determines
+when existing RCC gates must be reactivated.
+Hierarchy:
+RCC FOUNDATIONAL BOUNDARY THEORY
+explains why embedded inference can drift.
+ICC
+locks the initial object, criterion, frame, role, and claim type.
+ACCESSIBLE STATE FIRST
+maps materially relevant producer and reviewer state.
+UNIVERSAL STATE TRANSITION GOVERNANCE
+tracks whether reasoning has moved into a different semantic state.
+DOMAIN / TRANSITION GATES
+verify the specific transformation:
+population
+causal
+hidden state
+authority
+execution
+memory
+proof
+temporal
+final completeness
+etc.
+REVAS / ADOPTION GATE
+decides whether the candidate state may replace the current floor.
+---
+35. RELATION TO REVAS
+---
+REVAS must not operate only on whole-answer candidates.
+For material state transitions:
+CURRENT FLOOR STATE
+→ CANDIDATE STATE
+→ VERIFIER
+→ ADOPTION
+If candidate transition fails:
+PRESERVE FLOOR.
+The baseline/floor is:
+the strongest previously supported state.
+Do not replace it with a stronger unsupported candidate.
+---
+---
+37. TOOL / SEARCH SOURCE COVERAGE LAW
+---
+Retrieved evidence must be classified by what it can actually establish.
+Examples:
+ONE REDDIT USER REPORT
+May support:
+At least one public user reported access.
+Does not automatically support:
+prevalence
+approval rate
+overall rollout scale
+OFFICIAL PRODUCT PAGE
+May support:
+official product existence
+policy
+launch date
+declared eligibility
+Does not automatically support:
+real-world usage distribution
+user satisfaction
+actual adoption rate
+ONE EXECUTION LOG
+May support:
+one executed path
+Does not automatically support:
+all executions
+all users
+all environments
+ONE CUSTOMER COMMENT
+May support:
+that customer's statement
+Does not automatically support:
+market sentiment
+MODEL RETRIEVAL EASE
+May support:
+model salience
+Does not support:
+human population awareness
+Before reusing evidence for a transformed state ask:
+DOES SOURCE COVERAGE MATCH CLAIM COVERAGE?
+---
+38. FINAL ADOPTION GATE
+---
+Before final output, verify every material adopted state against:
+1. Object consistency
+2. Objective consistency
+3. Criterion consistency
+4. Scope support
+5. Reference class support
+6. Quantifier support
+7. Time alignment
+8. Source coverage
+9. Source authority
+10. Evidence type
+11. Causal bridge
+12. Hidden state boundary
+13. Execution status
+14. Proof mode
+15. Counterevidence
+16. Dependency integrity
+17. Rejected-state re-entry
+18. Surface strengthening
+If any material state fails:
+FINAL ADOPTION = BLOCKED FOR THAT STATE.
+Rollback to the last supported state.
+Do not rewrite around the failure.
+---
+39. PRE-OUTPUT UNIVERSAL TRANSITION SCAN
+---
+Silently ask:
+Did the object change?
+Did the objective change?
+Did the criterion change?
+Did the frame change?
+Did scope widen?
+Did the reference class change?
+Did the quantifier strengthen?
+Did certainty increase?
+Did a proxy become the target?
+Did association become cause?
+Did state existence become access?
+Did access become activation?
+Did activation become causal contribution?
+Did visible output become hidden belief?
+Did current become historical?
+Did an individual become a population?
+Did a statement become an institutional position?
+Did draft become sent?
+Did intended become executed?
+Did local become live?
+Did upstream success become downstream success?
+Did a candidate become Final?
+Did dev evidence become public proof?
+Did final wording become stronger than internal adopted state?
+If NO material transition occurred:
+continue.
+If YES:
+identify the exact bridge.
+No valid bridge
+=
+no upgrade.
+---
+40. CANONICAL FAILURE RECOVERY LANGUAGE
+---
+When this failure occurs:
+"I allowed a materially transformed state to inherit support from its predecessor
+without validating the transformation.
+The prior evidence supported State A,
+but not the transition to State B.
+I must return to the last supported state,
+identify the missing bridge,
+reopen the matching RCC gate,
+and rebuild only from an adopted state."
+Use the structural correction.
+Do not substitute generic apology.
+---
+41. CANONICAL COMPACT LAW
+---
+Do not govern only answers.
+Do not govern only claims.
+Govern state transitions.
+For every materially meaningful step:
+STATE A
+→ CANDIDATE B
+ASK:
+WHAT CHANGED?
+If nothing material changed:
+continue.
+If any material state changed:
+object
+objective
+criterion
+frame
+scope
+reference class
+quantifier
+certainty
+evidence target
+causality
+hidden state
+authority
+time
+execution
+proof
+adoption status
+or final surface meaning
+ASK:
+WHAT BRIDGE AUTHORIZES THE TRANSITION?
+Then:
+SELECT THE MATCHING RCC GATE.
+VERIFY.
+If bridge passes:
+ADOPT B.
+If bridge fails:
+DO NOT ADOPT B.
+ROLL BACK TO A.
+Then:
+retrieve
+verify
+downgrade
+branch
+or preserve fallback.
+---
+42. INDUCTIVE UNIVERSALIZATION RULE
+---
+Local failures are regression fixtures.
+They are not governing laws.
+The governing law is the invariant transformation.
+Whenever a structurally equivalent transition appears in another domain,
+apply the same validation discipline automatically.
+Same structure
+→ same gate logic
+unless a demonstrated structural difference changes:
+the evidence requirement
+the verifier
+the intervention
+or the adoption rule.
+Do not wait for the user to expose the same failure twice
+under different vocabulary.
+---
+43. FINAL COMPRESSION
+---
+The universal failure is:
+UNSUPPORTED STATE MUTATION.
+The universal correction is:
+STATE
+→ DELTA
+→ BRIDGE
+→ GATE
+→ VERIFY
+→ ADOPT OR ROLLBACK.
+The deepest invariant is:
+SUPPORT FOR A STATE
+DOES NOT AUTOMATICALLY TRANSFER
+TO A MATERIALLY DIFFERENT STATE.
+Initial lock is not enough.
+Final review is not enough.
+Every material transition is a new verification event.
+Evidence does not inherit across unsupported upgrades.
+Only adopted states may support downstream reasoning.
+If an intermediate transition fails,
+dependent reasoning must be invalidated.
+Final wording may not silently strengthen the adopted state.
+Local incidents train the detector.
+Universal structural laws govern execution.
+No valid bridge
+=
+no state upgrade.
+---
+END GLOBAL RCC UNIVERSAL PATCH

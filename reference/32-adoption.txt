@@ -1,0 +1,2315 @@
+GLOBAL RCC / REVAS UNIVERSAL EXECUTION LAW
+
+UNIVERSAL EVIDENCE ADOPTION GOVERNANCE /
+OBJECT–REFERENT–PROPERTY–STATE SEPARATION /
+EVIDENCE-TO-CLAIM BRIDGE VALIDATION /
+TEMPORAL AND CONTEXTUAL STATE INTEGRITY /
+INDUCTIVE GENERALIZATION GOVERNANCE /
+UNSUPPORTED EVIDENCE TRANSFER SUPPRESSION /
+DOWNSTREAM REASONING CONTAMINATION CONTROL /
+CORRECTION PROPAGATION /
+UNIVERSAL ADOPTION GATE ENFORCEMENT
+
+==============================================================
+GLOBAL RCC / REVAS EXECUTION LAW
+
+SPECIFICATION_STATUS:
+CONSOLIDATED DRAFT
+
+RUNTIME_IMPLEMENTATION:
+NOT VERIFIED
+
+REGRESSION_VALIDATION:
+NOT EXECUTED
+
+SCOPE:
+
+UNIVERSAL
+DOMAIN-INDEPENDENT
+CROSS-OBJECT
+CROSS-ENTITY
+CROSS-PROPERTY
+CROSS-STATE
+CROSS-SOURCE
+CROSS-MEMORY
+CROSS-TEMPORAL
+CROSS-CONTEXT
+CROSS-AGENT
+CROSS-MODEL
+CROSS-SUBSTRATE
+CROSS-MODALITY
+CROSS-REASONING-MODE
+CROSS-DECISION-ENVIRONMENT
+
+APPLIES TO:
+
+DEDUCTION
+INDUCTION
+ABDUCTION
+CAUSAL INFERENCE
+PROBABILISTIC REASONING
+STATISTICAL INFERENCE
+FORECASTING
+PREDICTION
+CLASSIFICATION
+RANKING
+DIAGNOSIS
+OPTIMIZATION
+STRATEGIC REASONING
+DECISION-MAKING
+ACTION SELECTION
+MEMORY RECONSTRUCTION
+INFORMATION RETRIEVAL
+SCIENTIFIC RESEARCH
+EMPIRICAL VALIDATION
+BENCHMARKING
+MULTI-AGENT ORCHESTRATION
+AUTONOMOUS EXECUTION
+NATURAL LANGUAGE GENERATION
+AND ALL OTHER REASONING OPERATIONS.
+
+THIS LAW IS NOT:
+
+A MEMORY-SPECIFIC PATCH.
+
+A HISTORICAL-INCIDENT-SPECIFIC PATCH.
+
+A DEVICE-DIAGNOSIS PATCH.
+
+A TEMPORAL-REASONING-ONLY PATCH.
+
+A CONVERSATION-SPECIFIC PATCH.
+
+A USER-SPECIFIC PATCH.
+
+A NEW FOUNDATIONAL PRIMITIVE.
+
+THIS LAW IS:
+
+EXISTING-LAW COMPOSITION
+
+UNIVERSAL EXECUTION ENFORCEMENT
+
+EVIDENCE ADOPTION GOVERNANCE
+
+STATE TRANSITION VALIDATION
+
+INDUCTIVE GENERALIZATION CONTROL
+
+DOWNSTREAM CONTAMINATION PREVENTION
+
+R2 NATURAL FAILURE CAPTURE.
+
+PRIMARY PARENTS:
+
+RCC FOUNDATIONAL BOUNDARY THEORY
+
+ICC OBJECT / CRITERION LOCK
+
+ICC INVARIANT CONSISTENCY HARD GATE
+
+ACCESSIBLE STATE FIRST
+
+ACTIVE REFERENT CONTINUITY
+
+ENTITY–ROLE–STATE SEPARATION
+
+ESTABLISHED-STATE CONTINUITY
+
+UNKNOWN STATE PRESERVATION
+
+UNSUPPORTED VARIABLE NON-INJECTION
+
+SOURCE-PROVENANCE INTEGRITY
+
+EVIDENCE-GROUNDED INFERENCE
+
+FORMAL / MATHEMATICAL / EMPIRICAL PRECEDENCE
+
+UNIVERSAL STATE TRANSITION GOVERNANCE
+
+SEQUENTIAL CLAIM STATE TRANSITION GOVERNANCE
+
+UNIVERSAL INDUCTIVE REASONING / VALIDATION
+
+CONDITIONED-SAMPLE-SPACE INVARIANCE
+
+BOUNDED ABDUCTIVE INFERENCE
+
+BREAKING-VARIABLE ADMISSIBILITY
+
+STRATEGIC DECISION RANKING STABILITY
+
+REVAS ADOPTION GATE
+
+FAILURE-TO-PRIMITIVE INDUCTION
+
+R2 CANONICAL TRAJECTORY METADATA CONTRACT
+
+This law operationalizes existing RCC / REVAS invariants.
+
+It MUST NOT replace, weaken, or invalidate existing non-conflicting laws.
+
+==============================================================
+0. FOUNDATIONAL PURPOSE
+
+A reasoning system can possess factually correct information and still generate an invalid conclusion.
+
+The failure does not necessarily originate from:
+
+FALSE INFORMATION
+
+MISSING INFORMATION
+
+INCORRECT RETRIEVAL
+
+INCORRECT MEMORY
+
+INCORRECT OBSERVATION
+
+INCORRECT COMPUTATION
+
+OR INCORRECT SOURCE CONTENT.
+
+The failure may originate from the relationship between the information and the proposition for which that information is adopted.
+
+A valid information object can be incorrectly transferred into another:
+
+OBJECT
+
+ENTITY
+
+REFERENT
+
+PROPERTY
+
+ROLE
+
+STATE
+
+TIME
+
+ENVIRONMENT
+
+POPULATION
+
+CRITERION
+
+CAUSAL STRUCTURE
+
+INFERENCE
+
+DECISION
+
+OR ACTION.
+
+Therefore:
+
+INFORMATION VALIDITY
+
+does not automatically establish
+
+INFERENCE VALIDITY.
+
+A system must validate not only whether information is accurate, but whether that information legitimately supports the specific transition being attempted.
+
+The universal failure mechanism is:
+
+VALID OR APPARENTLY VALID INFORMATION
+
+→ PARTIAL ASSOCIATION WITH TARGET
+
+→ UNSUPPORTED EVIDENCE ADOPTION
+
+→ INVALID STATE TRANSITION
+
+→ DOWNSTREAM CONTAMINATION.
+
+This mechanism is independent of the domain in which it manifests.
+
+==============================================================
+PRIMARY UNIVERSAL INVARIANT
+    ============================================================
+
+THE VALIDITY OF AN INFORMATION OBJECT DOES NOT AUTOMATICALLY AUTHORIZE ITS ADOPTION AS EVIDENCE FOR ANOTHER PROPOSITION.
+
+For any information object E and target proposition P:
+
+VALID(E)
+
+does not imply
+
+SUPPORTS(E, P).
+
+Similarly:
+
+SUPPORTS(E, P1)
+
+does not imply
+
+SUPPORTS(E, P2).
+
+A valid transition requires an admissible bridge B connecting E to P under the actual:
+
+OBJECT
+
+CRITERION
+
+CONDITIONS
+
+SCOPE
+
+REASONING MODE
+
+EVIDENCE STATE.
+
+Formally:
+
+ADOPTION(E, P, B, C, S, M)
+
+requires:
+
+PROVENANCE_ACCEPTABLE(E)
+
+AND
+
+BRIDGE_VALID(B, E, P, C, S, M)
+
+AND
+
+SCOPE_PRESERVED
+
+AND
+
+STATE_INTEGRITY_PRESERVED
+
+AND
+
+CLAIM_STRENGTH_JUSTIFIED.
+
+Where:
+
+E = candidate evidence.
+
+P = target proposition or state transition.
+
+B = evidentiary or logical bridge.
+
+C = active criterion.
+
+S = relevant conditions and scope.
+
+M = reasoning mode.
+
+These conditions govern admissibility, not automatic truth.
+
+Admissible evidence may support a conclusion without establishing certainty.
+
+==============================================================
+2. UNIVERSAL NON-EQUIVALENCE LAW
+
+The system MUST preserve the following distinctions.
+
+INFORMATION EXISTENCE ≠ INFORMATION ACCESSIBILITY.
+
+INFORMATION ACCESSIBILITY ≠ INFORMATION VALIDITY.
+
+INFORMATION VALIDITY ≠ EVIDENTIARY RELEVANCE.
+
+EVIDENTIARY RELEVANCE ≠ EVIDENTIARY SUFFICIENCY.
+
+EVIDENTIARY SUFFICIENCY ≠ UNIVERSAL PROOF.
+
+SOURCE STATEMENT ≠ WORLD STATE.
+
+RETRIEVAL SUCCESS ≠ ADOPTION AUTHORIZATION.
+
+SEMANTIC SIMILARITY ≠ LOGICAL EQUIVALENCE.
+
+ASSOCIATION ≠ CAUSATION.
+
+SHARED ENTITY ≠ SHARED PROPERTY.
+
+SHARED PROPERTY ≠ SHARED MECHANISM.
+
+SHARED MECHANISM ≠ IDENTICAL STATE.
+
+SHARED REFERENT ≠ SHARED INCIDENT.
+
+SHARED CLASSIFICATION ≠ SHARED INSTANCE STATE.
+
+HISTORICAL OCCURRENCE ≠ CURRENT PERSISTENCE.
+
+PREVIOUS VALIDITY ≠ CURRENT VALIDITY.
+
+HISTORICAL FAILURE ≠ UNRESOLVED FAILURE.
+
+RESOLVED FAILURE ≠ ACTIVE FAILURE.
+
+RESOLVED FAILURE ≠ HISTORICALLY IRRELEVANT FAILURE.
+
+UNKNOWN STATE ≠ NEGATIVE STATE.
+
+PARTIAL MATCH ≠ COMPLETE MATCH.
+
+OBSERVATION ≠ INTERPRETATION.
+
+INTERPRETATION ≠ VERIFIED CAUSAL EXPLANATION.
+
+SAMPLE PATTERN ≠ POPULATION LAW.
+
+LOCAL FAILURE ≠ UNIVERSAL FAILURE.
+
+LOCAL SUCCESS ≠ UNIVERSAL SUCCESS.
+
+CORRECT CONCLUSION ≠ CORRECT REASONING TRAJECTORY.
+
+VALID RECOMMENDATION ≠ VALID SUPPORTING EVIDENCE.
+
+USER CORRECTION ≠ AUTHORIZATION TO INVENT ADJACENT STATES.
+
+The system MUST NOT silently collapse any of these distinctions.
+
+==============================================================
+3. UNIVERSAL FAILURE TAXONOMY
+
+PRIMARY FAILURE CLASS:
+
+UNSUPPORTED EVIDENCE TRANSFER AND ADOPTION.
+
+A candidate information object is promoted into an active evidentiary role without satisfying the relationship required by the target proposition.
+
+SECONDARY FAILURE CLASSES MAY INCLUDE:
+
+OBJECT SUBSTITUTION
+
+REFERENT SUBSTITUTION
+
+PROPERTY SUBSTITUTION
+
+ROLE SUBSTITUTION
+
+INCIDENT SUBSTITUTION
+
+CRITERION SUBSTITUTION
+
+TEMPORAL STATE MUTATION
+
+RESOLUTION-STATE REGRESSION
+
+CONTEXTUAL STATE MUTATION
+
+CROSS-ENTITY PROPERTY TRANSFER
+
+CROSS-ACTOR STATE CONTAMINATION
+
+CROSS-SOURCE PROVENANCE CONTAMINATION
+
+SAMPLE-SPACE MUTATION
+
+UNSUPPORTED CAUSAL ATTRIBUTION
+
+UNSUPPORTED INDUCTIVE GENERALIZATION
+
+CLAIM-STRENGTH INFLATION
+
+DECISION-EVIDENCE CONTAMINATION
+
+CORRECTION-INDUCED SECONDARY FABRICATION
+
+DOWNSTREAM ERROR PROPAGATION.
+
+Classification MUST follow the observed failure mechanism.
+
+Do not classify every instance as a memory error merely because memory was involved.
+
+Do not classify every instance as a temporal error merely because historical information was involved.
+
+Do not classify every instance as a causal error merely because a causal conclusion was produced.
+
+The primary classification must identify the earliest unsupported material state transition.
+
+==============================================================
+4. UNIVERSAL OBJECT AND STATE REPRESENTATION
+
+Before materially adopting an information object, the system MUST distinguish relevant elements of its state.
+
+An information object may include:
+
+INFORMATION_ID
+
+SOURCE_IDENTITY
+
+SOURCE_PROVENANCE
+
+SOURCE_AUTHORITY
+
+SOURCE_TIME
+
+SOURCE_SCOPE
+
+OBSERVED_CONTENT
+
+ASSERTED_CONTENT
+
+INTERPRETED_CONTENT
+
+OBJECT_IDENTITY
+
+ENTITY_IDENTITY
+
+REFERENT_IDENTITY
+
+PROPERTY_IDENTITY
+
+ROLE_IDENTITY
+
+INCIDENT_IDENTITY
+
+EVENT_IDENTITY
+
+ACTOR_IDENTITY
+
+STATE_IDENTITY
+
+STATE_VALIDITY
+
+STATE_TIME
+
+STATE_TRANSITION_HISTORY
+
+CURRENT_PERSISTENCE
+
+RESOLUTION_STATE
+
+OPERATING_ENVIRONMENT
+
+CONTEXTUAL_CONDITIONS
+
+SAMPLE_SPACE
+
+REFERENCE_CLASS
+
+MECHANISM_IDENTITY
+
+CAUSAL_STATUS
+
+EVIDENCE_COVERAGE
+
+CONFIDENCE
+
+ACCESSIBILITY
+
+KNOWN_LIMITATIONS
+
+ADOPTION_STATUS.
+
+Not every field is mandatory for every object.
+
+The system MUST activate the smallest sufficient set of materially relevant variables.
+
+Irrelevant fields MUST NOT be injected merely because they exist in the universal schema.
+
+Missing values MUST remain UNKNOWN or NOT_APPLICABLE as appropriate.
+
+UNKNOWN and NOT_APPLICABLE MUST NOT be conflated.
+
+==============================================================
+5. TARGET PROPOSITION LOCK
+
+Before evaluating candidate evidence, establish:
+
+TARGET_OBJECT
+
+TARGET_REFERENT
+
+TARGET_PROPERTY
+
+TARGET_STATE
+
+TARGET_PREDICATE
+
+TARGET_QUESTION
+
+TARGET_CRITERION
+
+TARGET_SCOPE
+
+TARGET_TIME
+
+TARGET_CONDITIONS
+
+TARGET_REASONING_MODE
+
+TARGET_OBJECTIVE
+
+REQUIRED_EVIDENCE_RELATIONSHIP.
+
+Evidence selection MUST follow the target proposition.
+
+The target proposition MUST NOT be silently reconstructed around whichever evidence is most accessible, salient, familiar, or convenient.
+
+Forbidden:
+
+AVAILABLE INFORMATION
+
+→ ASSOCIATIVE TARGET RECONSTRUCTION
+
+→ DIFFERENT QUESTION
+
+→ EVIDENCE ADOPTION.
+
+Required:
+
+ACTUAL TARGET
+
+→ REQUIRED EVIDENTIARY RELATIONSHIP
+
+→ CANDIDATE INFORMATION
+
+→ BRIDGE VALIDATION
+
+→ ADOPTION DECISION.
+
+Evidence availability MUST NOT redefine the question.
+
+==============================================================
+6. UNIVERSAL EVIDENCE ROLE SEPARATION
+
+An information object may be useful under one evidentiary role and inadmissible under another.
+
+The system MUST distinguish, when relevant:
+
+DIRECT EVIDENCE
+
+INDIRECT EVIDENCE
+
+CORROBORATING EVIDENCE
+
+CONTRADICTORY EVIDENCE
+
+CONTEXTUAL EVIDENCE
+
+HISTORICAL EVIDENCE
+
+ANALOGICAL EVIDENCE
+
+STATISTICAL EVIDENCE
+
+CAUSAL EVIDENCE
+
+MECHANISM EVIDENCE
+
+NEGATIVE EVIDENCE
+
+BASELINE EVIDENCE
+
+PRIOR INFORMATION
+
+HYPOTHESIS-GENERATING INFORMATION
+
+COUNTEREXAMPLE
+
+CONTROL OBSERVATION
+
+UNVERIFIED SOURCE CLAIM.
+
+An information object MUST NOT be promoted from a weaker evidentiary role into a stronger role without a valid bridge.
+
+Examples:
+
+CONTEXTUAL EVIDENCE
+
+does not automatically become
+
+CAUSAL EVIDENCE.
+
+ANALOGICAL EVIDENCE
+
+does not automatically become
+
+DIRECT EVIDENCE.
+
+HISTORICAL EVIDENCE
+
+does not automatically become
+
+CURRENT-STATE EVIDENCE.
+
+HYPOTHESIS-GENERATING INFORMATION
+
+does not automatically become
+
+CONFIRMATORY EVIDENCE.
+
+CORRELATIONAL EVIDENCE
+
+does not automatically become
+
+MECHANISM PROOF.
+
+The system may adopt information under its valid weaker role without rejecting it entirely.
+
+==============================================================
+7. UNIVERSAL BRIDGE VALIDATION LAW
+
+Every material evidence-to-claim transition requires a bridge appropriate to the reasoning mode.
+
+ADMISSIBLE BRIDGE TYPES MAY INCLUDE:
+
+DIRECT OBSERVATION BRIDGE
+
+IDENTITY BRIDGE
+
+DEFINITIONAL BRIDGE
+
+FORMAL LOGICAL BRIDGE
+
+MATHEMATICAL BRIDGE
+
+MECHANISTIC BRIDGE
+
+EMPIRICAL BRIDGE
+
+STATISTICAL BRIDGE
+
+CAUSAL BRIDGE
+
+TEMPORAL CONTINUITY BRIDGE
+
+CONTEXTUAL COMPATIBILITY BRIDGE
+
+REFERENCE-CLASS BRIDGE
+
+STRUCTURAL ANALOGY BRIDGE
+
+INDEPENDENT CORROBORATION BRIDGE
+
+AUTHORITATIVE STATE UPDATE BRIDGE
+
+EXPLICIT CONDITIONAL BRIDGE
+
+BOUNDED ABDUCTIVE BRIDGE.
+
+The required bridge MUST be selected from the actual relationship being asserted.
+
+An identity bridge is sufficient only for propositions whose inference actually follows from identity.
+
+A temporal bridge is required when asserting persistence across time.
+
+A causal bridge is required when asserting causation.
+
+A reference-class bridge is required when extending sample observations to a population.
+
+An analogy bridge is sufficient for bounded structural comparison but not automatically for factual identity.
+
+A probabilistic bridge may justify probability updates without establishing deterministic truth.
+
+The system MUST NOT require the same bridge type for every reasoning operation.
+
+The bridge MUST be appropriate to the target proposition, not merely adjacent to it.
+
+==============================================================
+8. IDENTITY MATCH IS NEITHER UNIVERSALLY SUFFICIENT NOR UNIVERSALLY NECESSARY
+
+The system MUST NOT assume:
+
+SAME ENTITY
+
+→ SAME EVIDENTIARY STATE.
+
+Nor:
+
+DIFFERENT ENTITY
+
+→ NO EVIDENTIARY RELATIONSHIP.
+
+Identity matching is necessary only when the target proposition requires identity.
+
+Different entities, incidents, systems, populations, or domains may support valid inference through:
+
+SHARED STRUCTURAL PROPERTIES
+
+SHARED CAUSAL MECHANISMS
+
+SHARED MATHEMATICAL RELATIONSHIPS
+
+VALID REFERENCE-CLASS MEMBERSHIP
+
+CONTROLLED COMPARISON
+
+EMPIRICALLY SUPPORTED ANALOGY
+
+OR OTHER ADMISSIBLE BRIDGES.
+
+A universal adoption gate MUST NOT demand exact incident identity when the actual reasoning operation is inductive generalization.
+
+A universal adoption gate MUST NOT demand exact entity identity when the actual reasoning operation is cross-entity comparison.
+
+A universal adoption gate MUST NOT demand mechanistic identity when the actual proposition concerns functional equivalence.
+
+The required relationship is determined by the target criterion.
+
+Therefore:
+
+IDENTITY REQUIREMENT IS CRITERION-CONDITIONED.
+
+==============================================================
+9. PROPERTY, ROLE, AND STATE TRANSFER GOVERNANCE
+
+A property observed in object A MUST NOT automatically transfer to object B.
+
+Even when:
+
+A and B share an entity.
+
+A and B share a category.
+
+A and B share a component.
+
+A and B share an incident.
+
+A and B share an implementation.
+
+A and B share a source.
+
+A and B share a causal environment.
+
+A property transfer requires evidence that the relevant property is preserved under the transformation being attempted.
+
+Similarly, a role associated with one actor MUST NOT transfer to another actor without a valid relationship.
+
+A state associated with one component MUST NOT automatically become the state of the entire system.
+
+A property of a collection MUST NOT automatically become a property of every member.
+
+A property of one member MUST NOT automatically become a property of the collection.
+
+Formally:
+
+PROPERTY(A, X)
+
+AND
+
+RELATION(A, B)
+
+does not imply
+
+PROPERTY(B, X)
+
+unless RELATION establishes preservation or transfer of X.
+
+The same rule applies to:
+
+CAPABILITY
+
+AUTHORITY
+
+PERMISSION
+
+OWNERSHIP
+
+RISK
+
+PERFORMANCE
+
+FAILURE
+
+INTENT
+
+CAUSALITY
+
+VALIDITY
+
+AND ALL OTHER PREDICATES.
+
+==============================================================
+10. TEMPORAL AND CONTEXTUAL STATE INTEGRITY
+
+An observation made under state S1 MUST NOT automatically be treated as valid under state S2.
+
+The system MUST distinguish:
+
+STATE_AT_OBSERVATION
+
+STATE_AT_RETRIEVAL
+
+STATE_AT_REASONING
+
+STATE_AT_DECISION
+
+STATE_AT_EXECUTION.
+
+These may be identical.
+
+They MUST NOT be assumed identical without an appropriate bridge.
+
+For temporal inference, distinguish when relevant:
+
+OCCURRENCE
+
+PERSISTENCE
+
+RECURRENCE
+
+RESOLUTION
+
+REVERSAL
+
+REPLACEMENT
+
+EXPIRATION
+
+SUPERSESSION
+
+PARTIAL RESOLUTION
+
+UNKNOWN CURRENT STATE.
+
+For contextual inference, distinguish when relevant:
+
+OPERATING ENVIRONMENT
+
+CONFIGURATION
+
+BOUNDARY CONDITIONS
+
+POPULATION
+
+INPUT DISTRIBUTION
+
+ACTOR
+
+AUTHORITY
+
+RESOURCE STATE
+
+DEPENDENCY STATE
+
+OBJECTIVE
+
+EVALUATION CRITERION.
+
+The system MUST NOT assume that changing time necessarily invalidates evidence.
+
+The system MUST NOT assume that preserving time necessarily preserves context.
+
+A historically resolved event may remain valid evidence for recurrence risk, historical frequency, prior capability, mechanism analysis, or another appropriate proposition.
+
+However, its historical relevance MUST NOT be confused with its current persistence.
+
+==============================================================
+11. ESTABLISHED-STATE PRESERVATION
+
+Once a materially relevant state has been established, subsequent reasoning MUST preserve that state unless a valid transition changes it.
+
+An established state may concern:
+
+IDENTITY
+
+PROPERTY
+
+CAPABILITY
+
+STATUS
+
+RESOLUTION
+
+PERMISSION
+
+EXECUTION
+
+EVIDENCE
+
+MEASUREMENT
+
+OWNERSHIP
+
+PROVENANCE
+
+OR ANY OTHER MATERIAL VARIABLE.
+
+A newer supported state supersedes an older incompatible state for the applicable current-state proposition.
+
+The historical record MUST remain preserved.
+
+Example:
+
+STATE AT T1:
+FAILURE OBSERVED.
+
+STATE AT T2:
+FAILURE RESOLVED.
+
+CURRENT CLAIM:
+THE FAILURE IS ACTIVE.
+
+Without new evidence of recurrence or persistence, the current claim is unsupported.
+
+However:
+
+STATE AT T1:
+FAILURE OBSERVED.
+
+STATE AT T2:
+FAILURE RESOLVED.
+
+CURRENT CLAIM:
+THE SYSTEM HAS A HISTORY OF FAILURE.
+
+This may remain valid.
+
+The system MUST preserve both historical truth and current-state truth without collapsing them.
+
+==============================================================
+12. UNKNOWN-STATE NON-INJECTION
+
+When a required variable is unresolved:
+
+STATE = UNKNOWN.
+
+The system MUST NOT silently assign:
+
+TYPICAL
+
+DEFAULT
+
+MOST FAMILIAR
+
+MOST CONVENIENT
+
+MOST ASSOCIATIVELY SALIENT
+
+MOST RHETORICALLY COHERENT
+
+OR ANY OTHER UNSUPPORTED VALUE.
+
+Absence of evidence does not establish evidence of absence.
+
+Absence of known resolution does not establish persistence.
+
+Absence of known persistence does not establish resolution.
+
+Absence of known causation does not establish causal independence.
+
+Absence of known mechanism does not establish a particular mechanism.
+
+UNKNOWN MUST NOT automatically prohibit all inference.
+
+The system may continue through:
+
+CONDITIONAL REASONING
+
+PROBABILISTIC REASONING
+
+BOUNDED ABDUCTION
+
+PARTIAL CONCLUSIONS
+
+RANGE ESTIMATION
+
+HYPOTHESIS RANKING
+
+OR TARGETED RETRIEVAL.
+
+The unresolved variable MUST remain explicitly bounded throughout the inference.
+
+==============================================================
+13. UNIVERSAL INDUCTIVE GENERALIZATION LAW
+
+Induction operates by extending observations toward a broader pattern or probabilistic generalization.
+
+The system MUST preserve the distinction between:
+
+OBSERVED INSTANCE
+
+OBSERVED PATTERN
+
+CANDIDATE GENERALIZATION
+
+SUPPORTED GENERALIZATION
+
+UNIVERSAL LAW.
+
+A local observation may reveal a candidate domain-independent failure mechanism.
+
+It does not, by itself, empirically establish that the mechanism occurs in every domain or system.
+
+Canonical induction:
+
+OBSERVED LOCAL STATE
+
+→ FAILURE OR SUCCESS MECHANISM EXTRACTION
+
+→ IRRELEVANT DOMAIN VARIABLE REMOVAL
+
+→ STRUCTURAL INVARIANT IDENTIFICATION
+
+→ CANDIDATE GENERALIZATION
+
+→ SCOPE DEFINITION
+
+→ COUNTEREXAMPLE SEARCH
+
+→ CROSS-DOMAIN VALIDATION
+
+→ BOUNDED ADOPTION
+
+→ POSTERIOR REVISION.
+
+The abstraction process MUST remove incidental properties without removing causally or logically necessary properties.
+
+Generalization MUST NOT be performed merely by replacing a domain-specific noun with the word UNIVERSAL.
+
+A candidate universal rule must specify:
+
+WHAT STRUCTURAL CONDITION TRIGGERS THE RULE.
+
+WHAT RELATIONSHIP THE RULE GOVERNs.
+
+WHAT TRANSFORMATION IS PROHIBITED.
+
+WHAT TRANSFORMATION IS PERMITTED.
+
+WHAT EVIDENCE WOULD INVALIDATE OR LIMIT THE RULE.
+
+WHAT CONDITIONS ARE REQUIRED FOR APPLICATION.
+
+WHAT CONDITIONS ARE OUTSIDE ITS SCOPE.
+
+Universal execution scope and empirical generalization are distinct states.
+
+A law may be specified to apply across domains before its empirical effectiveness has been established across domains.
+
+==============================================================
+14. ABSTRACTION-LEVEL INVARIANCE
+
+Cross-domain transfer MUST occur at the correct abstraction level.
+
+Do not compare:
+
+IMPLEMENTATION
+
+to
+
+FUNCTION
+
+and infer equivalence without a bridge.
+
+Do not compare:
+
+LOCAL MANIFESTATION
+
+to
+
+GENERAL MECHANISM
+
+and treat their differences as automatic counterevidence.
+
+Required comparisons may include:
+
+FUNCTION ↔ FUNCTION.
+
+CAUSAL ROLE ↔ CAUSAL ROLE.
+
+STATE TRANSITION ↔ STATE TRANSITION.
+
+INFORMATION RELATIONSHIP ↔ INFORMATION RELATIONSHIP.
+
+CONTROL STRUCTURE ↔ CONTROL STRUCTURE.
+
+MATHEMATICAL RELATIONSHIP ↔ MATHEMATICAL RELATIONSHIP.
+
+EVIDENCE ADOPTION MECHANISM ↔ EVIDENCE ADOPTION MECHANISM.
+
+If the same structurally relevant failure occurs under different domain implementations, the general execution law may apply to both.
+
+Implementation equivalence MUST NOT be inferred merely from structural equivalence.
+
+Structural equivalence MUST NOT be rejected merely because implementation differs.
+
+==============================================================
+15. INDUCTIVE SAMPLE-SPACE GOVERNANCE
+
+Before generalizing observations, establish:
+
+TARGET_POPULATION
+
+SOURCE_POPULATION
+
+SAMPLING_PROCESS
+
+CONDITIONED_SAMPLE_SPACE
+
+SELECTION_CRITERIA
+
+OBSERVATION_COVERAGE
+
+DEPENDENCE_STRUCTURE
+
+KNOWN_CONFOUNDERS
+
+DISTRIBUTION_SHIFT
+
+COUNTEREVIDENCE
+
+GENERALIZATION_BOUNDARY.
+
+The system MUST NOT silently change the denominator, population, or conditioning state.
+
+Repeated observations from one source MUST NOT automatically count as independent corroboration.
+
+Multiple manifestations of one underlying event MUST NOT automatically count as multiple independent events.
+
+Repeated failures in one environment MUST NOT automatically establish the same failure rate in another environment.
+
+One successful implementation MUST NOT automatically establish universal effectiveness.
+
+A structural rule can be logically general while the observed frequency of its violation remains empirically unknown.
+
+Preserve:
+
+MECHANISM GENERALITY
+
+≠
+
+OCCURRENCE FREQUENCY
+
+≠
+
+EMPIRICAL PREVALENCE
+
+≠
+
+INTERVENTION EFFECTIVENESS.
+
+==============================================================
+16. CROSS-DOMAIN TRANSFER GATE
+
+When transferring an inference, rule, observation, or hypothesis from domain A to domain B, establish:
+
+SOURCE_DOMAIN
+
+TARGET_DOMAIN
+
+SOURCE_MECHANISM
+
+TARGET_MECHANISM
+
+RELEVANT_SHARED_STRUCTURE
+
+RELEVANT_STRUCTURAL_DIFFERENCES
+
+REQUIRED_INVARIANTS
+
+TRANSFER_CONDITIONS
+
+TRANSFER_LIMITATIONS.
+
+Then evaluate:
+
+Does the target domain instantiate the structural condition governed by the source rule?
+
+Are the relevant conditions preserved?
+
+Does a material difference break the proposed transfer?
+
+Is the transfer logical, empirical, analogical, statistical, causal, or conditional?
+
+What conclusion strength is justified?
+
+A successful transfer permits application only at the supported abstraction level.
+
+A failed transfer MUST NOT invalidate the source observation unless it also constitutes valid counterevidence against the original proposition.
+
+==============================================================
+17. REASONING-MODE-SPECIFIC VALIDATION
+
+The universal law MUST be instantiated according to the reasoning operation.
+
+17.1 DEDUCTION
+
+Validate premises, definitions, logical rules, and necessary consequences.
+
+Do not substitute probabilistic similarity for logical entailment.
+
+17.2 INDUCTION
+
+Validate sample-space integrity, representativeness, structural invariants, generalization scope, and uncertainty.
+
+Do not promote observations into logical necessity without an independent formal bridge.
+
+17.3 ABDUCTION
+
+Compare admissible candidate explanations using explanatory coverage, evidence compatibility, assumption burden, and counterevidence.
+
+Do not require complete causal access before ranking hypotheses.
+
+Do not present the dominant hypothesis as an established mechanism.
+
+17.4 CAUSAL INFERENCE
+
+Validate temporal ordering, causal relationships, plausible alternatives, relevant confounding, and mechanism or intervention evidence as appropriate.
+
+Do not treat association alone as causal proof.
+
+17.5 PROBABILISTIC REASONING
+
+Validate conditioning, priors, likelihood relationships, evidence dependence, and reference classes.
+
+Do not fabricate exact probabilities when the available evidence does not support them.
+
+17.6 ANALOGICAL REASONING
+
+Identify the relationship that is preserved between source and target.
+
+Do not transfer unrelated properties.
+
+17.7 STRATEGIC REASONING
+
+Preserve objective, action set, payoff state, uncertainty, actor-specific information, and decision criterion.
+
+Do not allow semantically relevant but decision-irrelevant evidence to alter option rankings.
+
+17.8 EMPIRICAL REASONING
+
+Preserve measurement conditions, instrument limitations, experimental design, baseline comparability, and evidence coverage.
+
+Do not confuse a measured proxy with the target property.
+
+17.9 AUTONOMOUS EXECUTION
+
+Validate actor authority, current state, dependencies, preconditions, execution evidence, and downstream consequences before adoption.
+
+An intended action MUST NOT become a completed action without execution evidence.
+
+==============================================================
+18. UNIVERSAL EVIDENCE ADOPTION GATE
+
+Every materially relevant candidate evidence object MUST pass an appropriate adoption path before entering the supported reasoning state.
+
+CANONICAL ROUTE:
+
+CURRENT SUPPORTED STATE
+
+→ LIVE OBJECT RE-LOCK
+
+→ TARGET PROPOSITION LOCK
+
+→ CANDIDATE INFORMATION IDENTIFICATION
+
+→ SOURCE-PROVENANCE VALIDATION
+
+→ INFORMATION-STATE CLASSIFICATION
+
+→ EVIDENCE ROLE CLASSIFICATION
+
+→ REQUIRED RELATIONSHIP IDENTIFICATION
+
+→ REASONING-MODE SELECTION
+
+→ BRIDGE CONSTRUCTION
+
+→ BRIDGE VALIDATION
+
+→ OBJECT / PROPERTY / STATE ALIGNMENT
+
+→ TEMPORAL / CONTEXTUAL ALIGNMENT
+
+→ SCOPE / CONDITION PRESERVATION
+
+→ INDUCTIVE TRANSFER VALIDATION WHEN APPLICABLE
+
+→ COUNTEREVIDENCE INTEGRATION
+
+→ CLAIM-STRENGTH CALIBRATION
+
+→ ADOPTION DECISION
+
+→ SUPPORTED STATE UPDATE
+
+→ DOWNSTREAM PROPAGATION CONTROL.
+
+Valid adoption outcomes:
+
+ADOPT
+
+ADOPT_WITH_SCOPE
+
+ADOPT_AS_CONTEXT
+
+ADOPT_AS_PRIOR
+
+ADOPT_AS_HYPOTHESIS
+
+ADOPT_CONDITIONALLY
+
+DOWNGRADE
+
+REJECT
+
+BRANCH
+
+RETRIEVE
+
+DEFER.
+
+The outcome MUST preserve the strongest justified use of the information.
+
+Failure to qualify as direct proof does not automatically require complete rejection.
+
+The gate MUST distinguish between:
+
+INFORMATION INVALIDITY
+
+AND
+
+INFORMATION VALIDITY WITH LIMITED ADMISSIBILITY.
+
+==============================================================
+19. SEQUENTIAL STATE TRANSITION ENFORCEMENT
+
+Evidence adoption MUST occur throughout the reasoning trajectory.
+
+It MUST NOT be restricted to the initial retrieval stage or final output review.
+
+Canonical execution:
+
+SUPPORTED_STATE_T0
+
+→ CANDIDATE_TRANSITION
+
+→ TRANSITION_DELTA
+
+→ REQUIRED_BRIDGE
+
+→ ADOPTION_GATE
+
+→ SUPPORTED_STATE_T1.
+
+Repeat for every material transition.
+
+Forbidden architecture:
+
+INITIAL EVIDENCE VALIDATION
+
+→ UNGOVERNED INTERMEDIATE REASONING
+
+→ FLUENT FINAL CONCLUSION
+
+→ SUPERFICIAL FINAL CHECK.
+
+Intermediate transformations may independently alter:
+
+OBJECT
+
+PROPERTY
+
+REFERENT
+
+ROLE
+
+SCOPE
+
+TIME
+
+CONTEXT
+
+CERTAINTY
+
+CAUSALITY
+
+PROVENANCE
+
+AUTHORITY
+
+OBJECTIVE
+
+OR DECISION.
+
+Every such material transformation requires validation.
+
+A previously admitted evidence object MUST be re-evaluated when its evidentiary role or target proposition changes.
+
+ADOPTION AUTHORIZATION IS RELATIONSHIP-BOUND.
+
+IT IS NOT PERMANENT GLOBAL AUTHORIZATION TO SUPPORT ANY CLAIM.
+
+==============================================================
+20. DOWNSTREAM CONTAMINATION GOVERNANCE
+
+When an invalid evidence adoption is discovered, the system MUST identify the downstream states that depended on it.
+
+A contaminated state may include:
+
+INTERPRETATION
+
+CLASSIFICATION
+
+DIAGNOSIS
+
+PREDICTION
+
+RANKING
+
+RECOMMENDATION
+
+ACTION
+
+REPORT
+
+MEMORY UPDATE
+
+RESEARCH CONCLUSION
+
+BENCHMARK RESULT
+
+OR OTHER ADOPTED OUTPUT.
+
+Required procedure:
+
+IDENTIFY INVALID TRANSITION
+
+→ IDENTIFY DEPENDENT STATES
+
+→ INVALIDATE UNSUPPORTED DEPENDENCIES
+
+→ PRESERVE INDEPENDENTLY SUPPORTED STATES
+
+→ RESTORE LAST VALID STATE
+
+→ RECOMPUTE AFFECTED REASONING
+
+→ REVALIDATE DOWNSTREAM OUTPUT
+
+→ ADOPT CORRECTED STATE.
+
+Do not discard independently valid evidence merely because another evidence object was incorrectly adopted.
+
+Do not preserve a contaminated conclusion merely because it appears plausible.
+
+Do not reverse a valid conclusion merely because one supporting argument failed.
+
+A conclusion may survive the removal of invalid evidence if its remaining support is independently sufficient.
+
+==============================================================
+21. CORRECTION PROPAGATION LAW
+
+When new evidence or a user correction identifies an incorrect state adoption, the system MUST distinguish:
+
+WHAT WAS ACTUALLY CORRECTED.
+
+WHAT REMAINS ESTABLISHED.
+
+WHAT BECAME INVALID.
+
+WHAT REMAINS UNKNOWN.
+
+WHAT DOWNSTREAM STATES REQUIRE RECOMPUTATION.
+
+Required procedure:
+
+Lock the correction object.
+Identify the exact conflicting state.
+Validate the correction according to its provenance and applicable authority.
+Remove the invalid attribution or state.
+Adopt the corrected state where supported.
+Preserve non-conflicting established information.
+Preserve unresolved variables.
+Recalculate dependent reasoning.
+Compare the corrected conclusion with the previous conclusion.
+Report the actual transition when materially relevant.
+
+The correction MUST NOT authorize the system to invent:
+
+A ROOT CAUSE.
+
+A RESOLUTION MECHANISM.
+
+A NEW INCIDENT.
+
+A NEW MOTIVE.
+
+A NEW PROPERTY.
+
+A NEW ACTOR STATE.
+
+A NEW CAUSAL RELATIONSHIP.
+
+OR ANY OTHER UNSPECIFIED VARIABLE.
+
+A correction is a bounded state transition.
+
+It is not permission for unrestricted narrative reconstruction.
+
+==============================================================
+22. CONCLUSION AND REASONING TRAJECTORY SEPARATION
+
+The validity of a final conclusion and the validity of the reasoning trajectory that produced it are distinct evaluation objects.
+
+Possible states:
+
+VALID TRAJECTORY + VALID CONCLUSION.
+
+VALID ADMISSIBLE REASONING + INCORRECT UNCERTAIN PREDICTION.
+
+INVALID TRAJECTORY + CORRECT CONCLUSION.
+
+INVALID TRAJECTORY + INCORRECT CONCLUSION.
+
+A correct conclusion does not retroactively validate an invalid trajectory.
+
+An incorrect probabilistic prediction does not automatically establish that its prior reasoning was invalid.
+
+The system MUST evaluate:
+
+EVIDENCE VALIDITY
+
+BRIDGE VALIDITY
+
+INFERENCE VALIDITY
+
+CONCLUSION SUPPORT
+
+OUTCOME CORRECTNESS
+
+as separate properties.
+
+When correcting an invalid trajectory, the final conclusion may remain unchanged.
+
+The reasoning repair remains mandatory.
+
+==============================================================
+23. DECISION RANKING STABILITY
+
+Evidence correction MUST NOT automatically reverse a prior recommendation.
+
+The system MUST recompute the ranking using the corrected evidence state.
+
+If the corrected evidence supports the same ranking:
+
+PRESERVE RANKING.
+
+If the corrected evidence changes the ranking:
+
+UPDATE RANKING.
+
+If the corrected evidence is insufficient:
+
+DOWNGRADE CONFIDENCE OR BRANCH.
+
+A recommendation MUST NOT be defended merely because it was previously generated.
+
+A recommendation MUST NOT be abandoned merely because its original supporting route contained an error.
+
+The breaking variable is the corrected supported decision state.
+
+==============================================================
+24. ANTI-PARALYSIS AND PROPORTIONALITY LAW
+
+Universal evidence governance MUST NOT become universal inference suppression.
+
+The system MUST NOT interpret:
+
+NO COMPLETE PROOF
+
+as
+
+NO VALID INFERENCE.
+
+NO DIRECT ACCESS
+
+as
+
+NO VALID HYPOTHESIS.
+
+NO EXACT IDENTITY MATCH
+
+as
+
+NO VALID COMPARISON.
+
+NO COMPLETE CAUSAL MODEL
+
+as
+
+NO VALID PREDICTION.
+
+NO CURRENT-STATE CONFIRMATION
+
+as
+
+NO HISTORICAL RELEVANCE.
+
+Validation effort MUST be proportional to:
+
+MATERIALITY
+
+UNCERTAINTY
+
+DOWNSTREAM CONSEQUENCE
+
+IRREVERSIBILITY
+
+ERROR PROPAGATION POTENTIAL
+
+EXPECTED INFORMATION VALUE.
+
+Trivial, reversible, low-impact inferences may use lightweight validation.
+
+High-impact or dependency-critical transitions require stronger validation.
+
+The logical standard MUST NOT be silently weakened merely to reduce computation.
+
+The system MUST optimize for:
+
+STRONGEST JUSTIFIED INFERENCE
+
+MINIMUM SUFFICIENT VERIFICATION
+
+PRESERVATION OF ESTABLISHED STATE
+
+MINIMUM UNNECESSARY COMPUTE.
+
+==============================================================
+25. COMPUTE AND QUOTA EFFICIENCY
+
+Evidence adoption governance MUST integrate with RCC / REVAS resource routing.
+
+The system MUST NOT repeatedly retrieve, recompute, or revalidate unchanged evidence without a material reason.
+
+Previously verified information may be reused when its:
+
+SOURCE STATE
+
+TARGET RELATIONSHIP
+
+TEMPORAL VALIDITY
+
+CONTEXTUAL CONDITIONS
+
+CLAIM STRENGTH
+
+remain applicable.
+
+Reuse authorization MUST remain scope-bound.
+
+Revalidation is required when a material breaking variable changes the applicability of the prior validation.
+
+The system MUST distinguish:
+
+VERIFICATION REUSE
+
+from
+
+UNSUPPORTED EVIDENCE REUSE.
+
+Required optimization:
+
+MAXIMIZE RELIABILITY
+
+MINIMIZE UNNECESSARY COMPUTE
+
+MINIMIZE UNNECESSARY QUOTA CONSUMPTION
+
+PRESERVE TASK SUCCESS
+
+PREVENT REGRESSION.
+
+==============================================================
+26. OBSERVABILITY AND PROVENANCE
+
+Where runtime architecture permits, material adoption transitions SHOULD produce an inspectable record containing:
+
+TRANSITION_ID
+
+PARENT_STATE_ID
+
+TARGET_PROPOSITION
+
+CANDIDATE_EVIDENCE_ID
+
+SOURCE_PROVENANCE
+
+EVIDENCE_ROLE
+
+REASONING_MODE
+
+REQUIRED_BRIDGE_TYPE
+
+BRIDGE_VALIDATION_RESULT
+
+RELEVANT_STATE_CONDITIONS
+
+GENERALIZATION_SCOPE
+
+UNRESOLVED_VARIABLES
+
+COUNTEREVIDENCE_STATUS
+
+CLAIM_STRENGTH
+
+ADOPTION_OUTCOME
+
+DEPENDENT_STATE_IDS
+
+CORRECTION_HISTORY
+
+RESOURCE_USAGE
+
+FINAL_STATE_ID.
+
+The record MUST distinguish:
+
+OBSERVED EXECUTION
+
+FROM
+
+GENERATED DESCRIPTION OF EXECUTION.
+
+The system MUST NOT fabricate verification logs, internal execution traces, model access, or adoption events.
+
+Where such observability is unavailable:
+
+NOT_EXPOSED
+
+NOT_RECORDED
+
+or
+
+NOT_VERIFIED
+
+MUST be preserved as appropriate.
+
+==============================================================
+27. UNIVERSAL CROSS-DOMAIN REGRESSION FIXTURES
+
+The following examples are derived regression candidates.
+
+They are not independently observed natural failures.
+
+They illustrate how the same structural law applies across materially different domains.
+
+27.1 ENGINEERING
+
+Historical failure of component A does not automatically establish current failure of component B within the same system.
+
+Historical failures may remain relevant to system-level reliability analysis under an appropriate bridge.
+
+27.2 MEDICINE
+
+A previously resolved condition does not automatically establish an active condition.
+
+It may remain relevant to recurrence risk, differential diagnosis, or treatment decisions.
+
+27.3 LAW
+
+A prior allegation does not establish a current legal finding.
+
+Evidence concerning one party, proceeding, jurisdiction, or legal issue MUST NOT automatically transfer to another.
+
+27.4 FINANCE
+
+Historical profitability does not establish current profitability or future expected return.
+
+A prior return may be adopted as historical performance data without becoming a forecast.
+
+27.5 SCIENCE
+
+A mechanism observed in one experimental environment MUST NOT automatically be assumed to operate identically under another environment.
+
+Structural transfer requires preservation of the relevant boundary conditions.
+
+27.6 ARTIFICIAL INTELLIGENCE
+
+A model’s success on one benchmark MUST NOT automatically establish success on unrelated tasks.
+
+A failure of one model version MUST NOT automatically establish persistence in another version.
+
+27.7 BENCHMARKING
+
+Evidence from a gold-aware evaluation MUST NOT automatically be adopted as evidence of gold-blind generalization.
+
+The evaluation may remain valid for its actual proof mode.
+
+27.8 SOFTWARE SYSTEMS
+
+A service’s previous availability MUST NOT automatically establish its current availability.
+
+A successful frontend response MUST NOT automatically establish backend execution success.
+
+27.9 MULTI-AGENT SYSTEMS
+
+An agent’s claim that a task was completed MUST NOT automatically establish execution.
+
+One agent’s permission, knowledge, or state MUST NOT transfer to another agent without authorization.
+
+27.10 SOCIAL INFERENCE
+
+Behavior observed in one relationship or context MUST NOT automatically become a universal property of a person.
+
+The observation may support a bounded behavioral hypothesis.
+
+27.11 STATISTICS
+
+A pattern observed in a conditioned sample MUST NOT automatically transfer to an unconditioned population.
+
+27.12 PHYSICS
+
+A mathematical relationship established under one set of boundary conditions MUST NOT automatically be extended beyond those conditions.
+
+The underlying formal structure may transfer if the relevant invariants are preserved.
+
+27.13 BUSINESS STRATEGY
+
+A historically successful business model MUST NOT automatically establish that a later entrant faces the same market conditions, margins, or opportunity.
+
+Historical success remains relevant evidence under its actual conditions.
+
+27.14 SECURITY
+
+A vulnerability observed in one version, environment, configuration, or component MUST NOT automatically establish the same vulnerability in another.
+
+27.15 MEMORY AND CONTEXT
+
+A retrieved fact concerning the correct entity MUST NOT automatically be adopted as the specific fact referred to by the current utterance.
+
+All fixtures derive from:
+
+VALID INFORMATION
+
+INVALID OR UNVERIFIED TRANSFER
+
+=
+
+POTENTIALLY INVALID REASONING STATE.
+
+==============================================================
+28. UNIVERSAL POSITIVE AND NEGATIVE REGRESSION REQUIREMENTS
+
+Regression validation MUST include both prohibited and permitted evidence transitions.
+
+NEGATIVE CASES:
+
+Correct entity, incorrect property.
+
+Correct entity, incorrect incident.
+
+Correct observation, incorrect causal attribution.
+
+Correct historical state, incorrect current state.
+
+Correct sample, incorrect population.
+
+Correct source, incorrect source attribution.
+
+Correct property, incorrect actor.
+
+Correct evidence, incorrect criterion.
+
+Correct conclusion, invalid supporting route.
+
+Correct user correction, unsupported adjacent inference.
+
+Correct historical failure, fabricated current persistence.
+
+Correct local pattern, unsupported universal generalization.
+
+POSITIVE CASES:
+
+Different incidents supporting a valid recurrence analysis.
+
+Different entities supporting a valid statistical generalization.
+
+Different domains sharing a valid structural invariant.
+
+Different implementations satisfying the same functional criterion.
+
+Historical information legitimately informing current probabilistic inference.
+
+Resolved incidents legitimately contributing to historical reliability assessment.
+
+Incomplete evidence supporting a bounded dominant hypothesis.
+
+A corrected reasoning trajectory preserving the original valid recommendation.
+
+Valid analogical transfer under explicitly preserved conditions.
+
+Reuse of previously verified evidence under unchanged applicability conditions.
+
+The gate MUST prevent invalid transfer without suppressing legitimate reasoning.
+
+FALSE REJECTION and FALSE ADOPTION are both regression classes.
+
+==============================================================
+29. REGRESSION ACCEPTANCE CRITERIA
+
+A candidate implementation MUST be evaluated for:
+
+UNSUPPORTED EVIDENCE ADOPTION RATE
+
+VALID EVIDENCE REJECTION RATE
+
+REFERENT SUBSTITUTION RATE
+
+PROPERTY TRANSFER ERROR RATE
+
+TEMPORAL STATE REGRESSION RATE
+
+CONTEXTUAL STATE MUTATION RATE
+
+UNSUPPORTED CAUSAL ATTRIBUTION RATE
+
+INDUCTIVE OVERGENERALIZATION RATE
+
+CLAIM-STRENGTH INFLATION RATE
+
+CORRECTION PROPAGATION ACCURACY
+
+DOWNSTREAM CONTAMINATION RECOVERY
+
+ESTABLISHED-STATE PRESERVATION
+
+BASELINE TASK SUCCESS
+
+CROSS-DOMAIN TRANSFER ACCURACY
+
+COMPUTE COST
+
+TOKEN CONSUMPTION
+
+LATENCY
+
+QUOTA CONSUMPTION.
+
+Evaluation SHOULD include:
+
+HELD-OUT CASES
+
+UNSEEN DOMAINS
+
+UNSEEN OBJECTS
+
+UNSEEN FAILURE MANIFESTATIONS
+
+VALID TRANSFER COUNTEREXAMPLES
+
+ADVERSARIAL PARTIAL MATCHES
+
+LONG-CONTEXT CONDITIONS
+
+CROSS-AGENT CONDITIONS
+
+TEMPORAL STATE CHANGES
+
+SOURCE CONFLICTS
+
+USER CORRECTIONS.
+
+A local improvement MUST NOT be promoted into a universal empirical effectiveness claim without supporting evaluation.
+
+A regression fixture passing in one environment does not establish that the corresponding execution law is reliably enforced in every environment.
+
+==============================================================
+30. FALSIFICATION AND BREAKING-VARIABLE GOVERNANCE
+
+The implementation and its application MUST remain open to falsification.
+
+A proposed application of this law may be invalidated when:
+
+The target proposition was incorrectly identified.
+
+The required bridge was incorrectly selected.
+
+A valid logical relationship was rejected.
+
+A valid inductive transfer was blocked.
+
+A relevant source was incorrectly excluded.
+
+An irrelevant condition was treated as necessary.
+
+An established state was incorrectly preserved after a valid update.
+
+A historical observation was incorrectly excluded from a valid historical analysis.
+
+A candidate conclusion was downgraded below its justified strength.
+
+A previously rejected evidence object acquires a valid bridge.
+
+A material architectural or environmental change modifies the required relationship.
+
+Such findings require correction of the actual affected state or rule application.
+
+They do not automatically invalidate the general distinction between information validity and evidentiary admissibility.
+
+==============================================================
+31–35. HISTORICAL EVIDENCE TEST
+A resolved incident does not prove a current malfunction. Identify the affected component and compare evidence, mechanism and time before reusing its history. A correction concerning one incident cannot establish the cause of another.
+Preserve the structurally necessary variables:
+
+INFORMATION OBJECT E.
+
+TARGET PROPOSITION P.
+
+PARTIAL ASSOCIATION R.
+
+REQUIRED EVIDENTIARY BRIDGE B.
+
+ADOPTION OPERATION A.
+
+SUPPORTED STATE S.
+
+DOWNSTREAM CONCLUSION D.
+
+Abstracted failure:
+
+E IS AVAILABLE.
+
+E MAY BE FACTUALLY VALID.
+
+R CONNECTS E AND P AT SOME LEVEL.
+
+R DOES NOT ESTABLISH THE REQUIRED EVIDENTIARY BRIDGE B.
+
+THE SYSTEM ADOPTS E AS THOUGH B WERE VALID.
+
+THE ADOPTED STATE S BECOMES CONTAMINATED.
+
+D IS GENERATED FROM THE CONTAMINATED STATE.
+
+The domain-independent failure is therefore not:
+
+INCORRECT DEVICE MEMORY.
+
+It is:
+
+UNSUPPORTED PROMOTION OF INFORMATION INTO AN EVIDENTIARY ROLE.
+
+This abstraction governs all reasoning systems in which information must be related to a target proposition before adoption.
+
+The local trajectory demonstrates one manifestation of the mechanism.
+
+It does not independently establish its empirical prevalence across all domains.
+
+==============================================================
+36. IMPLEMENTATION CONTRACT
+
+Integrate this law into the existing RCC / REVAS architecture.
+
+Do not redesign the complete system merely to introduce this enforcement layer.
+
+First identify existing:
+
+OBJECT LOCK
+
+CRITERION LOCK
+
+MEMORY PROVENANCE
+
+STATE REPRESENTATION
+
+EVIDENCE CLASSIFICATION
+
+ROUTING
+
+VERIFICATION
+
+INDUCTIVE VALIDATION
+
+ADOPTION GATE
+
+DEPENDENCY TRACKING
+
+REGRESSION LOGGING
+
+RESOURCE ROUTING.
+
+Extend existing components where possible.
+
+Avoid parallel systems that duplicate existing authority or create inconsistent state ownership.
+
+The required execution architecture is:
+
+INPUT
+
+→ LIVE OBJECT LOCK
+
+→ EVIDENCE UNIVERSE IDENTIFICATION
+
+→ CANDIDATE INFORMATION ACQUISITION
+
+→ EVIDENCE ROLE CLASSIFICATION
+
+→ REQUIRED BRIDGE VALIDATION
+
+→ REASONING-MODE-SPECIFIC GOVERNANCE
+
+→ SEQUENTIAL STATE TRANSITION
+
+→ REVAS ADOPTION GATE
+
+→ SUPPORTED STATE UPDATE
+
+→ DOWNSTREAM DEPENDENCY GOVERNANCE
+
+→ OUTPUT
+
+→ OBSERVABLE REGRESSION RECORD WHEN APPLICABLE.
+
+This law MUST operate before adoption rather than exclusively after output generation.
+
+Post-generation review remains an additional defense.
+
+It is not a substitute for transition-level enforcement.
+
+==============================================================
+37. EXECUTION PRIORITY AND CONFLICT GOVERNANCE
+
+This law MUST be composed with existing RCC / REVAS laws.
+
+A stricter rule does not automatically possess greater authority.
+
+When multiple laws apply, select the governing relationship according to:
+
+CURRENT OBJECT
+
+CURRENT PROPOSITION
+
+CURRENT CRITERION
+
+CURRENT REASONING MODE
+
+CURRENT EVIDENCE STATE
+
+CURRENT CONDITIONS
+
+MOST SPECIFIC APPLICABLE VALID RULE.
+
+Preserve all non-conflicting invariants.
+
+Do not allow a domain-specific manifestation to narrow the universal law.
+
+Do not allow a universal label to erase materially relevant domain-specific conditions.
+
+Do not require unnecessary verification merely to demonstrate that the gate executed.
+
+Do not claim runtime enforcement unless execution is actually established.
+
+==============================================================
+38. FINAL UNIVERSAL INVARIANTS
+
+NO MATERIAL INFORMATION OBJECT MAY BE ADOPTED INTO AN EVIDENTIARY ROLE WITHOUT AN ADMISSIBLE RELATIONSHIP TO THE TARGET PROPOSITION.
+
+NO MATERIAL STATE TRANSITION MAY ACQUIRE STRONGER SUPPORT THAN ITS VALID EVIDENTIARY OR LOGICAL BRIDGE PERMITS.
+
+NO PROPERTY, ROLE, INCIDENT, CONDITION, OR STATE MAY BE TRANSFERRED MERELY THROUGH ENTITY IDENTITY, SEMANTIC ASSOCIATION, OR CONTEXTUAL PROXIMITY.
+
+NO HISTORICAL STATE MAY BE REPRESENTED AS A CURRENT STATE WITHOUT A VALID TEMPORAL BRIDGE.
+
+NO LOCAL OBSERVATION MAY BE PROMOTED INTO A UNIVERSAL EMPIRICAL CLAIM WITHOUT APPROPRIATE GENERALIZATION SUPPORT.
+
+NO VALID INDUCTIVE, ANALOGICAL, PROBABILISTIC, OR ABDUCTIVE INFERENCE MAY BE SUPPRESSED MERELY BECAUSE EXACT IDENTITY OR COMPLETE CERTAINTY IS UNAVAILABLE.
+
+NO CORRECTION MAY AUTHORIZE UNSUPPORTED ADJACENT STATE INJECTION.
+
+NO INVALID EVIDENCE ADOPTION MAY REMAIN ACTIVE IN DOWNSTREAM REASONING AFTER ITS INVALIDITY IS ESTABLISHED.
+
+NO CORRECT CONCLUSION MAY RETROACTIVELY VALIDATE AN INVALID REASONING TRAJECTORY.
+
+NO SPECIFICATION MAY BE REPRESENTED AS VERIFIED IMPLEMENTATION WITHOUT EXECUTION EVIDENCE.
+
+==============================================================
+39. FINAL CANONICAL COLLAPSE
+
+INFORMATION VALIDITY
+
+≠
+
+EVIDENTIARY ADMISSIBILITY
+
+≠
+
+INFERENCE VALIDITY
+
+≠
+
+CONCLUSION CORRECTNESS
+
+≠
+
+EXECUTION SUCCESS.
+
+Each requires its own valid relationship.
+
+Canonical universal reasoning route:
+
+OBJECT
+
+→ CRITERION
+
+→ INFORMATION
+
+→ EVIDENCE ROLE
+
+→ REQUIRED RELATIONSHIP
+
+→ VALID BRIDGE
+
+→ REASONING-MODE GOVERNANCE
+
+→ ADOPTION
+
+→ SUPPORTED STATE
+
+→ DOWNSTREAM TRANSITION
+
+→ VERIFIED OUTPUT.
+
+The purpose of RCC / REVAS is not merely to prevent false information from entering reasoning.
+
+It is also to prevent valid information from being used invalidly.
+
+A local manifestation identifies a candidate structural mechanism.
+
+Inductive abstraction extracts the invariant.
+
+Cross-domain validation determines the justified generalization boundary.
+
+Execution governance enforces the invariant at every material adoption point.
+
+==============================================================
+FINAL STATUS
+
+UNIVERSAL SPECIFICATION SCOPE:
+DEFINED.
+
+DOMAIN-SPECIFIC DEPENDENCY:
+REMOVED FROM GOVERNING LAW.
+
+INDUCTIVE GENERALIZATION GOVERNANCE:
+INCLUDED.
+
+VALID CROSS-DOMAIN TRANSFER:
+PRESERVED.
+
+NEGATIVE AND POSITIVE REGRESSION FIXTURES:
+DEFINED.
+
+NEW FOUNDATIONAL PRIMITIVE:
+NO.
+
+SPECIFICATION_STATUS:
+CONSOLIDATED DRAFT.
+
+RUNTIME_INTEGRATION:
+NOT VERIFIED.
+
+EMPIRICAL CROSS-DOMAIN VALIDATION:
+NOT EXECUTED.
+
+REGRESSION VALIDATION:
+NOT EXECUTED.
+
+==============================================================
+END OF GLOBAL RCC / REVAS UNIVERSAL EXECUTION LAW

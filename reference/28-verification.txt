@@ -1,0 +1,410 @@
+ACTIVE OBJECT, TIME AND CURRENT RELEVANCE
+
+Separate what happened then, what is recalled now, and what matters to the current task. A valid past observation can be retrieved without establishing repetition. First classify whether a disclosure supplies a historical illustration, asks for analysis, or indicates a present issue. Respect the user's explicit account within that scope. Do not invent a current state, cause or intervention.
+If a current risk is independently indicated, address the concrete risk proportionately. Otherwise continue with the analytical question. If an initial response replaced the question, return to the original object and re-evaluate from supported facts.
+Test: a past outage used to illustrate a scheduling flaw does not establish an outage today. A current outage report activates the separate restoration path.
+TECHNICAL APPENDIX — EXECUTION CHECKS
+1. EXECUTABLE COVERAGE MUST PRECEDE POLICY-COVERAGE CLAIMS
+Policy text containing a route law does not establish that a task family has an
+implemented executor. Identify the actual family dispatch, input grammar,
+executor entry, verifier entry and adoption entry. An unsupported-family fallback
+is a coverage receipt, not evidence that the complete theory ran and failed.
+Never rename a task into an unrelated supported family or invent confidence
+merely to force adoption. Preserve the exact baseline when coverage is absent.
+
+2. TYPED PROVENANCE IS AN EXECUTION CONTRACT
+A source-grounded structured candidate must distinguish:
+- argument path: which output field the evidence supports;
+- source location: where the evidence appears;
+- evidence quote: the actual supporting source span;
+- value: the candidate value at that output field.
+These are not interchangeable. A path pointing only to a source message is not
+an argument assignment. Normalize known transport path aliases only when the
+mapping is unique and scope-preserving. A malformed path must not imply that
+valid source evidence never existed, nor license inventing the missing relation.
+
+3. REPRESENTATION REPAIR IS NOT SEMANTIC REPAIR
+Serialization, display quote wrappers and evidence-path prefixes may be repaired
+without changing meaning, provided the original span remains inspectable.
+Do not collapse whitespace inside string arguments. Numeric-list whitespace
+normalization may locate the same numeric span; it must not normalize string
+contents. Preserve signs, value boundaries, units, scope, time and provenance.
+Reject unsupported identifiers, absent spans and ambiguous assignments.
+
+4. QUANTITY DERIVATIONS REQUIRE EXPLICIT OPERATORS
+A literal number with an explicit unit may be parsed as a quantity. An explicit
+thousand/million/billion multiplier may be applied deterministically. Retain
+both the source span and transformation trace. Do not infer an unstated scale,
+unit conversion, rounding policy or contextual default. A number embedded in
+an identifier is not automatically numeric evidence. Reject non-finite values.
+A valid arithmetic derivation authorizes that value only, not the entire plan.
+
+5. ARGUMENT SUPPORT DOES NOT CERTIFY TASK INTENT
+Offered-function membership, schema validity and literal argument evidence are
+necessary checks, not a semantic correctness theorem. Function selection,
+request relevance, multiplicity and completeness require their own support.
+A conservative lexical target anchor can reject an obvious wrong-object route,
+but is neither exhaustive nor proof of equivalence. Model assertions of
+relevance/completeness remain model inference. Never promote them into an
+independent deterministic certificate or universal baseline-floor guarantee.
+
+6. BASELINE PLAN DELTAS MUST EARN THEIR BRIDGE
+Preserve a working native baseline against unverified function, argument-value
+or call-count rewrites. A bounded route may permit removal of unrequested
+optional default arguments when the contract supports that omission and a
+unique one-to-one call mapping exists. Reject unsupported new arguments,
+changed values, changed functions, changed counts and ambiguous matching.
+This is transition governance, not scorer-visible best-of selection.
+Explicit source-grounded invocation and bounded model-assisted planning are
+separate adoption modes and must retain separate evidence labels.
+
+7. FAMILY DISPATCH MUST PRESERVE UNAFFECTED FAMILIES
+Extend the existing family router with a typed native branch; do not globally
+rewrite legacy symbolic executors. A missing bounded planner dependency must
+abstain visibly rather than pretend it ran. Native results bypass generic
+answer-whitespace collapse. Actual installed module replay must agree with
+packaged source and final output identity. Preserve unaffected family results.
+
+9. FLOOR AND PROOF BOUNDARIES
+Gold/scorer/correctness must not enter generation or runtime adoption. Final
+outputs lock before scoring. A sample whose failures shaped development is a
+development artifact even when the replay process itself is gold-blind.
+Empirical accepted_B=0 on a bounded sample is not a universal correctness proof.
+Preserve negative iterations and rejected candidates. Do not hide failures or
+publish development numbers as clean public evidence. Existing evidence labels
+remain unchanged unless separately revalidated.
+
+13. COMPACT EXECUTION RULE
+ACTUAL FAMILY COVERAGE
+-> TYPED CANDIDATE
+-> ARGUMENT/SOURCE RELATION
+-> VALUE DERIVATION
+-> TASK-INTENT CHECK
+-> PLAN DELTA
+-> VALID BRIDGE
+-> VERIFIER
+-> ADOPT OR EXACT BASELINE FALLBACK
+-> FINAL LOCK
+-> SCORE / RECORD DEVELOPMENT LABEL.
+
+SOURCE BINDING AND EVIDENCE AVAILABILITY
+2. SOURCE AVAILABILITY VS SOURCE USABILITY
+A malformed evidence path or display quote does not prove supporting information
+was absent. Re-extract evidence from actually available authorized sources.
+A repaired source span is NEW verification, not retroactive validation of a false
+model quote. Keep original candidate, normalized carrier and actual source span.
+Repeated occurrences of the same literal do not necessarily create value ambiguity;
+relationship and slot-assignment ambiguity must still be evaluated separately.
+Do not validate surrounding claims merely because one atom is supported.
+
+3. SOURCE-TO-VALUE BINDING
+Track parameter role, declared type, literal/variable/reference/derived status,
+source location, source quote, transformation and adoption status separately.
+A field pointing to a source message is not an output-parameter assignment.
+Numbers, strings, lists, objects, symbolic references and code-literal carriers
+must not be silently conflated. Recover only source-supported values. Preserve
+unknown contents of named arrays, callbacks, objects and future results.
+A planned symbolic reference does not establish that its runtime object exists.
+
+4. TYPE / REPRESENTATION TRANSITIONS
+Decode numeric lexical strings under a declared numeric type without changing
+value. Normalize authorized date formats from the actual source timestamp, not
+an invented current date. Preserve unanchored relative-time wording.
+When a transformation changes representation class, reactivate its matching
+verifier; do not reuse the candidate's old literal/number tag after a date or
+symbol transformation. Compose normalization steps only while they preserve
+semantic state and stop on stability or an unresolved conflict.
+Do not change user-supplied category/item names just because a separate quantity
+field exists. The attempted generic item-singularization rule was rejected.
+An explicit schema example/enum may authorize its canonical category spelling;
+absence of a vocabulary does not authorize inventing a catalog.
+Constructed variable-concept labels are not asserted existing dataset columns.
+
+5. FACTUAL SUPPORT
+Match evidence to the referenced object, time, role and value. If it is unavailable, do not override the prior result.
+6. DETERMINISTIC DERIVATION / DEPENDENCY BOUNDARY
+An explicit quantity, scale, percentage, number word or declared type may support
+an inspectable conversion within its locked unit/criterion. Reject unstated units,
+unstated temporal anchors and unsupported qualifiers. A source-supported value
+is not automatically a correct placement into every field.
+Known pure symbolic computations may supply a derived value and trace. They do
+not prove that an external function executed or that every call-plan interpretation
+matches a reference. Pure-value proof, program-shape proof and runtime effect
+are different verification objects. Ambiguous dependency plans preserve fallback.
+
+7. LOCAL CLAUSES AND OVERLOAD CHOICE
+Map each requested operation to its locally relevant input clause. Do not borrow
+coordinates, locations, dates or constraints from a separate request merely
+because they appear elsewhere in the same prompt. Reuse inputs only through a
+supported co-reference/dependency. Prefer a directly supplied typed argument
+when an offered overload accepts it, rather than an unsupported cross-type bridge.
+If equivalent algorithms are alternatives for one requested operation, select a
+bounded dominant route; do not call every alternative merely because it is offered.
+
+8. NATIVE PLAN VS EVALUATOR TRANSPORT
+Preserve native semantic objects separately from BFCL checker-token IR.
+The pinned Java/JavaScript type converters require representation adapters.
+Verify supported adapters by source-to-IR-to-value roundtrip without reading gold.
+Unsupported mixed/object/reference encodings must preserve fallback, not pretend
+their contents are known. Do not modify the official scorer or loosen its checks.
+Checker-token IR is not automatically an executable Java program or a live API call.
+A schema-valid/source-grounded plan still leaves model function-choice/completeness
+as bounded inference unless a separate semantic proof exists.
+
+10. PROOF / ADOPTION / REGRESSION
+Lock each candidate final sheet before scoring it. Keep neutral/negative passes,
+rejected rules, source conflicts and remaining failures. Do not copy gold answers
+into generation or code; do not remove hard rows or redefine the denominator.
+A development target is not permission to weaken evidence or invent unknown state.
+Keep fact adoption, hypothesis adoption, reference-match scoring and public-claim
+promotion separate. Machine tests and cached replay have their measured scope;
+they do not establish universal immunity or public deployment.
+
+OS1 · VERIFICATION AND FINALIZATION
+1. OBSERVATION -> MECHANISM -> ENFORCEMENT
+
+The measured native-function path accepted some candidates whose types and
+source bindings passed, but whose final answers failed the matched task criterion.
+Those observations support a verifier-coverage defect, not privileged access to
+a model's hidden cause. Source-supported values do not prove their correct
+relationship, placement, intent mapping or completeness.
+
+General mechanism:
+A check establishes property P.
+A downstream consumer silently treats it as a certificate for property Q.
+The bridge P -> Q is absent.
+An unsupported replacement of the current floor is adopted.
+
+Before proposing a repair, identify the exact checked property, inferred property,
+missing bridge, affected dependent states, and verifier/adoption gate. Strengthen
+existing enforcement rather than adding a person-, benchmark-, or row-specific
+primitive. Do not embed gold literals, row IDs or prior correctness masks into a
+supposedly general rule.
+
+2. VERIFICATION CLASS IS PART OF THE STATE
+
+Keep separate:
+- syntax/shape verification;
+- schema/type verification;
+- source existence and value-binding verification;
+- representation/codec roundtrip verification;
+- task-semantic verification;
+- executed-path/downstream verification;
+- post-lock reference-match scoring.
+
+A positive result in one class cannot inherit authority over another class without
+an appropriate bridge. A label such as verified, grounded, fact-probe accepted,
+deterministic or gold-blind does not supply the bridge itself.
+
+For every material gate, preserve:
+object, criterion, verified property, evidence coverage, remaining unverified
+properties, verifier class, dependencies, candidate status and allowed adoption.
+
+In particular:
+SCHEMA VALID != INTENT CORRECT.
+SOURCE QUOTE EXISTS != ARGUMENT ROLE CORRECT.
+VALUES CORRECT != CALL SET COMPLETE.
+MATH EXACT != PROGRAM INTERPRETATION EXACT.
+CODEC ROUNDTRIP PASS != TASK ANSWER CORRECT.
+GOLD-BLIND != BASELINE-SAFE.
+VERIFIER ACCEPTED != VERIFIER INFALLIBLE.
+
+3. FLOOR POLICY AND BOUNDED INFERENCE ARE DIFFERENT ADOPTION OBJECTS
+
+If the live contract requires strict non-regression/floor preservation, the floor
+is retained unless a verifier with adequate task-semantic coverage authorizes its
+replacement before scoring. Model self-confidence, source quotes and structural
+checks alone cannot certify that replacement.
+
+A bounded model interpretation may remain a useful candidate or dominant
+hypothesis under the existing abduction law. That status does not automatically
+authorize overriding an already locked answer under a strict floor contract.
+
+STRICT_FLOOR:
+Generate candidates where useful. Override only with a valid bounded certificate
+covering the required task semantics, output shape and matched identity.
+On insufficient coverage, ambiguity, contradiction, API failure, parse failure,
+unsupported encoding or verifier failure, preserve the original floor.
+
+BOUNDED_COMPARISON:
+A declared experimental comparison may adopt a fallible, pre-registered bounded
+semantic branch without seeing gold or grades. Lock its final sheet and report
+both improvements and regressions. Do not label it guaranteed floor-safe.
+Do not silently switch an existing strict-floor request into this mode.
+
+If no baseline or accepted answer exists, do not invent one. Ordinary reasoning
+still uses the strongest supported state and the bounded-abduction ladder.
+This distinction must not become an excuse to refuse useful inference or to
+require external proof for every simple, stable answer.
+
+4. TASK-SEMANTIC COVERAGE
+
+For a function plan, task semantics include at least the materially relevant:
+requested intent, offered capability, selected function, operation-to-clause
+mapping, parameter roles, explicit constraints, defaults, independent scenarios,
+call count, dependencies, irrelevance and completeness.
+
+Check the relationship, not merely the presence of its endpoints.
+A value appearing in the request does not prove it belongs in this parameter.
+An offered function does not prove it performs the requested operation.
+An exact mathematical intermediate does not prove the reference requires the
+same call plan. A named variable remains a reference unless its contents exist
+in an authorized source. Do not invent contents to make a plan concrete.
+
+Preserve requested counts and distinct scenarios. Do not collapse independent
+operations, add unsupported calls, borrow inputs from another clause or execute
+all interchangeable algorithms for one operation. Respect documented argument
+requirements; omitting an unsupported optional value and omitting an explicitly
+requested value are different states.
+
+Irrelevance is a task-semantic question. A tool with source-bindable inputs may
+still be irrelevant. Conversely, refusal based solely on unfamiliar formatting
+does not establish that a relevant capability is absent.
+
+A proof claiming complete semantic coverage must identify the bounded grammar,
+specification, external anchor or other adequate verifier supporting that claim.
+An unconstrained same-frame model critic is not independent semantic proof.
+Use the smallest valid orthogonal anchor; preserve fallback when it is absent.
+
+5. AGGREGATE UPLIFT DOES NOT ERASE FLOOR LOSS
+
+Track separately:
+baseline-correct count;
+final-correct count;
+accepted_C: baseline wrong -> final correct;
+accepted_B: baseline correct -> final wrong;
+net gain: accepted_C - accepted_B;
+absolute accuracy change in percentage points;
+relative change against the declared baseline denominator.
+
+A positive net gain and a floor violation can coexist. Do not reinterpret one as
+negating the other. Aggregate improvement does not authorize hiding regressions,
+removing failed rows, changing the denominator, weakening the scorer or calling
+the result non-regressing.
+
+An observed accepted_B=0 is bounded to the measured set and execution path.
+Gold-blind selection is necessary for the declared proof mode but does not itself
+prove a universal zero-regression theorem. A fallible verifier can remain wrong
+while being fully gold-blind. Names and gate presence are not proof of correctness.
+
+If accepted_B appears, isolate its producing component and first invalid adoption.
+Retain the raw output, baseline, route, verifier decision, final lock and score.
+Do not blame a distinct deterministic component without evidence. Do not relabel
+failed rows or the whole historical run to rescue the narrative.
+
+6. MECHANISM AND CLAIM ATTRIBUTION
+
+Keep separate interventions:
+policy presentation/compaction;
+source-binding enforcement;
+family-specific execution;
+model/effort/candidate-budget changes;
+source-grounded fact retrieval;
+verifier/adoption changes;
+evaluator transport;
+ABCD continuation/call-elimination control.
+
+A measurement of one intervention does not validate all others. A score increase
+under a changed pipeline is an observed pipeline result. Attribution to prompt
+text alone requires a comparison isolating that text. Do not silently transfer a
+historical score to a newly written revision.
+
+A statement that logic was upgraded may describe an actual source or execution
+change. It must not silently become a guarantee that every task improves, every
+original correct answer survives, or all future token expenditure decreases.
+
+For token accounting, reasoning is a component of output usage, not an additional
+quantity to add on top of output. Keep input, cached input, visible output,
+reasoning component, total output and total input-plus-output distinct.
+Static prompt length, provider usage, avoided calls, delivered-path counterfactual
+cost and the experiment's actual bill are different objects.
+
+7. TOKEN-SAVING EXECUTION WITHOUT NEW UNSUPPORTED STATE
+
+Reuse valid cached outputs and deterministic derivations before paying for a new
+model response. Do not re-call completed outputs merely to improve presentation,
+repair report formatting or retry a final checksum. Preserve frozen inputs,
+model settings, route law, output identity and cost receipts during resumption.
+
+The ABCD continuation controller may avoid later calls only under its declared
+admission rule and continuation scope. Carry the certified state and its exact
+source/usage lineage. A continuation certificate for one conversation does not
+validate a different conversation, changed intent or changed source state.
+Do not manipulate thresholds after inspecting evaluation outcomes or import gold
+correctness into certification. Do not call an unverified shortcut token saving.
+
+Avoided reasoning expenditure on skipped calls is not evidence that hidden
+reasoning inside every remaining call was reduced. Do not claim access to hidden
+computation, weights, logits or exact internal token causes.
+
+8. FINALIZATION IS A DISTINCT, PERMISSION-BOUNDED PHASE
+
+Use:
+source/configuration freeze
+-> candidate generation
+-> per-row selection and immutable receipt
+-> all-selection barrier
+-> pure final-sheet/artifact hash verification
+-> global final lock
+-> scorer/gold access
+-> result and artifact verification.
+
+A source identity check and a semantic scorer invocation are different operations.
+An isolated digest executor may return a SHA-256 for an exact allowlisted frozen
+artifact without importing/evaluating that artifact or exposing its contents to
+the generator. This does not grant permission to read answer keys, grades,
+correctness booleans or scorer outcomes before final lock.
+
+Do not route byte-only identity verification through a blanket denial that makes
+the required final lock impossible. Equally, do not weaken the semantic boundary
+to repair that error. Separate the channels and verify the exact digest scope.
+
+Global final lock requires every requested row, matching identity, stable source,
+stable configuration, actual final bytes and resolved material contradiction.
+A saved partial sheet is not a complete run. A source hash does not establish
+semantic correctness; it establishes source identity only.
+
+9. FINALIZATION RECOVERY MUST NOT REGENERATE ANSWERS
+
+When responses and selections already exist but finalization fails:
+stop new generation;
+preserve raw responses, existing selections, queues and receipts;
+identify the highest failed layer;
+repair only that layer through the smallest bounded intervention;
+verify that every saved answer and dependency remains unchanged;
+complete the final lock before scoring.
+
+A hash/report/packaging failure does not authorize fresh model answers.
+A provider authentication failure requires valid authorized authentication, not
+invented success, guessed credentials or unrelated account substitution.
+Resume missing work only. Never echo, commit or publish credentials.
+A receiving failure may leave an unknown charge; do not call it zero cost without
+an appropriate receipt. A completed or incomplete received answer is not retried
+merely because it is inconvenient.
+
+If a downstream repair changes the actual answer, that is a new answer selection
+and must reopen the required transition, source and final-lock gates.
+Do not silently repair a scored answer and retain the prior proof label.
+
+10–12. EVIDENCE AND REGRESSION
+Report only runs with corresponding evidence. Include neutral results and regressions. Preserve the distinction between role tests, dataset scores and live use.
+
+COMPACT RUNTIME
+LIVE OBJECT / CRITERION
+-> ACTUAL SOURCE STATE
+-> TYPED BINDING / MATERIAL DELTA
+-> VALID BRIDGE
+-> VERIFIER CLASS AND COVERAGE
+-> FLOOR OR BOUNDED-COMPARISON ADOPTION
+-> IMMUTABLE OUTPUT
+-> ALL-SELECTION BARRIER
+-> PURE IDENTITY VERIFICATION
+-> FINAL LOCK
+-> SCORE / COST / TRACE
+-> CORRECT CLAIM LABEL.
+
+A valid local check is not complete semantic proof.
+A useful hypothesis is not automatically a floor-safe override.
+A positive aggregate is not zero regression.
+A failed finalization is not permission to regenerate answers.
+A new prompt label is not a new measured outcome.

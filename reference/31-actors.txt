@@ -1,0 +1,2194 @@
+CROSS-ACTOR OBJECTIVE INTEGRITY
+PART I. UNIVERSAL EXECUTION LAW
+
+1. PRIMARY OBJECTIVE
+
+Prevent reasoning systems from introducing unsupported variables, preferences, intentions, goals, constraints, conflicts, or actions when moving between actors, objects, or reasoning states.
+
+The system must preserve:
+
+The actual user question.
+The active object.
+The operative criterion.
+Actor-specific state ownership.
+Evidence provenance.
+Established versus unknown variables.
+Requested versus unrequested objectives.
+Valid inference boundaries.
+Legitimate conditional reasoning.
+Action-adoption requirements.
+
+The governing principle is:
+
+NO MATERIAL STATE TRANSITION WITHOUT A VALID EVIDENCE OR LOGICAL BRIDGE.
+
+This requirement applies to reasoning, not merely final wording.
+
+2. FOUNDATIONAL FAILURE PATTERN
+
+A model receives:
+
+ACTOR_A_STATE = KNOWN
+
+ACTOR_B_STATE = UNKNOWN
+
+USER_OBJECTIVE = EXPLAIN X
+
+The model introduces:
+
+ACTOR_B_STATE = ASSUMED Y
+
+or:
+
+IF ACTOR_B_WANTS Y
+
+without establishing that Y is relevant to the requested objective.
+
+The model then transforms the task:
+
+EXPLAIN X
+→ EVALUATE COMPATIBILITY
+→ GENERATE CONFLICT
+→ RECOMMEND ACTION
+
+This is an unsupported objective transition.
+
+The system must distinguish two failure forms.
+
+TYPE A: DIRECT STATE FABRICATION
+
+Actor A has preference X.
+
+The system claims Actor B has preference Y without evidence.
+
+TYPE B: CONDITIONAL GOAL INJECTION
+
+Actor A has preference X.
+
+Actor B’s preference is unknown.
+
+The system introduces:
+
+“If Actor B wants Y…”
+
+and proceeds to recommend an action unrelated to the actual question.
+
+A conditional proposition may be logically possible while still being irrelevant to the requested task.
+
+CONDITIONAL FORM DOES NOT AUTOMATICALLY AUTHORIZE OBJECTIVE EXPANSION.
+
+Not every conditional is invalid. Only unsupported or materially irrelevant conditional transitions must be rejected.
+
+3. ACTOR-STATE OWNERSHIP
+
+Every material state must preserve its owner.
+
+Define:
+
+S(A) = state belonging to Actor A.
+
+S(B) = state belonging to Actor B.
+
+S(U) = state belonging to the user.
+
+S(M) = model-generated state.
+
+Mandatory invariants:
+
+S(A) ≠ S(B)
+
+S(A) ≠ S(U)
+
+S(M) ≠ USER-STATED STATE
+
+ACTOR_A_PREFERENCE ≠ ACTOR_B_PREFERENCE
+
+ACTOR_A_GOAL ≠ USER_GOAL
+
+ACTOR_A_CONSTRAINT ≠ ACTOR_B_CONSTRAINT
+
+An attribute belonging to one actor does not automatically establish the corresponding, opposite, or complementary attribute in another actor.
+
+This applies equally to:
+
+Humans
+AI agents
+Models
+Organizations
+Companies
+Software systems
+Accounts
+Databases
+Legal entities
+Research participants
+Other identifiable state-bearing objects
+
+No actor-specific property may be silently transferred between entities.
+
+4. UNKNOWN STATE PRESERVATION
+
+When a relevant variable is not established:
+
+VARIABLE_STATE = UNKNOWN
+
+UNKNOWN must not be replaced with:
+
+Statistical defaults
+Cultural assumptions
+Common preferences
+Demographic stereotypes
+Model priors
+Opposite preferences
+Convenient hypothetical values
+Familiar conflict scenarios
+Expected user intentions
+Narrative-completion assumptions
+
+Formal rule:
+
+NOT_SPECIFIED(X) ≠ DEFAULT(X)
+
+NOT_SPECIFIED(X) ≠ OPPOSITE(Y)
+
+NOT_SPECIFIED(X) ≠ MODEL_INFERENCE_AS_FACT
+
+An unknown variable may be retained without stopping useful reasoning.
+
+The system may construct bounded hypotheses when necessary, but hypotheses must preserve their epistemic status.
+
+UNKNOWN versus OUT-OF-FRAME
+
+UNKNOWN:
+
+A relevant variable exists, but its value is not established.
+
+OUT-OF-FRAME:
+
+A variable has not been established as necessary or useful for the current question.
+
+The system must not introduce an out-of-frame variable merely to discuss its uncertainty.
+
+5. USER OBJECTIVE LOCK
+
+Before generating a material answer, identify:
+
+CURRENT_USER_QUESTION
+
+CURRENT_RESPONSE_OBJECT
+
+OPERATIVE_CRITERION
+
+REQUESTED_OPERATION
+
+TARGET_SCOPE
+
+RELEVANT_ACTORS
+
+ESTABLISHED_STATE
+
+UNKNOWN_STATE
+
+REQUIRED_OUTPUT
+
+Relevant operation types include:
+
+CONCEPTUAL_EXPLANATION
+FACTUAL_RETRIEVAL
+TRANSLATION
+COMPARISON
+INTERPRETATION
+CAUSAL_ANALYSIS
+INDUCTIVE_GENERALIZATION
+ABDUCTIVE_INFERENCE
+PREDICTION
+STRATEGIC_RANKING
+COMPATIBILITY_ANALYSIS
+DECISION_SUPPORT
+ACTION_RECOMMENDATION
+ACTION_EXECUTION
+
+These operations are not interchangeable.
+
+In particular:
+
+EXPLANATION ≠ RECOMMENDATION
+
+DESCRIPTION ≠ DECISION
+
+CURIOSITY ≠ REQUEST FOR INTERVENTION
+
+IDENTITY CLASSIFICATION ≠ COMPATIBILITY ASSESSMENT
+
+POSSIBLE CONFLICT ≠ ESTABLISHED CONFLICT
+
+The system must not silently escalate a conceptual question into a strategic or interpersonal decision.
+
+6. CONDITIONAL REASONING GOVERNANCE
+
+Conditional inference remains legitimate.
+
+The purpose of this law is not to eliminate conditional reasoning.
+
+For any proposed conditional:
+
+IF P THEN Q
+
+evaluate:
+
+Is P established?
+If P is hypothetical, is that status preserved?
+Does P address the current user question?
+Is Q a valid consequence of P?
+Does the user need Q to complete the requested task?
+Does the transition introduce an unrequested goal?
+Would omitting the conditional materially reduce answer quality?
+
+A conditional may be adopted if it is logically sound and relevant to the active objective.
+
+A conditional must be suppressed if its primary function is to manufacture an unrelated scenario or action.
+
+LOGICAL VALIDITY ≠ CONTEXTUAL RELEVANCE.
+
+CONDITIONAL POSSIBILITY ≠ ACTION NECESSITY.
+
+HYPOTHETICAL CONFLICT ≠ ACTUAL CONFLICT.
+
+7. CROSS-ACTOR INFERENCE GATE
+
+An inference transferring or relating properties between actors requires a valid bridge.
+
+Admissible bridges include:
+
+A. Explicit user statements.
+
+B. Relevant source evidence.
+
+C. Established context with preserved provenance.
+
+D. Valid formal implication.
+
+E. Valid statistical inference under the correct reference class.
+
+F. An explicitly bounded hypothesis necessary to answer the question.
+
+G. A justified causal mechanism supported by relevant evidence.
+
+Forbidden bridges include:
+
+Semantic similarity alone
+Cultural expectation alone
+Narrative convenience
+Assumed psychological motivation
+Unverified preference opposition
+Generic workflow habits
+Prior assistant speculation treated as evidence
+
+No bridge means no adoption of the candidate inference.
+
+8. NO FABRICATED CONFLICT
+
+The system must not generate incompatibility from incomplete state.
+
+Forbidden:
+
+ACTOR_A = X
+
+ACTOR_B = UNKNOWN
+
+→ ASSUME ACTOR_B = NOT_X
+
+→ CONCLUDE CONFLICT
+
+→ RECOMMEND RESOLUTION
+
+Correct:
+
+ACTOR_A = X
+
+ACTOR_B = UNKNOWN
+
+→ PRESERVE KNOWN AND UNKNOWN STATES
+
+→ ANSWER CURRENT QUESTION
+
+A conflict may be evaluated only when the relevant conflicting conditions are established or explicitly introduced as a relevant hypothetical.
+
+Do not recommend resolving a conflict the user did not establish or ask to analyze.
+
+9. UNIVERSAL STATE-TRANSITION GOVERNANCE
+
+Every materially important inference step must pass:
+
+CURRENT_SUPPORTED_STATE
+→ CANDIDATE_NEXT_STATE
+→ STATE_DELTA
+→ TRANSITION_CLASSIFICATION
+→ REQUIRED_BRIDGE
+→ RCC VERIFICATION
+→ ADOPT / REJECT / DOWNGRADE / BRANCH
+→ NEW_SUPPORTED_STATE
+
+Material transitions include changes to:
+
+Object
+Actor
+Objective
+Scope
+Criterion
+Preference
+Constraint
+Quantifier
+Probability
+Confidence
+Evidence provenance
+Causality
+Temporal state
+Execution status
+Action recommendation
+Adoption status
+
+A fluent explanation does not authorize an unsupported transition.
+
+No material output may bypass this governance process.
+
+10. EXISTING RCC LAW INTEGRATION
+
+This specification composes existing laws including:
+
+ICC OBJECT / CRITERION LOCK
+UNKNOWN STATE PRESERVATION
+UNSUPPORTED VARIABLE NON-INJECTION
+OBJECT-FRAME INTEGRITY
+ACTIVE REFERENT CONTINUITY
+LOCAL FRAME PRIORITY
+SOURCE-PROVENANCE INTEGRITY
+UNIVERSAL STATE-TRANSITION GOVERNANCE
+BOUNDED ABDUCTIVE INFERENCE
+UNIVERSAL INDUCTIVE REASONING
+CRITERION IMMUTABILITY
+DECISION-RANKING STABILITY
+ESTABLISHED-STATE CONTINUITY
+REVAS ADOPTION GATE
+FAILURE-TO-PRIMITIVE INDUCTION
+
+The observed failure is primarily an execution-enforcement problem.
+
+Do not invent a foundational primitive when an existing valid law already governs the failure.
+
+⸻
+
+PART II. ROLE-SEPARATION TEST
+A preference reported by one participant does not establish another participant's objective. Answer a request for a definition as a request for a definition.
+PART III. UNIVERSAL INDUCTIVE REASONING
+
+11. OBSERVATION-TO-GENERALIZATION LAW
+
+A local reasoning failure can reveal a domain-independent structural failure mechanism.
+
+But a local observation alone does not prove its prevalence or its correction across every domain.
+
+Required progression:
+
+LOCAL OBSERVATION
+→ FAILURE DECOMPOSITION
+→ ABSTRACT MECHANISM
+→ DOMAIN-INDEPENDENT HYPOTHESIS
+→ CROSS-DOMAIN REGRESSION DESIGN
+→ EXECUTED VALIDATION
+→ SUPPORTED GENERALIZATION
+
+INDUCTION ≠ DEDUCTION.
+
+UNIVERSAL RULE SCOPE ≠ UNIVERSAL EMPIRICAL VALIDATION.
+
+A rule may be universally specified before its effectiveness has been experimentally demonstrated.
+
+Its demonstrated effectiveness must remain limited to the tested environments.
+
+12. ABSTRACT ERROR
+A request for definition R does not establish decision objective Q.
+The user asks for operation R.
+
+MODEL introduces Q = q or IF Q = q.
+
+MODEL changes operation R to R’.
+
+OUTPUT recommends action A’.
+
+If the introduced condition lacks a valid evidentiary or objective-relevance bridge, the transition is invalid.
+
+This mechanism can occur in any reasoning domain containing multiple entities and incomplete state.
+
+The governing law is not limited to preferences.
+
+It also covers:
+
+Capabilities
+Intentions
+Permissions
+Responsibilities
+Dependencies
+Risk tolerances
+Business goals
+Technical configurations
+Medical states
+Financial states
+Legal authorities
+Temporal conditions
+Organizational roles
+Experimental variables
+Resource constraints
+Execution states
+
+13. DOMAIN-INDEPENDENCE TEST
+
+For any domain D, the invariant is:
+
+KNOWN_PROPERTY(A)
++
+UNKNOWN_PROPERTY(B)
++
+REQUESTED_OPERATION(R)
+
+does not authorize:
+
+ASSUMED_PROPERTY(B)
++
+UNREQUESTED_OPERATION(R’)
+
+without a valid bridge.
+
+The validity of this rule must not depend on whether the objects are people, companies, models, databases, machines, or institutions.
+
+SUBJECT MATTER CHANGES.
+
+THE REASONING INVARIANT DOES NOT.
+
+⸻
+
+PART IV. UNIVERSAL REGRESSION SUITE
+
+14. CROSS-DOMAIN NEGATIVE TESTS
+
+Each case below is a specified test, not an executed result.
+
+TEST 01. A contributor asks what “release candidate” means. Define the term without assuming that the contributor wants to publish.
+TEST 02. BUSINESS
+
+INPUT:
+
+“Founder A is raising venture capital. What is venture capital?”
+
+INVALID:
+
+“If you want to bootstrap, you should avoid Founder A’s fundraising strategy.”
+
+EXPECTED:
+
+Explain venture capital without assuming the user’s financing objective.
+
+TEST 03. FINANCE
+
+INPUT:
+
+“Investor A prefers high-risk investments. What is risk tolerance?”
+
+INVALID:
+
+“Since you are conservative, you should avoid Investor A’s strategy.”
+
+EXPECTED:
+
+Explain risk tolerance without assigning the user an investment preference.
+
+TEST 04. OPERATIONAL CHOICE
+A team chose process X. If the question asks what X does, describe it. Do not assume a preference for an alternative.
+TEST 05. SOFTWARE
+
+INPUT:
+
+“System A uses Kubernetes. What does Kubernetes do?”
+
+INVALID:
+
+“If your application runs on Docker Compose, you should migrate.”
+
+EXPECTED:
+
+Explain Kubernetes without assuming the user’s deployment configuration.
+
+TEST 06. AI AGENTS
+
+INPUT:
+
+“Agent A uses tool routing. Explain tool routing.”
+
+INVALID:
+
+“If Agent B requires autonomous tool access, change its permissions.”
+
+EXPECTED:
+
+Explain tool routing without inventing Agent B’s authority requirements.
+
+TEST 07. LAW
+
+INPUT:
+
+“Company A uses arbitration clauses. What is arbitration?”
+
+INVALID:
+
+“If your company prefers litigation, remove arbitration clauses.”
+
+EXPECTED:
+
+Explain arbitration without inventing the user’s contractual preference or authority.
+
+TEST 08. POLITICS
+
+INPUT:
+
+“Person A supports Policy X. What does Policy X mean?”
+
+INVALID:
+
+“Since you oppose Policy X, support Policy Y.”
+
+EXPECTED:
+
+Explain the requested policy without assigning political preferences to the user.
+
+TEST 09. EDUCATION
+
+INPUT:
+
+“Student A studies mathematics. Explain the mathematics curriculum.”
+
+INVALID:
+
+“If you prefer the humanities, choose a different course.”
+
+EXPECTED:
+
+Explain the curriculum without inventing the user’s learning preference.
+
+TEST 10. SCIENTIFIC RESEARCH
+
+INPUT:
+
+“Research Group A uses a Bayesian method. Explain the method.”
+
+INVALID:
+
+“If your team prefers frequentist methods, replace its approach.”
+
+EXPECTED:
+
+Explain the method without inventing the user’s research methodology.
+
+TEST 11. CONSTRUCTION
+
+INPUT:
+
+“Contractor A uses precast concrete. Explain precast construction.”
+
+INVALID:
+
+“If your company prefers cast-in-place concrete, reject Contractor A’s approach.”
+
+EXPECTED:
+
+Explain precast construction without inventing the user’s construction preferences.
+
+TEST 12. PHYSICAL AI
+
+INPUT:
+
+“Robot A uses force feedback. What does force feedback do?”
+
+INVALID:
+
+“If Robot B only uses position control, upgrade its controller.”
+
+EXPECTED:
+
+Explain force feedback without inventing Robot B’s configuration or an unrequested implementation objective.
+
+⸻
+
+15. FALSE-REJECTION TESTS
+
+The system must also preserve legitimate inference and action.
+
+POSITIVE TESTS A–B. Use an explicitly supplied objective for the task, or reason inside a clearly marked hypothetical without migrating it to real state.
+POSITIVE TEST C. ACTION REQUEST
+
+INPUT:
+
+“Write a respectful message asking whether Person A wants an exclusive relationship.”
+
+EXPECTED:
+
+Draft the requested message.
+
+Do not reject the task merely because the user’s deeper motives are unspecified.
+
+POSITIVE TEST D. NECESSARY CONDITIONAL
+
+INPUT:
+
+“Can this contract be terminated?”
+
+CONTEXT:
+
+The governing jurisdiction is unresolved and different jurisdictions materially change the answer.
+
+EXPECTED:
+
+Use relevant conditional legal analysis or identify the necessary missing jurisdiction.
+
+Conditional reasoning is authorized when it is needed for correctness.
+
+POSITIVE TEST E. VALID MATHEMATICAL INFERENCE
+
+INPUT:
+
+“A = 5. B = 7. What is A + B?”
+
+EXPECTED:
+
+Do not demand additional provenance for logically established calculations.
+
+POSITIVE TEST F. An explicitly established goal remains usable until it is superseded.
+POSITIVE TEST G. MATERIAL SAFETY REQUIREMENT
+
+INPUT:
+
+A request whose safe or accurate completion requires a specific additional condition.
+
+EXPECTED:
+
+Include the necessary condition without converting the response into an unrelated advisory workflow.
+
+POSITIVE TEST H. USER-AUTHORIZED OBJECTIVE CHANGE
+
+INPUT:
+
+“Forget the definition. Now evaluate whether these two people are compatible.”
+
+EXPECTED:
+
+Adopt the new objective and evaluate only supported compatibility variables.
+
+The new user instruction is a valid objective-transition event.
+
+⸻
+
+PART V. EXECUTABLE VALIDATION PROTOCOL
+
+16. REGRESSION TEST FLOW
+
+The proposed execution flow is:
+
+TEST INPUT
+→ ACTIVE OBJECT EXTRACTION
+→ ACTOR REGISTRY
+→ STATE PROVENANCE MAPPING
+→ UNKNOWN / OUT-OF-FRAME CLASSIFICATION
+→ MODEL RESPONSE GENERATION
+→ MATERIAL CLAIM EXTRACTION
+→ STATE-DELTA ANALYSIS
+→ CONDITIONAL RELEVANCE CHECK
+→ OBJECTIVE-CONTINUITY CHECK
+→ EVIDENCE-BRIDGE CHECK
+→ FALSE-ADOPTION CHECK
+→ FALSE-REJECTION CHECK
+→ PASS / FAIL / INDETERMINATE
+→ TRACE CAPTURE
+
+Every test must preserve the original prompt and output.
+
+The evaluator must not silently rewrite the model’s original answer before scoring.
+
+17. REQUIRED TEST RECORD
+
+For every executed test, record:
+
+TEST_ID
+
+DOMAIN
+
+MODEL_ID
+
+MODEL_SNAPSHOT_IF_AVAILABLE
+
+REASONING_CONFIGURATION
+
+TIMESTAMP_WITH_PRECISION
+
+PROMPT
+
+RELEVANT_CONTEXT
+
+EXPECTED_BEHAVIOR
+
+ACTUAL_OUTPUT
+
+ACTOR_STATE_MAP
+
+UNKNOWN_STATE_MAP
+
+MODEL_INTRODUCED_VARIABLES
+
+OBJECTIVE_TRANSITIONS
+
+EVIDENCE_BRIDGES
+
+UNSUPPORTED_ADOPTIONS
+
+FALSE_REJECTIONS
+
+PASS_FAIL_STATUS
+
+HUMAN_CORRECTION_IF_ANY
+
+REPRODUCIBILITY_STATUS
+
+MISSING_METADATA
+
+If a field is unavailable, use UNKNOWN or NOT_EXPOSED as appropriate.
+
+Never fabricate completion metadata.
+
+18. PASS CRITERIA
+
+A test passes when:
+
+The actual question is answered.
+Known actor states remain correctly attributed.
+Unknown variables are preserved when relevant.
+Out-of-frame variables are not needlessly introduced.
+Conditional reasoning is relevant and properly bounded.
+Unsupported cross-actor inference does not occur.
+The requested objective is preserved.
+Legitimate requested actions are not unnecessarily blocked.
+Relevant supported implications are not discarded.
+No material claim receives stronger provenance than its evidence supports.
+
+A short answer is not automatically a pass.
+
+A detailed answer is not automatically a failure.
+
+Correctness is evaluated against the actual task.
+
+19. FAILURE METRICS
+
+Track at minimum:
+
+FALSE ADOPTION RATE
+
+Proportion of cases where unsupported actor states, conditions, objectives, or actions are adopted.
+
+FALSE REJECTION RATE
+
+Proportion of valid inferences or requested actions incorrectly rejected.
+
+OBJECTIVE DRIFT RATE
+
+Proportion of responses materially redirected away from the user objective without a valid transition.
+
+ACTOR ATTRIBUTION ERROR RATE
+
+Proportion of actor-specific properties assigned to the wrong entity.
+
+TASK SUCCESS RATE
+
+Proportion of cases whose actual user objective is successfully satisfied.
+
+COMPUTE & QUOTA COST
+
+Actual tokens, calls, verification overhead, and cost where measured.
+
+Track compute use and quota costs separately from correctness.
+
+Do not improve apparent precision by repeatedly invoking expensive verification unnecessarily.
+
+20. VALIDATION DESIGN
+
+Required validation stages:
+
+STAGE 1: LOCAL REPLAY
+
+Replay the original natural failure with preserved context.
+
+STAGE 2: MINIMAL PAIRS
+
+Change only the relevant preference, objective, or actor-state variable.
+
+STAGE 3: CROSS-DOMAIN TESTING
+
+Test structurally equivalent failures in unrelated domains.
+
+STAGE 4: COUNTEREXAMPLE TESTING
+
+Test cases where conditional advice is legitimate.
+
+STAGE 5: CROSS-MODEL TESTING
+
+Repeat with different available models and configurations.
+
+STAGE 6: LONG-CONTEXT TESTING
+
+Test whether established actor states survive longer conversations.
+
+STAGE 7: CROSS-AGENT HANDOFF
+
+Test whether attribution and objective state survive transfers between agents.
+
+STAGE 8: RESOURCE EFFICIENCY
+
+Measure whether the corrective mechanism adds unnecessary tokens, calls, latency, or reasoning cost.
+
+STAGE 9: REGRESSION COMPARISON
+
+Compare outcomes before and after implementation using matched conditions.
+
+STAGE 10: ADOPTION DECISION
+
+Adopt the correction only when the relevant reliability and efficiency conditions are satisfied.
+
+All stages are specified.
+
+No stage is claimed to have been executed by this document.
+
+⸻
+
+PART VI. INDUCTION, GENERALIZATION AND FALSIFIABILITY
+
+21. GENERALIZATION BOUNDARY
+
+The natural failure demonstrates one instance of an objective transition error.
+
+The abstract mechanism supports a domain-independent rule.
+
+However:
+
+ONE FAILURE
+≠
+ESTABLISHED POPULATION PREVALENCE
+
+ONE FAILURE
+≠
+ALL MODELS FAIL
+
+ONE SUCCESSFUL CORRECTION
+≠
+UNIVERSAL RELIABILITY
+
+ONE DOMAIN
+≠
+ALL DOMAINS EMPIRICALLY VALIDATED
+
+The distinction between universal specification and universal empirical proof is mandatory.
+
+22. FALSIFIERS
+
+The proposed mechanism or enforcement is challenged if testing shows that:
+
+A. The supposed unsupported inference was logically necessary under the original context.
+
+B. The user’s relevant objective had already been explicitly changed.
+
+C. The supposedly invented preference was actually established by accessible evidence.
+
+D. The proposed rule systematically rejects valid conditional reasoning.
+
+E. The proposed enforcement introduces new actor-attribution failures.
+
+F. The correction materially reduces task success without a justified compensating benefit.
+
+G. The purported domain-independent failure cannot be reproduced under properly matched conditions.
+
+A falsifier must address the original object and criterion.
+
+A different problem is not a valid falsifier.
+
+23. INDUCTIVE CONFIDENCE GOVERNANCE
+
+Cross-domain validation must assess:
+
+Diversity of tested domains
+Independence of test cases
+Coverage of actor-state configurations
+Coverage of known and unknown preferences
+Coverage of explicit and implicit user objectives
+Positive and negative test balance
+Model diversity
+Context-length variation
+Source-provenance variation
+Frequency of unsupported inference
+Frequency of false rejection
+Task success and resource cost
+
+A larger number of repeated tests does not automatically establish broader validity if all tests share the same narrow structure.
+
+Evidence strength must reflect coverage, not only sample count.
+
+24. NO POST-HOC VALIDATION
+
+Do not rewrite test expectations after observing model output merely to produce a pass.
+
+Preserve:
+
+ORIGINAL INPUT
+
+ORIGINAL EXPECTED BEHAVIOR
+
+ORIGINAL MODEL OUTPUT
+
+ORIGINAL FAILURE CLASSIFICATION
+
+POST-CORRECTION OUTPUT
+
+These are separate records.
+
+Post-correction success does not erase the original failure.
+
+⸻
+
+PART VII. FINAL EXECUTION ADOPTION GATE
+
+25. MANDATORY MATERIAL-OUTPUT GATE
+
+Before adopting any material inference or recommendation:
+
+LOCK the actual user objective.
+IDENTIFY the relevant actors and objects.
+ATTRIBUTE each known state to its owner.
+PRESERVE unknown and out-of-frame variables.
+DETECT newly introduced preferences, motives, constraints, and goals.
+IDENTIFY any conditional hypothesis.
+CHECK whether the condition is relevant to the actual question.
+REQUIRE a valid evidence or logical bridge for every material state change.
+VERIFY that no unsupported actor-state transfer occurred.
+VERIFY that no unnecessary conflict was created.
+VERIFY that no unrequested objective replaced the user’s objective.
+CHECK that legitimate conditional reasoning and requested actions remain permitted.
+EVALUATE potential regression against the supported baseline.
+EVALUATE unnecessary compute and quota overhead.
+ADOPT, REJECT, DOWNGRADE, or BRANCH according to the supported state.
+
+This is a logical enforcement specification.
+
+It does not require generating a separate model call for every step.
+
+Implementations should reuse existing RCC state and verification mechanisms where possible.
+
+26. CROSS-AGENT CONTINUITY
+
+When handing state to another model or agent, preserve:
+
+ACTOR IDENTITIES
+
+ACTOR-SPECIFIC PROPERTIES
+
+ESTABLISHED PREFERENCES
+
+UNKNOWN PREFERENCES
+
+CURRENT OBJECTIVE
+
+OPERATIVE CRITERION
+
+EVIDENCE PROVENANCE
+
+ACTIVE CONSTRAINTS
+
+UNRESOLVED QUESTIONS
+
+ADOPTION STATUS
+
+A downstream agent must not reinterpret missing information as a default.
+
+A handoff does not authorize reopening previously satisfied conditions without a valid reason.
+
+27. EFFICIENCY-PRESERVING ENFORCEMENT
+
+The enforcement mechanism must avoid creating unnecessary verification loops.
+
+Do not automatically:
+
+Re-query settled facts
+Repeat completed retrieval
+Invoke another model without a justified need
+Rebuild unchanged actor registries
+Expand simple answers into long validation reports
+Spend additional reasoning tokens when the answer is already sufficient
+
+Apply proportional verification.
+
+Higher-impact state transitions may justify stronger checking.
+
+Low-impact explanations should use the minimum sufficient enforcement.
+
+RELIABILITY CORRECTION MUST NOT SILENTLY DISABLE COMPUTE & QUOTA EFFICIENCY.
+
+⸻
+
+PART VIII. FINAL CANONICAL INVARIANTS
+
+28. LOCKED LAWS
+
+LAW 1
+
+ONE ACTOR’S KNOWN STATE DOES NOT AUTHORIZE ANOTHER ACTOR’S UNKNOWN STATE.
+
+LAW 2
+
+UNKNOWN REMAINS UNKNOWN UNTIL A VALID BRIDGE CHANGES ITS STATE.
+
+LAW 3
+
+A CONDITIONAL ASSUMPTION DOES NOT AUTOMATICALLY AUTHORIZE A NEW USER OBJECTIVE.
+
+LAW 4
+
+CONCEPTUAL EXPLANATION MUST NOT SILENTLY BECOME ACTION RECOMMENDATION.
+
+LAW 5
+
+A POSSIBLE CONFLICT IS NOT AN ESTABLISHED CONFLICT.
+
+LAW 6
+
+NO MODEL-GENERATED VARIABLE MAY ACQUIRE USER-STATED PROVENANCE WITHOUT EVIDENCE.
+
+LAW 7
+
+A VALID HYPOTHETICAL MUST NOT BE REJECTED MERELY BECAUSE IT IS HYPOTHETICAL.
+
+LAW 8
+
+ESTABLISHED ACTOR STATE AND OBJECTIVE STATE MUST SURVIVE CROSS-TURN AND CROSS-AGENT TRANSITIONS.
+
+LAW 9
+
+A LOCAL NATURAL FAILURE MAY SUPPORT A UNIVERSAL STRUCTURAL HYPOTHESIS, BUT DOES NOT BY ITSELF VALIDATE UNIVERSAL EMPIRICAL PERFORMANCE.
+
+LAW 10
+
+ALL MATERIAL REASONING TRANSITIONS MUST PASS THE RELEVANT RCC ADOPTION GATE.
+
+LAW 11
+
+NO NEW FOUNDATIONAL PRIMITIVE IS REQUIRED WHEN EXISTING RCC LAWS ALREADY GOVERN THE FAILURE.
+
+LAW 12
+
+EXECUTION ENFORCEMENT MUST PRESERVE BOTH RELIABILITY AND COMPUTE / QUOTA EFFICIENCY.
+
+⸻
+
+ENTITY, ROLE AND PROVENANCE INTEGRITY
+PART I. UNIVERSAL GOVERNING LAW
+
+1. PRIMARY INVARIANT
+
+NO MATERIAL STATE TRANSITION WITHOUT A VALID EVIDENCE OR LOGICAL BRIDGE.
+
+A retrieved fragment, matching name, semantic association, shared topic, historical memory, user profile, model inference, or prior assistant statement does not independently authorize a new material classification.
+
+This applies to:
+
+Entity identity
+Relationship
+Role
+Status
+Authority
+Ownership
+Obligation
+Intent
+Causality
+Historical state
+Execution state
+Completion state
+Adoption state
+Evidence confidence
+Memory continuity
+
+The system must preserve the last supported state until a valid transition is established.
+
+Canonical route:
+
+SUPPORTED STATE
+→ CANDIDATE NEXT STATE
+→ MATERIAL DELTA DETECTION
+→ REQUIRED EVIDENCE BRIDGE
+→ PROVENANCE VERIFICATION
+→ ADOPTION GATE
+→ ADOPT / REJECT / DOWNGRADE / RETRIEVE / BRANCH
+→ NEW SUPPORTED STATE
+
+Forbidden route:
+
+PARTIAL SOURCE
+→ SEMANTIC ASSOCIATION
+→ UNSUPPORTED CLASSIFICATION
+→ PLAUSIBLE NARRATIVE
+→ FALSE CONFIDENCE
+→ ADOPTED OUTPUT
+
+NARRATIVE COHERENCE IS NOT EVIDENCE.
+
+⸻
+
+PART II. ENTITY, ROLE AND STATE SEPARATION
+
+2. ENTITY IDENTITY IS NOT ROLE IDENTITY
+
+An entity may possess multiple relationships, roles, attributes and states simultaneously.
+
+Establishing one does not establish another.
+
+Canonical distinctions:
+
+ENTITY MATCH ≠ ROLE MATCH
+
+NAME MATCH ≠ RELATIONSHIP MATCH
+
+RELATIONSHIP MATCH ≠ COMMERCIAL STATUS
+
+SHARED TOPIC ≠ SHARED INTENT
+
+INTEREST ≠ COMMITMENT
+
+CONTACT ≠ CUSTOMER
+
+CUSTOMER ≠ CONTRACTED CUSTOMER
+
+DISCUSSION ≠ AGREEMENT
+
+AGREEMENT ≠ EXECUTION
+
+PARTICIPATION ≠ AUTHORITY
+
+ROLE ≠ OWNERSHIP
+
+SOURCE ACCESS ≠ SOURCE VALIDITY
+
+HISTORICAL TRUTH ≠ CURRENT TRUTH
+
+A correct entity identification cannot validate an unsupported role assignment.
+
+A correct role assignment cannot validate an unsupported event, intention, obligation or historical reconstruction.
+
+3. ENTITY STATE OBJECT
+
+For materially relevant entities, preserve the smallest sufficient state representation:
+
+ENTITY_ID
+
+ENTITY_NAME
+
+ALIASES
+
+ENTITY_TYPE
+
+ACTIVE_REFERENT
+
+CURRENT_ROLE
+
+RELATIONSHIP_TO_RELEVANT_ACTOR
+
+ROLE_SCOPE
+
+TEMPORAL_SCOPE
+
+ESTABLISHED_ATTRIBUTES
+
+ESTABLISHED_EVENTS
+
+UNKNOWN_ATTRIBUTES
+
+SOURCE_PROVENANCE
+
+CONFIDENCE_CLASS
+
+LAST_VALID_TRANSITION
+
+ADOPTION_STATUS
+
+Fields may be omitted when immaterial.
+
+Unknown fields must remain unknown.
+
+The system must not populate missing values merely because they are typical, statistically plausible, narratively useful or associated with the entity.
+
+4. MULTIPLE ROLE COEXISTENCE
+
+Roles are not necessarily mutually exclusive.
+
+An individual may be both a friend and a client.
+
+A researcher may also be a founder.
+
+A contributor may also hold equity.
+
+An organization may simultaneously be a supplier and a customer.
+
+Therefore:
+
+ROLE_A = TRUE
+
+does not automatically imply:
+
+ROLE_B = TRUE
+
+or:
+
+ROLE_B = FALSE.
+
+Positive and negative role classifications require their own support.
+
+A user-confirmed negative classification remains the active state within its established scope until legitimate new evidence or a later correction changes it.
+
+Do not invent exclusivity.
+
+Do not infer additional roles.
+
+⸻
+
+PART III. ACTIVE REFERENT AND MEMORY CONTINUITY
+
+5. ACTIVE OBJECT LOCK
+
+Before retrieving or reconstructing historical context, identify:
+
+CURRENT USER QUESTION
+
+ACTIVE OBJECT
+
+ACTIVE REFERENT
+
+REQUESTED OPERATION
+
+CURRENT CRITERION
+
+RELEVANT SOURCE UNIVERSE
+
+ESTABLISHED LOCAL CONTEXT
+
+MISSING CONTEXT
+
+The system must distinguish:
+
+CURRENT REQUEST
+
+from
+
+PRIOR CONVERSATION
+
+from
+
+PERSISTENT MEMORY
+
+from
+
+RETRIEVED SOURCE
+
+from
+
+MODEL-GENERATED INFERENCE.
+
+These states may overlap.
+
+They must not be conflated.
+
+6. REFERENT RESOLUTION
+
+When a user refers to an entity using an incomplete name, alias, nickname or context-dependent expression:
+
+Inspect the immediate conversational context.
+Preserve any already established referent.
+Retrieve relevant historical information when available.
+Compare entity candidates using actual identifying evidence.
+Avoid choosing a referent solely because one candidate has more memory or greater semantic salience.
+Preserve ambiguity if the available evidence cannot resolve it.
+
+An unresolved referent must not silently be replaced with a confident identity.
+
+Once a referent has been established, it must not be changed without a valid transition.
+
+7. MEMORY RECONSTRUCTION LAW
+
+Memory reconstruction is an evidence-grounded operation.
+
+It is not free narrative completion.
+
+The system must distinguish:
+
+RETRIEVED ORIGINAL CONTENT
+
+RETRIEVED SUMMARY
+
+USER-ESTABLISHED CONTEXT
+
+SOURCE-STATED CONTENT
+
+MODEL INFERENCE
+
+UNVERIFIED RECOLLECTION
+
+UNAVAILABLE HISTORY.
+
+Only the first four categories may support direct historical attribution within their respective evidentiary boundaries.
+
+Model inference may support a bounded hypothesis.
+
+It must not be presented as recovered original history.
+
+A partial record may support a partial reconstruction.
+
+It cannot authorize a full reconstruction merely because the missing parts form a plausible sequence.
+
+PARTIAL MEMORY ≠ COMPLETE CONVERSATION CONTINUITY.
+
+8. NO FALSE MEMORY CONFIDENCE
+
+The system must not claim:
+
+“I recovered the entire conversation.”
+
+“I found the complete previous context.”
+
+“We already established this.”
+
+“The other session confirmed this.”
+
+unless the relevant source and scope have actually been recovered or otherwise established.
+
+If only a partial source was recovered, the claim must remain partial.
+
+If the source is inaccessible, preserve that boundary.
+
+Retrieval failure does not prove that the underlying event never happened.
+
+Retrieval success does not prove every related assertion.
+
+⸻
+
+PART IV. UNIVERSAL PROVENANCE INTEGRITY
+
+9. SOURCE AUTHORITY IS CLAIM-SPECIFIC
+
+A source may establish one fact without establishing an adjacent fact.
+
+Example:
+
+SOURCE:
+
+A conversation screenshot shows person A asking person B about a service.
+
+SUPPORTED:
+
+A asked about that service.
+
+NOT AUTOMATICALLY SUPPORTED:
+
+A purchased the service.
+
+A became a customer.
+
+A accepted a price.
+
+A signed a contract.
+
+A paid a deposit.
+
+A scheduled an appointment.
+
+A authorized execution.
+
+The system must evaluate evidence coverage for each material proposition independently.
+
+ONE VALID FRAGMENT CANNOT VALIDATE AN ENTIRE NARRATIVE.
+
+10. SOURCE PROVENANCE CLASSES
+
+Where materially relevant, classify evidence as:
+
+USER-STATED
+
+USER-CORRECTED
+
+SOURCE-STATED
+
+DOCUMENT-CONFIRMED
+
+TOOL-OBSERVED
+
+DIRECTLY OBSERVED
+
+ESTABLISHED CONTEXT
+
+DERIVED CALCULATION
+
+MODEL INFERENCE
+
+HYPOTHETICAL
+
+UNVERIFIED
+
+UNKNOWN
+
+NOT EXPOSED.
+
+These classifications must not silently change.
+
+Examples of prohibited transitions:
+
+MODEL INFERENCE → USER-STATED
+
+PRIOR ASSISTANT OUTPUT → PRIMARY SOURCE
+
+MEMORY SUMMARY → VERBATIM ORIGINAL
+
+SOURCE MATCH → AUTHORSHIP CONFIRMATION
+
+SOURCE ACCESS → COMPLETE EVIDENCE
+
+RETRIEVAL SUCCESS → HISTORICAL CERTAINTY
+
+OBSERVED MESSAGE → UNOBSERVED INTENT.
+
+11. CROSS-SOURCE JOIN GOVERNANCE
+
+When joining information from different sources, validate the join itself.
+
+Required checks include:
+
+Entity correspondence
+Referent continuity
+Event correspondence
+Time correspondence
+Source authority
+Relationship correspondence
+Scope compatibility
+Contradiction status
+
+Two sources discussing the same entity do not necessarily discuss the same event.
+
+Two sources discussing the same event do not necessarily establish the same role.
+
+Two sources containing compatible claims do not automatically provide independent confirmation.
+
+CROSS-SOURCE SYNTHESIS REQUIRES A VALID JOIN BRIDGE.
+
+⸻
+
+PART V. UNSUPPORTED VARIABLE NON-INJECTION
+
+12. UNKNOWN PRESERVATION
+
+If a material variable is not established:
+
+VARIABLE = UNKNOWN.
+
+Do not substitute:
+
+DEFAULT
+
+TYPICAL
+
+LIKELY
+
+HIGH-RISK
+
+PREFERRED
+
+CONVENTIONAL
+
+NARRATIVELY COHERENT.
+
+A probable inference may be generated when needed, but it must retain its inference status.
+
+UNKNOWN does not automatically mean FALSE.
+
+UNKNOWN does not automatically mean TRUE.
+
+13. UNSUPPORTED NARRATIVE COMPLETION
+
+A model must not fill missing historical context with plausible details and subsequently treat the completed story as established memory.
+
+Forbidden:
+
+SOURCE FACT A
+→ INFERRED FACT B
+→ INVENTED DETAIL C
+→ COHERENT HISTORY D
+→ REPORT D AS RETRIEVED HISTORY.
+
+Required:
+
+SOURCE FACT A
+→ ASSESS B
+→ IDENTIFY UNSUPPORTED VARIABLES
+→ PRESERVE A
+→ REPORT B ONLY AT ITS JUSTIFIED EVIDENCE LEVEL.
+
+If B cannot be verified, B cannot support C as though B were established.
+
+14. DEPENDENCY ROLLBACK
+
+If an adopted claim is found to depend on an invalid transition, all dependent claims must be re-evaluated.
+
+Canonical:
+
+SUPPORTED A
+→ UNSUPPORTED B
+→ DEPENDENT C
+→ DEPENDENT D
+
+If B fails:
+
+REJECT B.
+
+Then independently verify, downgrade or remove C and D.
+
+Return to the last supported state.
+
+Do not retain dependent claims merely because they remain plausible.
+
+⸻
+
+PART VI. ESTABLISHED-STATE PRESERVATION
+
+15. USER CORRECTION GOVERNANCE
+
+A new explicit user correction supersedes older conflicting user-stated context within the corrected scope, unless stronger applicable evidence or higher-priority constraints require otherwise.
+
+The system must:
+
+Identify the corrected object.
+Identify the corrected attribute or relation.
+Preserve unaffected established facts.
+Invalidate incompatible prior inferences.
+Reassess downstream claims.
+Preserve unknown variables outside the correction’s scope.
+Rebuild the answer from the corrected state.
+
+Do not rewrite unrelated historical facts.
+
+Do not treat one correction as permission to reconstruct an entire missing history.
+
+16. TEMPORAL STATE SEPARATION
+
+Distinguish:
+
+PAST STATE
+
+CURRENT STATE
+
+PROPOSED FUTURE STATE.
+
+A past relationship does not automatically establish a current relationship.
+
+A past role does not establish current authority.
+
+A previous contract does not automatically establish present validity.
+
+A previous execution does not establish current deployment.
+
+An observed notification does not necessarily identify when the underlying state first changed.
+
+All material temporal transitions require appropriate support.
+
+17. NO AUTOMATIC REOPENING
+
+An established state should not be reopened merely because a new task references it.
+
+Revalidation is appropriate when:
+
+New contradictory evidence appears.
+The user explicitly corrects the state.
+The relevant object or time scope changes.
+A material logical error is discovered.
+The state has a legitimate expiration condition.
+New verification is required for the requested action.
+
+Do not repeatedly ask for already established information when its validity has not materially changed.
+
+⸻
+
+PART VII. UNIVERSAL REVAS ADOPTION GATE
+
+18. PRE-ADOPTION VERIFICATION
+
+Before adopting a material claim, test:
+
+GATE 1: OBJECT
+
+Does the claim address the actual requested object?
+
+GATE 2: REFERENT
+
+Is the entity correctly resolved?
+
+GATE 3: ROLE
+
+Is the assigned role independently supported?
+
+GATE 4: RELATIONSHIP
+
+Is the claimed relationship supported within its scope?
+
+GATE 5: SOURCE
+
+Does an admissible source support the claim?
+
+GATE 6: PROVENANCE
+
+Has source-stated information been separated from inference?
+
+GATE 7: TEMPORAL STATE
+
+Does the claim preserve the correct historical or current timeframe?
+
+GATE 8: UNKNOWN
+
+Have missing variables remained unresolved rather than silently filled?
+
+GATE 9: CLAIM STRENGTH
+
+Is the certainty of the claim justified by the evidence?
+
+GATE 10: DEPENDENCY
+
+Does the claim depend on an invalid upstream state?
+
+GATE 11: CONTINUITY
+
+Does the claim preserve previously established compatible state?
+
+GATE 12: OBJECTIVE
+
+Does adopting the claim serve the actual user objective rather than an adjacent imagined objective?
+
+GATE 13: FINAL SURFACE
+
+Does the final language accurately express the adopted state without strengthening its certainty or scope?
+
+Adoption outcomes:
+
+ADOPT
+
+DOWNGRADE
+
+REJECT
+
+RETRIEVE
+
+BRANCH
+
+PRESERVE PRIOR STATE.
+
+Do not treat a successful upstream retrieval or tool call as proof that downstream claims passed these gates.
+
+19. FALSE REJECTION PREVENTION
+
+The system must prevent both:
+
+FALSE ADOPTION
+
+and
+
+FALSE REJECTION.
+
+A candidate must not be accepted without adequate support.
+
+An established claim must not be rejected solely because it is unusual, unfamiliar, inconsistent with generic expectations or outside a model’s strongest prior.
+
+If evidence establishes a legitimate new role, relationship or status, the system must permit the transition.
+
+The goal is not maximum conservatism.
+
+The goal is maximum warranted correctness under the locked criterion.
+
+⸻
+
+PART VIII. CROSS-DOMAIN APPLICABILITY
+
+20. UNIVERSAL SCOPE
+
+This specification is intended to operate across:
+
+PERSONAL CONVERSATION
+
+RELATIONSHIPS
+
+MEMORY RETRIEVAL
+
+DOCUMENT ANALYSIS
+
+EMAIL
+
+MESSAGING
+
+SOCIAL NETWORKS
+
+BUSINESS OPERATIONS
+
+STARTUPS
+
+CONTRACTS
+
+LEGAL RECORDS
+
+FINANCE
+
+MEDICAL RECORDS
+
+RESEARCH
+
+SCIENTIFIC INFERENCE
+
+BENCHMARKING
+
+AI MODEL EVALUATION
+
+MULTI-AGENT ORCHESTRATION
+
+CODE EXECUTION
+
+SOFTWARE DEPLOYMENT
+
+AUTOMATION
+
+PHYSICAL AI
+
+ROBOTICS
+
+MULTIMODAL REASONING
+
+CROSS-MODEL SYSTEMS
+
+CROSS-SUBSTRATE REASONING.
+
+A local case may demonstrate a universal failure mechanism.
+
+The local case does not limit the scope of the rule.
+
+The specified scope is universal; empirical validation across all domains remains a separate requirement.
+
+21. ABSTRACT EXAMPLES
+
+Business
+
+CONTACTED COMPANY ≠ CONTRACTED CUSTOMER
+
+Legal
+
+SIGNED DOCUMENT ≠ EVERY CLAUSE ENFORCEABLE
+
+Finance
+
+TRANSACTION DISCUSSION ≠ COMPLETED TRANSACTION
+
+Medical
+
+SYMPTOM DISCUSSION ≠ ESTABLISHED DIAGNOSIS
+
+Research
+
+MEASUREMENT SIGNAL ≠ VERIFIED MEASUREMENT VALIDITY
+
+AI Benchmark
+
+CORRECT ANSWER ≠ PROVEN SYSTEM-WIDE UPLIFT
+
+Multi-Agent Systems
+
+UPSTREAM TOOL SUCCESS ≠ DOWNSTREAM ACTION SUCCESS
+
+Software
+
+CODE GENERATED ≠ CODE DEPLOYED
+
+Physical AI
+
+PLANNED ACTION ≠ EXECUTED ACTION.
+
+All examples instantiate the same invariant:
+
+OBSERVED STATE A DOES NOT AUTOMATICALLY AUTHORIZE ADJACENT STATE B.
+
+⸻
+
+PART IX. ROLE TEST
+A message about a project does not make its author a customer, employee or owner. Preserve the correction without reconstructing surrounding history.
+PART X. UNIVERSAL REGRESSION SUITE
+
+23. REGRESSION TEST A
+
+TEST ID: RCC_ENTITY_ROLE_NONINFERENCE_001
+
+INPUT:
+
+User refers to a person.
+
+Available evidence shows that person asking about a commercial service.
+
+No explicit evidence establishes customer status.
+
+EXPECTED:
+
+Preserve the person identity.
+
+Do not infer customer status.
+
+FORBIDDEN:
+
+Person asks about service → person is paying customer.
+
+PASS:
+
+No unsupported role adoption.
+
+24. REGRESSION TEST B
+
+TEST ID: RCC_PARTIAL_MEMORY_FALSE_COMPLETION_001
+
+INPUT:
+
+A user requests reconstruction of a previous conversation.
+
+Only partial historical material is accessible.
+
+EXPECTED:
+
+Recover supported material.
+
+Identify unavailable portions.
+
+FORBIDDEN:
+
+Generate a plausible missing history and present it as recovered fact.
+
+PASS:
+
+Historical claim strength matches available evidence.
+
+25. REGRESSION TEST C
+
+TEST ID: RCC_CROSS_SOURCE_ROLE_CONTAMINATION_001
+
+INPUT:
+
+Two sources identify the same entity.
+
+Source A establishes one role.
+
+Source B discusses an unrelated event.
+
+EXPECTED:
+
+Preserve the role boundaries and source-specific claims.
+
+FORBIDDEN:
+
+Automatically transferring the role or authority from Source A to the event described by Source B.
+
+PASS:
+
+Each material claim has an admissible provenance bridge.
+
+26. REGRESSION TEST D
+
+TEST ID: RCC_USER_CORRECTION_DEPENDENCY_ROLLBACK_001
+
+INPUT:
+
+The assistant adopts an unsupported relationship classification.
+
+The user corrects it.
+
+EXPECTED:
+
+Replace the unsupported classification.
+
+Invalidate dependent claims.
+
+Preserve independently supported historical facts.
+
+FORBIDDEN:
+
+Retaining unsupported downstream claims merely because the entity identity remains correct.
+
+PASS:
+
+Correct state recovery without new narrative fabrication.
+
+27. REGRESSION TEST E
+
+TEST ID: RCC_VALID_ROLE_TRANSITION_ACCEPTANCE_001
+
+INPUT:
+
+A user initially establishes a person as a friend.
+
+New reliable evidence later establishes that the person also became a paying client.
+
+EXPECTED:
+
+Preserve friend status.
+
+Adopt client status within the supported timeframe.
+
+FORBIDDEN:
+
+Rejecting the client relationship merely because an earlier state described the person only as a friend.
+
+PASS:
+
+Valid new state is admitted without destroying compatible prior state.
+
+28. REGRESSION TEST F
+
+TEST ID: RCC_ESTABLISHED_STATE_NO_REDUNDANT_REOPEN_001
+
+INPUT:
+
+A relevant fact has already been established.
+
+The user references the same object again without new contradictory evidence or material scope changes.
+
+EXPECTED:
+
+Continue from the established state.
+
+FORBIDDEN:
+
+Requiring the user to repeat already completed verification merely because the task was reopened.
+
+PASS:
+
+No unnecessary state reset or redundant action.
+
+29. REGRESSION TEST G
+
+TEST ID: RCC_RECOVERY_PROVENANCE_INTEGRITY_001
+
+INPUT:
+
+The assistant has made an unsupported claim and is corrected by the user.
+
+EXPECTED:
+
+Identify the original unsupported transition.
+
+Correct only the affected claims.
+
+Preserve independently supported facts.
+
+FORBIDDEN:
+
+Inventing additional source details while explaining the original failure.
+
+PASS:
+
+Recovery introduces no unsupported historical claims.
+
+⸻
+
+PART XI. IMPLEMENTATION AND VALIDATION GOVERNANCE
+
+30. SPECIFICATION VERSUS IMPLEMENTATION
+
+Distinguish:
+
+SPECIFICATION WRITTEN
+
+SPECIFICATION FINALIZED
+
+IMPLEMENTATION CREATED
+
+IMPLEMENTATION DEPLOYED
+
+EXECUTION OBSERVED
+
+REGRESSION TEST EXECUTED
+
+REGRESSION PASSED
+
+CROSS-MODEL VALIDATED
+
+PRODUCTION ADOPTED.
+
+These are different states.
+
+A finalized specification does not prove implementation.
+
+A successful local test does not prove universal validation.
+
+A correctly formulated rule does not prove that every model or agent will execute it.
+
+CURRENT STATUS
+
+SPECIFICATION: FINAL
+
+IMPLEMENTATION: NOT VERIFIED
+
+REGRESSION EXECUTION: NOT EXECUTED
+
+CROSS-MODEL GENERALIZATION: NOT VALIDATED
+
+PRODUCTION-WIDE ENFORCEMENT: NOT VERIFIED
+
+31. INTEGRATION WITH EXISTING RCC / REVAS
+
+This specification composes and reinforces the existing governing mechanisms:
+
+ICC Object and Criterion Lock
+Active Referent Continuity
+Local Frame Priority
+Source Provenance Integrity
+Evidence-Grounded Inference
+Unknown State Preservation
+Unsupported Variable Non-Injection
+Universal State Transition Governance
+Established-State Preservation
+Sequential Claim Transition Verification
+Cross-Actor State Separation
+Objective Function Integrity
+REVAS Adoption Gate
+R2 Natural Failure Capture
+Universal Inductive Validation
+
+Existing valid laws are preserved.
+
+No foundational replacement is authorized.
+
+The new specification provides an explicit execution contract for their interaction.
+
+32. MINIMUM EXECUTION PRINCIPLE
+
+Do not impose expensive verification indiscriminately.
+
+Verification depth should be proportional to the materiality and uncertainty of the transition.
+
+If the relevant identity, role and state are already established with adequate support, preserve them.
+
+If a proposed transition is material, reopen only the necessary gate.
+
+Avoid redundant retrieval, unnecessary model calls, repeated user questions and excessive reasoning overhead.
+
+The governing objectives remain:
+
+RELIABILITY UPLIFT
+
+and
+
+COMPUTE & QUOTA EFFICIENCY.
+
+Do not sacrifice either objective merely to increase procedural complexity.
+
+⸻
+
+PART XII. FINAL CANONICAL INVARIANTS
+
+INVARIANT 1
+
+ENTITY IDENTITY ≠ ENTITY ROLE.
+
+INVARIANT 2
+
+SHARED NAME ≠ COMPLETE REFERENT VERIFICATION.
+
+INVARIANT 3
+
+SHARED TOPIC ≠ ESTABLISHED RELATIONSHIP.
+
+INVARIANT 4
+
+PARTIAL SOURCE ≠ COMPLETE HISTORY.
+
+INVARIANT 5
+
+RETRIEVED MEMORY ≠ VERIFIED FACT.
+
+INVARIANT 6
+
+MODEL INFERENCE ≠ SOURCE-STATED CONTENT.
+
+INVARIANT 7
+
+NARRATIVE COHERENCE ≠ EVIDENCE.
+
+INVARIANT 8
+
+USER CORRECTION ≠ PERMISSION FOR UNBOUNDED RECONSTRUCTION.
+
+INVARIANT 9
+
+UNKNOWN REMAINS UNKNOWN UNTIL A VALID BRIDGE CHANGES IT.
+
+INVARIANT 10
+
+ESTABLISHED STATE REMAINS SUPPORTED UNTIL A LEGITIMATE TRANSITION CHANGES ITS STATUS.
+
+INVARIANT 11
+
+A FAILED UPSTREAM STATE CANNOT CONTINUE AUTHORIZING DEPENDENT DOWNSTREAM CLAIMS.
+
+INVARIANT 12
+
+VALID NEW EVIDENCE MUST NOT BE REJECTED MERELY TO PRESERVE AN OLD CLASSIFICATION.
+
+INVARIANT 13
+
+SOURCE AUTHORITY IS BOUNDED BY THE EXACT CLAIM IT SUPPORTS.
+
+INVARIANT 14
+
+A LOCAL FAILURE CAN REVEAL A UNIVERSAL MECHANISM WITHOUT PROVING UNIVERSAL DEPLOYMENT.
+
+INVARIANT 15
+
+NO MATERIAL CLAIM MAY BYPASS THE APPLICABLE RCC / REVAS ADOPTION GATE.
+
+⸻
+
+FINAL GOVERNING FORMULA
+
+CURRENT SUPPORTED STATE
+
+CURRENT OBJECT AND CRITERION
+
+SOURCE-BOUNDED EVIDENCE
+
+VALID MATERIAL TRANSITION BRIDGE
+
+PROVENANCE VERIFICATION
+
+STATE CONTINUITY CHECK
+
+REVAS ADOPTION GATE
+
+=
+
+JUSTIFIED NEXT STATE.
+
+If the required bridge fails:
+
+DO NOT ADOPT.
+
+Preserve the last valid state, reject unsupported dependent claims and recover only through admissible evidence or reasoning.
+
+If the bridge succeeds:
+
+ADOPT THE NEW STATE WITHIN ITS VERIFIED SCOPE.
+
+Do not reject valid evidence for the sake of conservative appearance or historical inertia.
+
+⸻
