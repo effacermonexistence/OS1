@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "os1-runtime"
+version = "0.2.0"
+description = "OS1 local reasoning runtime with verified routing and ABCD intent depth stopping"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Ben", email = "contact@omaragi.com"}]
+dependencies = []
+
+[project.scripts]
+os1-runtime = "os1_runtime.__main__:main"
+
+[tool.setuptools]
+packages = ["os1_runtime"]
+license-files = ["LICENSE", "ABCD-LICENSE.txt"]
+
+[tool.setuptools.package-data]
+os1_runtime = ["OS1.txt", "retail.json.gz"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
