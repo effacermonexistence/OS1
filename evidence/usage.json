@@ -1,0 +1,355 @@
+{
+  "native": {
+    "tid_hash": "da1f335b6a110cbc5ff5d125f9ecf0f6e1a3f6072ed2dbcbb37f26ccc0a34ff7",
+    "rollout_sha": "af82edc527c2c240e52666a92e8da340cec777d4ca6c634943e4747a4ee44656",
+    "contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "service_tier": null,
+        "sandbox": "workspace-write"
+      }
+    ],
+    "model": "gpt-6-luna",
+    "effort": "medium",
+    "tools": [
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call"
+    ],
+    "usage": {
+      "input": 1859896,
+      "cache_read": 1677453,
+      "cache_write": 0,
+      "output": 3527,
+      "reasoning_subset": 1496,
+      "raw_tokens": 1863423,
+      "fresh_input": 182443
+    },
+    "count": 10,
+    "mode": "response_id",
+    "steps": [
+      {
+        "input": 180881,
+        "cache_read": 7808,
+        "cache_write": 0,
+        "output": 251,
+        "reasoning_subset": 142,
+        "raw_tokens": 181132,
+        "fresh_input": 173073
+      },
+      {
+        "input": 181335,
+        "cache_read": 180878,
+        "cache_write": 0,
+        "output": 144,
+        "reasoning_subset": 21,
+        "raw_tokens": 181479,
+        "fresh_input": 457
+      },
+      {
+        "input": 182824,
+        "cache_read": 181332,
+        "cache_write": 0,
+        "output": 217,
+        "reasoning_subset": 83,
+        "raw_tokens": 183041,
+        "fresh_input": 1492
+      },
+      {
+        "input": 185224,
+        "cache_read": 182821,
+        "cache_write": 0,
+        "output": 125,
+        "reasoning_subset": 34,
+        "raw_tokens": 185349,
+        "fresh_input": 2403
+      },
+      {
+        "input": 185438,
+        "cache_read": 185221,
+        "cache_write": 0,
+        "output": 627,
+        "reasoning_subset": 529,
+        "raw_tokens": 186065,
+        "fresh_input": 217
+      },
+      {
+        "input": 187269,
+        "cache_read": 185435,
+        "cache_write": 0,
+        "output": 369,
+        "reasoning_subset": 107,
+        "raw_tokens": 187638,
+        "fresh_input": 1834
+      },
+      {
+        "input": 188189,
+        "cache_read": 187266,
+        "cache_write": 0,
+        "output": 610,
+        "reasoning_subset": 365,
+        "raw_tokens": 188799,
+        "fresh_input": 923
+      },
+      {
+        "input": 188823,
+        "cache_read": 188186,
+        "cache_write": 0,
+        "output": 578,
+        "reasoning_subset": 135,
+        "raw_tokens": 189401,
+        "fresh_input": 637
+      },
+      {
+        "input": 189689,
+        "cache_read": 188820,
+        "cache_write": 0,
+        "output": 489,
+        "reasoning_subset": 80,
+        "raw_tokens": 190178,
+        "fresh_input": 869
+      },
+      {
+        "input": 190224,
+        "cache_read": 189686,
+        "cache_write": 0,
+        "output": 117,
+        "reasoning_subset": 0,
+        "raw_tokens": 190341,
+        "fresh_input": 538
+      }
+    ],
+    "terminal_counters": {
+      "token_count": true,
+      "turn": true,
+      "thread": true
+    },
+    "raw_auditor_flags": [
+      "cli_tool_coverage"
+    ],
+    "outer_tool_calls": 9,
+    "cli_nested_items": 9,
+    "outer_and_nested_ledgers_verified": true,
+    "configured_tier": "default",
+    "base_bytes": 859674,
+    "local": 0,
+    "cli_usage_verified": true,
+    "scope": "workspace-write",
+    "label": "A",
+    "elapsed_ms": 87761,
+    "patch_sha": "4f443cb9ae5a27254d67bd2d452d58a732d2713fd2e7e59bf78808a440054ad5",
+    "raw_sha": "adf21690a94a3ccfe62d4a6fcbdfb91844a33dac1a121ce9145ee792ce796029",
+    "files": [
+      "M\tdjango/db/models/expressions.py"
+    ]
+  },
+  "os1": {
+    "tid_hash": "a3be879613431ac80fa9b336d9896bab28cec6f587262303f7f4b8041ee48d33",
+    "rollout_sha": "a42092d7f9c57b4e83967996e39613f76dfe419ca41d8aa450bfc8223c00f303",
+    "contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "service_tier": null,
+        "sandbox": "workspace-write"
+      }
+    ],
+    "model": "gpt-6-luna",
+    "effort": "medium",
+    "tools": [
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call",
+      "custom_tool_call"
+    ],
+    "usage": {
+      "input": 427893,
+      "cache_read": 403740,
+      "cache_write": 0,
+      "output": 2727,
+      "reasoning_subset": 594,
+      "raw_tokens": 430620,
+      "fresh_input": 24153
+    },
+    "count": 15,
+    "mode": "response_id",
+    "steps": [
+      {
+        "input": 21032,
+        "cache_read": 8064,
+        "cache_write": 0,
+        "output": 84,
+        "reasoning_subset": 0,
+        "raw_tokens": 21116,
+        "fresh_input": 12968
+      },
+      {
+        "input": 23478,
+        "cache_read": 21029,
+        "cache_write": 0,
+        "output": 92,
+        "reasoning_subset": 0,
+        "raw_tokens": 23570,
+        "fresh_input": 2449
+      },
+      {
+        "input": 25224,
+        "cache_read": 23407,
+        "cache_write": 0,
+        "output": 97,
+        "reasoning_subset": 0,
+        "raw_tokens": 25321,
+        "fresh_input": 1817
+      },
+      {
+        "input": 26415,
+        "cache_read": 25221,
+        "cache_write": 0,
+        "output": 100,
+        "reasoning_subset": 0,
+        "raw_tokens": 26515,
+        "fresh_input": 1194
+      },
+      {
+        "input": 28070,
+        "cache_read": 26412,
+        "cache_write": 0,
+        "output": 320,
+        "reasoning_subset": 261,
+        "raw_tokens": 28390,
+        "fresh_input": 1658
+      },
+      {
+        "input": 28479,
+        "cache_read": 28067,
+        "cache_write": 0,
+        "output": 168,
+        "reasoning_subset": 0,
+        "raw_tokens": 28647,
+        "fresh_input": 412
+      },
+      {
+        "input": 28697,
+        "cache_read": 28476,
+        "cache_write": 0,
+        "output": 284,
+        "reasoning_subset": 64,
+        "raw_tokens": 28981,
+        "fresh_input": 221
+      },
+      {
+        "input": 29025,
+        "cache_read": 28694,
+        "cache_write": 0,
+        "output": 314,
+        "reasoning_subset": 100,
+        "raw_tokens": 29339,
+        "fresh_input": 331
+      },
+      {
+        "input": 29363,
+        "cache_read": 29022,
+        "cache_write": 0,
+        "output": 387,
+        "reasoning_subset": 54,
+        "raw_tokens": 29750,
+        "fresh_input": 341
+      },
+      {
+        "input": 30209,
+        "cache_read": 29360,
+        "cache_write": 0,
+        "output": 305,
+        "reasoning_subset": 48,
+        "raw_tokens": 30514,
+        "fresh_input": 849
+      },
+      {
+        "input": 30538,
+        "cache_read": 30206,
+        "cache_write": 0,
+        "output": 121,
+        "reasoning_subset": 0,
+        "raw_tokens": 30659,
+        "fresh_input": 332
+      },
+      {
+        "input": 31575,
+        "cache_read": 30535,
+        "cache_write": 0,
+        "output": 135,
+        "reasoning_subset": 46,
+        "raw_tokens": 31710,
+        "fresh_input": 1040
+      },
+      {
+        "input": 31781,
+        "cache_read": 31572,
+        "cache_write": 0,
+        "output": 95,
+        "reasoning_subset": 21,
+        "raw_tokens": 31876,
+        "fresh_input": 209
+      },
+      {
+        "input": 31900,
+        "cache_read": 31778,
+        "cache_write": 0,
+        "output": 121,
+        "reasoning_subset": 0,
+        "raw_tokens": 32021,
+        "fresh_input": 122
+      },
+      {
+        "input": 32107,
+        "cache_read": 31897,
+        "cache_write": 0,
+        "output": 104,
+        "reasoning_subset": 0,
+        "raw_tokens": 32211,
+        "fresh_input": 210
+      }
+    ],
+    "terminal_counters": {
+      "token_count": true,
+      "turn": true,
+      "thread": true
+    },
+    "receipt_sha": "e17bea5f4d8a770aa6d7d2cb5c14ed0ccc1326be1926c1bc2de85026294ff62f",
+    "display_sha": "07d4c680ef12ec12261cd52d176a3627a4af32c788ba4cf8ddcda401a658ca9c",
+    "scope": "workspace_write",
+    "configured_tier": null,
+    "state": "returned_unverified",
+    "os1_dispatches": 1,
+    "local_extra": {
+      "request-classifications (task-specific speed-stripped reading key)": 1213
+    },
+    "local": 1213,
+    "accounting_complete": true,
+    "label": "B",
+    "elapsed_ms": 112363,
+    "patch_sha": "4df4d38babd29c1422cba045fad0a4349f2824e64ddfcc2ca214e60232e28355",
+    "raw_sha": "0d070c2f989cada2650282a8f05d4fde74f5d04be87c7a822ef76d9b89d86015",
+    "files": [
+      "M\tdjango/db/models/expressions.py"
+    ],
+    "reader_note": "Reconciled from the app reading-key resolver. First pass omitted this separate reader; original core accounting unchanged."
+  }
+}

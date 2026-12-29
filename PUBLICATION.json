@@ -1,0 +1,13 @@
+{
+  "source_bundle_sha256": "4e2e780efb896eef9e4894f132abb77a8431e7bcb0e1dbc795b66784bfac1a01",
+  "source_members_verified": 13,
+  "source_manifest_entries_verified": 12,
+  "proof_mode": "diagnostic_smoke",
+  "redacted_fields": [
+    "evidence/verified-readers.json: result.found and result.keys replaced with counts",
+    "verification.json: removed wording about private receipt key"
+  ],
+  "browser_dashboard": "unchanged",
+  "scores_and_patches": "unchanged",
+  "scope": "Public derivative of the dedicated evidence kit, not raw conversation, credentials, private prompts or runtime source."
+}

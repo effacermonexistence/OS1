@@ -1,0 +1,22 @@
+diff --git a/django/db/models/expressions.py b/django/db/models/expressions.py
+index d913658..55b047a 100644
+--- a/django/db/models/expressions.py
++++ b/django/db/models/expressions.py
+@@ -478,6 +478,17 @@ class CombinedExpression(SQLiteNumericMixin, Expression):
+         c.is_summary = summarize
+         c.lhs = c.lhs.resolve_expression(query, allow_joins, reuse, summarize, for_save)
+         c.rhs = c.rhs.resolve_expression(query, allow_joins, reuse, summarize, for_save)
++        temporal_fields = {'DateField', 'DateTimeField', 'TimeField'}
++        try:
++            lhs_type = c.lhs.output_field.get_internal_type()
++            rhs_type = c.rhs.output_field.get_internal_type()
++        except (AttributeError, FieldError):
++            lhs_type = rhs_type = None
++        if (
++            c.connector == self.SUB and
++            lhs_type in temporal_fields and lhs_type == rhs_type
++        ):
++            return TemporalSubtraction(c.lhs, c.rhs)
+         return c
+ 
+ 

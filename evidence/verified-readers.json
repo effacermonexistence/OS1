@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "file": "b574b530cc83e393d8aba88c85e2b79720927d9e8dd22a0f36bf926a254fc780",
+      "meter": {
+        "calls": 1,
+        "totalTokens": 1213
+      }
+    }
+  ],
+  "program_sha256": "14d3ef7913d075a93df457dff96aa8041a8f2622d881459658d56ae811065bd5",
+  "result": {
+    "correction": false,
+    "identifier_counts": {
+      "found": 1,
+      "keys": 2
+    },
+    "tier": "default"
+  },
+  "source_sha256": "3932dfbdbba3c3970b42f1fa5f92ae3e253acc3e17a88e129f6c819b531d7cc1"
+}

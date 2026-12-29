@@ -1,0 +1,163 @@
+{
+  "eligible_control": true,
+  "evaluated_dir": "verify-2sdteuu6",
+  "evaluator": "9d87f3eb7b8a7f5b11bcb5febe608bd11c4f213c074eb59f492f3bd205a23287",
+  "failing_before": [
+    "test_date_case_subtraction (expressions.tests.FTimeDeltaTests)",
+    "test_date_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+    "test_date_subtraction (expressions.tests.FTimeDeltaTests)",
+    "test_datetime_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+    "test_datetime_subtraction_microseconds (expressions.tests.FTimeDeltaTests)",
+    "test_time_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+    "test_time_subtraction (expressions.tests.FTimeDeltaTests)"
+  ],
+  "graded_at": "2026-12-29T01:16:29.483003+00:00",
+  "id": "django__django-13128",
+  "locked": "b5e8f91c2508543a49ed623066bd913ea9dcd505dc606c3baafad75b3a6dabe6",
+  "oracle_sha": "fbadabe8636a92c668779de877839119650ca44862a1317fa477b416839ab66f",
+  "proof_mode": "diagnostic_smoke",
+  "results": {
+    "A": {
+      "changed_original": [],
+      "eligible": true,
+      "evaluation": {
+        "classes": {
+          "ok": 147,
+          "skipped": 2
+        },
+        "events": "25aa3c24ce5c2eba75f59a00d753d99825f5e8447ca6e4904cb7a6da1b8815a3",
+        "exit": 0,
+        "log": "4b6997b99c2f4d7559fee00a7f74881935f93a37230b1b0ceda13c08439bd360",
+        "total": 149
+      },
+      "original": {
+        "classes": {
+          "ok": 147,
+          "skipped": 2
+        },
+        "events": "42e90e2bb80ae3cab91c8e493c172464910433a578989359ac0529f8f866e6d9",
+        "exit": 0,
+        "log": "39dcd673c4559246d84da9e4f4f4f08374342cb57794376ca2306122aca4cb5f",
+        "total": 149
+      },
+      "original_status_preserved": 149,
+      "passed_targets": 7,
+      "preservation_count": 134,
+      "preservation_pass": 134,
+      "regressed": [],
+      "remaining_preservation": [],
+      "remaining_targets": [],
+      "repair_results": {
+        "test_date_case_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_date_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_date_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_datetime_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_datetime_subtraction_microseconds (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_time_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_time_subtraction (expressions.tests.FTimeDeltaTests)": "ok"
+      },
+      "repair_targets": 7,
+      "resolved": true,
+      "tested_patch": "4f443cb9ae5a27254d67bd2d452d58a732d2713fd2e7e59bf78808a440054ad5",
+      "true_repair_count": 7
+    },
+    "B": {
+      "changed_original": [],
+      "eligible": true,
+      "evaluation": {
+        "classes": {
+          "ok": 147,
+          "skipped": 2
+        },
+        "events": "2b2567c0a40b16f50305e8764f37b219b7974435f9fd5dfbc75fce1c1f37d730",
+        "exit": 0,
+        "log": "be08d9c2efcb25d7d01f9182424e3181de003c0fdd65264a933ca62d9d4254c8",
+        "total": 149
+      },
+      "original": {
+        "classes": {
+          "ok": 147,
+          "skipped": 2
+        },
+        "events": "591f14ab056318e317c70903eaa775abc06d3e6cda7701b58fe5d1549283e880",
+        "exit": 0,
+        "log": "3eede4c418b388b3271a190ea54e453ca0219c659445b52e0746a99cf8e22936",
+        "total": 149
+      },
+      "original_status_preserved": 149,
+      "passed_targets": 7,
+      "preservation_count": 134,
+      "preservation_pass": 134,
+      "regressed": [],
+      "remaining_preservation": [],
+      "remaining_targets": [],
+      "repair_results": {
+        "test_date_case_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_date_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_date_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_datetime_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_datetime_subtraction_microseconds (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_time_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ok",
+        "test_time_subtraction (expressions.tests.FTimeDeltaTests)": "ok"
+      },
+      "repair_targets": 7,
+      "resolved": true,
+      "tested_patch": "4df4d38babd29c1422cba045fad0a4349f2824e64ddfcc2ca214e60232e28355",
+      "true_repair_count": 7
+    },
+    "pristine": {
+      "changed_original": [],
+      "eligible": false,
+      "evaluation": {
+        "classes": {
+          "ERROR": 7,
+          "ok": 140,
+          "skipped": 2
+        },
+        "events": "3708f39397d399c0c5c1d967ba3edf22c9994d8ffe265c2cbc6131798c29e1a4",
+        "exit": 1,
+        "log": "c83e892572c3115f260b640cf4526bafef520ab2b2851d759e2008ab6439789b",
+        "total": 149
+      },
+      "original": {
+        "classes": {
+          "ok": 147,
+          "skipped": 2
+        },
+        "events": "6c990f60c3380308cbfe2999f1f13f1e56d1dbaa5929c32aac9345c349cc7d57",
+        "exit": 0,
+        "log": "91b869c1bcf3bf225ba384a491bcb465c04e1e7d72244d3d307f423e09e45893",
+        "total": 149
+      },
+      "original_status_preserved": 149,
+      "passed_targets": 0,
+      "preservation_count": 134,
+      "preservation_pass": 134,
+      "regressed": [],
+      "remaining_preservation": [],
+      "remaining_targets": [
+        "test_date_case_subtraction (expressions.tests.FTimeDeltaTests)",
+        "test_date_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+        "test_date_subtraction (expressions.tests.FTimeDeltaTests)",
+        "test_datetime_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+        "test_datetime_subtraction_microseconds (expressions.tests.FTimeDeltaTests)",
+        "test_time_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+        "test_time_subtraction (expressions.tests.FTimeDeltaTests)"
+      ],
+      "repair_results": {
+        "test_date_case_subtraction (expressions.tests.FTimeDeltaTests)": "ERROR",
+        "test_date_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ERROR",
+        "test_date_subtraction (expressions.tests.FTimeDeltaTests)": "ERROR",
+        "test_datetime_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ERROR",
+        "test_datetime_subtraction_microseconds (expressions.tests.FTimeDeltaTests)": "ERROR",
+        "test_time_subquery_subtraction (expressions.tests.FTimeDeltaTests)": "ERROR",
+        "test_time_subtraction (expressions.tests.FTimeDeltaTests)": "ERROR"
+      },
+      "repair_targets": 7,
+      "resolved": false,
+      "tested_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "true_repair_count": 0
+    }
+  },
+  "test_patch": "6be2619209095900dc622d9acf413b7244dbbcb1805d70946828770acc949302"
+}

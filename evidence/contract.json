@@ -1,0 +1,39 @@
+{
+  "id": "django__django-13128",
+  "base": "2d67222472f80f251607ae1b720527afceba06ad",
+  "tree": "907832c80ca024ef8ff96430c98f53aa21016e4e",
+  "row": 100,
+  "source": "princeton-nlp SWE-bench Verified test, Django clean upstream Git tree; original task only",
+  "goal": "whole-route token difference without a change of model, effort, speed, user prompt, source, tests, or workspace-write access",
+  "pair_settings": {
+    "model": "gpt-6-luna",
+    "model_reasoning_effort": "medium",
+    "service_tier": "default"
+  },
+  "target": "one matched pair gpt-6-luna / medium / default, one task per arm (all internal tool steps charged)",
+  "scope": "same Django issue, pristine new workspaces, identical user bytes; fresh native CLI and fresh OS1 471, pinned model effort speed. Prior outcomes known to reviewer; workers never receive prior outputs, new grader results or gold.",
+  "forbidden": "no alternate model, no increased reasoning, no repeated sampling, no tuning after outcomes, no Claude, no work outside workspaces, no global model settings edits or billing changes",
+  "expected": "successful resolution in both arms; lower OS1 total external tokens and separately lower uncached-input plus output; account debit excluded",
+  "validation": "same executed model/effort required at all response IDs and via turn context, same requested and observed service tier; unchanged same-task scorer, pristine reproduces 7 errors, 7/7 repaired, 134/134 pass retained, unchanged original statuses, both suite exits zero. Verify API usage, time, and original request SHA per lane.",
+  "adoption": "Do not select or replace results. Calculate delta on aggregate per-task counts. Display response count, first-input delta and averages separately; time is separate. No parity claim if either patch fails. Do not call the delta a subscription saving or a universal causal effect.",
+  "fallback": "no paid retry, keep unresolved or negative results. A failure not cause to select new issue.",
+  "stop": "One task per arm, max one OS1 dispatch. End on error, settings mismatch, timeout 600 s, insufficient usage headroom, or active OS1 task.",
+  "proof_mode": "diagnostic_smoke",
+  "at": "2026-12-29T01:12:32.332720+00:00",
+  "request": "b4ec72d8593c57d5f5ca46a4b2db70ca94fe94c8135d549547d08a15b59389c6",
+  "code": {
+    "check_tier.py": "f2e848f4ecd60577bb3cee73bcfda0cec39b394e2009b588913a7363b7b4bd8c",
+    "events.py": "3d9833789cc1ccbceab68726f885c5304a0488faa9d9e70792bc991b4ea84519",
+    "grade.py": "c016f6b0907fc22a77b995385577ed4da4731b61c6fd2d5d9f100006e249a864",
+    "own_registration.py": "054097e82322a56a0f392bd401be7e3783ff03cdeb47a80727e4a435d1723109",
+    "pair.py": "bc9de6d5c8a38a41ac4e7f6ae8de1e5be91dffac73574ef60e9ec2e5bc9e8668",
+    "pins.py": "b67f2027ae0991c4e6d5bd2d9e9c1cee4c52d60cf9c020bf98ad4194393afcb8",
+    "prepare_luna.py": "434df5de054a0746d9864acca10448848f16da9a5e86e7271adef7dc36fdc1b1",
+    "run.py": "442f59111236303fe4a517960f690f3bb43fd95d16e927d32d80fbb5b51a86c0",
+    "score.py": "9d87f3eb7b8a7f5b11bcb5febe608bd11c4f213c074eb59f492f3bd205a23287",
+    "tier_fenced.py": "1c826029b341db2231dff5f6119a23ca4e760f33d20a42e23b4e65a55d2d8a64",
+    "usage.py": "72f41c4648e7c4b297b315f6aea93ff033ed90b36f3bb2150a9b9c30312b8269"
+  },
+  "source_experiment": "552800178d82efd16e15b1c9ab7d2b4963ec6999887a3110e2a3f8550ed558aa",
+  "prior_reviewed": true
+}

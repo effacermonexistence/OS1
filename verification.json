@@ -1,0 +1,212 @@
+{
+  "id": "django__django-13128",
+  "base_commit": "2d67222472f80f251607ae1b720527afceba06ad",
+  "git_tree": "907832c80ca024ef8ff96430c98f53aa21016e4e",
+  "solver_build": "62da5f495813598acc3c6439e7cd0391b6a1bcc6",
+  "at": "2026-12-29T01:19:00.474751+00:00",
+  "proof_mode": "diagnostic_smoke / same issue, post-development local replay",
+  "claim": "Both patches solved the tested issue using the same reported model and effort; OS-1 used less external token volume. Not isolated billing, latency, or a fixed-model causal estimate.",
+  "arm_order": [
+    "native",
+    "os1"
+  ],
+  "runs": {
+    "native": {
+      "start": "2026-12-29T01:12:46.437234+00:00",
+      "end": "2026-12-29T01:14:14.203935+00:00",
+      "request_sha256": "b4ec72d8593c57d5f5ca46a4b2db70ca94fe94c8135d549547d08a15b59389c6",
+      "patch_sha256": "4f443cb9ae5a27254d67bd2d452d58a732d2713fd2e7e59bf78808a440054ad5",
+      "output_source_sha256": "cc6c7e225b77a3708f8e14cc975cdd0fbb637955b45e1cf36ee577ca2b8bcb1c",
+      "raw_sha256": "adf21690a94a3ccfe62d4a6fcbdfb91844a33dac1a121ce9145ee792ce796029",
+      "ledger_sha256": "af82edc527c2c240e52666a92e8da340cec777d4ca6c634943e4747a4ee44656",
+      "metrics": {
+        "route": "native",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "resolved": true,
+        "fail_to_pass": 7,
+        "pass_to_pass": 134,
+        "original_statuses_preserved": 149,
+        "response_count": 10,
+        "first_input": 180881,
+        "input": 1859896,
+        "cache_read": 1677453,
+        "cache_write": 0,
+        "output": 3527,
+        "reasoning_subset": 1496,
+        "raw_tokens": 1863423,
+        "fresh_input": 182443,
+        "excluding_cache_reads": 185970,
+        "local": 0,
+        "elapsed_ms": 87761
+      },
+      "signals": {
+        "turn_and_thread_and_count_checked": {
+          "token_count": true,
+          "turn": true,
+          "thread": true
+        },
+        "CLI_usage": true,
+        "OS1_usage": null
+      }
+    },
+    "os1": {
+      "start": "2026-12-29T01:14:17.497483+00:00",
+      "end": "2026-12-29T01:16:09.865984+00:00",
+      "request_sha256": "b4ec72d8593c57d5f5ca46a4b2db70ca94fe94c8135d549547d08a15b59389c6",
+      "patch_sha256": "4df4d38babd29c1422cba045fad0a4349f2824e64ddfcc2ca214e60232e28355",
+      "output_source_sha256": "f334d2bdb2371036c9004da9f4e7393756bab0991d354a2547bc11f96664a0e5",
+      "raw_sha256": "0d070c2f989cada2650282a8f05d4fde74f5d04be87c7a822ef76d9b89d86015",
+      "ledger_sha256": "a42092d7f9c57b4e83967996e39613f76dfe419ca41d8aa450bfc8223c00f303",
+      "metrics": {
+        "route": "os1",
+        "model": "gpt-6-luna",
+        "effort": "medium",
+        "resolved": true,
+        "fail_to_pass": 7,
+        "pass_to_pass": 134,
+        "original_statuses_preserved": 149,
+        "response_count": 15,
+        "first_input": 21032,
+        "input": 427893,
+        "cache_read": 403740,
+        "cache_write": 0,
+        "output": 2727,
+        "reasoning_subset": 594,
+        "raw_tokens": 430620,
+        "fresh_input": 24153,
+        "excluding_cache_reads": 26880,
+        "local": 1213,
+        "elapsed_ms": 112363
+      },
+      "signals": {
+        "turn_and_thread_and_count_checked": {
+          "token_count": true,
+          "turn": true,
+          "thread": true
+        },
+        "CLI_usage": null,
+        "OS1_usage": true
+      }
+    }
+  },
+  "delta": {
+    "raw_tokens": {
+      "saved": 1432803,
+      "decrease_pct": 76.89091526722596
+    },
+    "input": {
+      "saved": 1432003,
+      "decrease_pct": 76.9937136269985
+    },
+    "output": {
+      "saved": 800,
+      "decrease_pct": 22.682166146867026
+    },
+    "excluding_cache_reads": {
+      "saved": 159090,
+      "decrease_pct": 85.54605581545411
+    },
+    "elapsed_ms": {
+      "saved": -24602,
+      "decrease_pct": -28.03295313408006
+    },
+    "response_count": {
+      "saved": -5,
+      "decrease_pct": -50.0
+    },
+    "first_input": {
+      "saved": 159849,
+      "decrease_pct": 88.37246587535452
+    }
+  },
+  "trace": {
+    "native": {
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "thread_settings_count": 1,
+      "thread_tiers": [
+        "default"
+      ],
+      "turn_tier": null,
+      "requested_tier": "default",
+      "network_access": false,
+      "approval_policy": "on-request",
+      "provider": "openai",
+      "base_instructions_bytes": 859674,
+      "base_instructions_sha256": "c656b041a02cac08469f719b75498f6815e10cb6c7fff499b5d5d76d852b88b9",
+      "cli": "0.180.0-alpha.5.1",
+      "agent": "codex_exec",
+      "reporting": "verified per-response model and thread/turn effort, not effective per-turn speed tier"
+    },
+    "os1": {
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "thread_settings_count": 2,
+      "thread_tiers": [
+        "priority"
+      ],
+      "turn_tier": null,
+      "requested_tier": "default",
+      "network_access": true,
+      "approval_policy": "on-request",
+      "provider": "openai",
+      "base_instructions_bytes": 17761,
+      "base_instructions_sha256": "1d395a7bff4b9d250c2d150881d8a71bc7af5dfae7b77cfbc452be951f292457",
+      "cli": "0.180.0-alpha.5.1",
+      "agent": "OS-1",
+      "reporting": "verified per-response model and thread/turn effort, not effective per-turn speed tier",
+      "worker_attempt_ms": 70985,
+      "bound_tier": "default"
+    }
+  },
+  "subscription_quota_decrease_pct": null,
+  "model_matched": true,
+  "reasoning_matched": true,
+  "requested_speed_matched": true,
+  "effective_speed_matched": null,
+  "network_permissions_matched": false,
+  "score_metadata": {
+    "control": true,
+    "failing_before": [
+      "test_date_case_subtraction (expressions.tests.FTimeDeltaTests)",
+      "test_date_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+      "test_date_subtraction (expressions.tests.FTimeDeltaTests)",
+      "test_datetime_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+      "test_datetime_subtraction_microseconds (expressions.tests.FTimeDeltaTests)",
+      "test_time_subquery_subtraction (expressions.tests.FTimeDeltaTests)",
+      "test_time_subtraction (expressions.tests.FTimeDeltaTests)"
+    ],
+    "repairs_each": 7,
+    "preserved_each": 134,
+    "original_statuses_each": 149,
+    "skipped_each": 2,
+    "full_test_results_identical": true
+  },
+  "seals": {
+    "preregistration": "11958e40a637d722b4bd71f4b34cc08169058a0a4eef2b20be797c1855955909",
+    "before_scoring": "b5e8f91c2508543a49ed623066bd913ea9dcd505dc606c3baafad75b3a6dabe6",
+    "runner": "bc9de6d5c8a38a41ac4e7f6ae8de1e5be91dffac73574ef60e9ec2e5bc9e8668",
+    "oracle": "fbadabe8636a92c668779de877839119650ca44862a1317fa477b416839ab66f",
+    "grader": "9d87f3eb7b8a7f5b11bcb5febe608bd11c4f213c074eb59f492f3bd205a23287",
+    "locked_at": "2026-12-29T01:16:10.065432+00:00",
+    "graded_at": "2026-12-29T01:16:29.483003+00:00",
+    "both_sealed_first": true
+  },
+  "retention": {
+    "at": "2026-12-29T01:16:41.503789+00:00",
+    "preimage_restored": true,
+    "removed_temporary_registrations_only": [
+      "B"
+    ],
+    "same_settings": true
+  },
+  "session_counts_preserved": true,
+  "automatic_application_grade": "returned_unverified",
+  "external_test_grade": "both solved",
+  "audit_note": "The legacy coverage warning counted CLI operations twice. The outer call and inner operation ledgers were checked separately. The local reading receipt is present; internal receipt identifiers are withheld in this public derivative.",
+  "tool_coverage": {
+    "outer": 9,
+    "nested": 9
+  }
+}
